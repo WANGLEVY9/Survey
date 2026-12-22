@@ -33,7 +33,7 @@ AMBER = "#B45309"
 
 plt.rcParams.update({
     "font.family": "sans-serif",
-    "font.sans-serif": ["Arial", "Helvetica Neue", "Helvetica", "DejaVu Sans"],
+    "font.sans-serif": ["DejaVu Sans"],
     "font.size": 12,
     "axes.titlesize": 18,
     "axes.titleweight": "bold",
