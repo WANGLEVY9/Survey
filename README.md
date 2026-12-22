@@ -101,7 +101,7 @@ The update pipeline deliberately separates **discovery** from **curation**:
 2. Candidates are deduplicated against the catalog and written to `data/candidates.json`.
 3. Automated checks can update a pull request; they do **not** accept a paper into the evidence base.
 4. A maintainer reviews full text, scope, domain, RQ labels, and provenance before moving a record into `data/papers.json` and `data/assignments.json`.
-5. CI validates identifiers and counts, rebuilds every export and figure, and fails if generated artifacts are stale.
+5. CI validates identifiers and counts, rebuilds every export and figure, rejects stale text exports, and checks figure content and file integrity.
 
 This prevents a keyword match from being misrepresented as a reviewed inclusion decision.
 

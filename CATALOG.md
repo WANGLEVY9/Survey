@@ -6,7 +6,7 @@
 
 The catalog follows the ten RQ classification tables. A paper may have multiple labels. The current manuscript reports 131 included studies in §3.2, while the table-level source contains 135 unique studies; see [Data provenance](DATA.md).
 
-Use the [interactive explorer](https://wanglevy9.github.io/Survey/) for full-text search, combined filters, detailed category paths, and source links.
+Use the [interactive explorer](https://wanglevy9.github.io/Survey/) for metadata search, combined filters, detailed category paths, and source links.
 
 ## Autonomous driving (90)
 
