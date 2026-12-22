@@ -1,0 +1,101 @@
+{
+  "studies": 135,
+  "assignments": 444,
+  "domains": {
+    "ADS": 90,
+    "Cross-domain": 2,
+    "Robotics": 29,
+    "UAV": 14
+  },
+  "years": {
+    "2022": 1,
+    "2023": 7,
+    "2024": 36,
+    "2025": 59,
+    "2026": 32
+  },
+  "rqs": {
+    "RQ1": 113,
+    "RQ2": 119,
+    "RQ3": 25
+  },
+  "tables": [
+    {
+      "table": 1,
+      "title": "Test Scenario Generation",
+      "rq": "RQ1",
+      "studies": 87,
+      "assignments": 134
+    },
+    {
+      "table": 2,
+      "title": "Test Execution",
+      "rq": "RQ1",
+      "studies": 13,
+      "assignments": 15
+    },
+    {
+      "table": 3,
+      "title": "Fault Localization and Diagnosis",
+      "rq": "RQ1",
+      "studies": 10,
+      "assignments": 14
+    },
+    {
+      "table": 4,
+      "title": "Test Repair",
+      "rq": "RQ1",
+      "studies": 13,
+      "assignments": 13
+    },
+    {
+      "table": 5,
+      "title": "Prompt Engineering",
+      "rq": "RQ2",
+      "studies": 99,
+      "assignments": 164
+    },
+    {
+      "table": 6,
+      "title": "Fine-Tuning",
+      "rq": "RQ2",
+      "studies": 13,
+      "assignments": 13
+    },
+    {
+      "table": 7,
+      "title": "Retrieval-Augmented Generation",
+      "rq": "RQ2",
+      "studies": 17,
+      "assignments": 19
+    },
+    {
+      "table": 8,
+      "title": "Multi-Agent Collaboration",
+      "rq": "RQ2",
+      "studies": 15,
+      "assignments": 15
+    },
+    {
+      "table": 9,
+      "title": "Other Techniques",
+      "rq": "RQ2",
+      "studies": 24,
+      "assignments": 27
+    },
+    {
+      "table": 10,
+      "title": "Hallucination Handling",
+      "rq": "RQ3",
+      "studies": 25,
+      "assignments": 30
+    }
+  ],
+  "with_doi": 104,
+  "with_arxiv": 104,
+  "verified_pdf": 115,
+  "manuscript_reported_total": 131,
+  "snapshot": "2026-12-11",
+  "source_commit": "7d6159d4ee",
+  "reconciliation_note": "Manuscript §3.2 reports 131 studies; the ten classification tables contain 135 unique studies. The repository follows the table-level data and preserves this discrepancy for editorial reconciliation."
+}

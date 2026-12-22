@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Large Models for Unmanned Autonomous Systems Testing</title>
+  <desc id="desc">Three autonomous-system domains connect to a four-stage testing loop, supported by five large-model technique families and four reliability priorities.</desc>
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="7" stdDeviation="12" flood-color="#183D38" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#7D918D"/>
+    </marker>
+    <style>
+      .sans{font-family:Arial,Helvetica,sans-serif}.ink{fill:#172726}.muted{fill:#647472}.label{font-size:15px;font-weight:700;letter-spacing:1.8px}.heading{font-size:23px;font-weight:700}.body{font-size:17px}.small{font-size:14px}.node{fill:#fff;stroke:#D8E3E0;stroke-width:1.5}.divider{stroke:#DCE6E3;stroke-width:1.5}
+    </style>
+  </defs>
+  <rect width="1600" height="900" rx="28" fill="#F6F9F7"/>
+  <path d="M0 0H1600V12H0z" fill="#0F766E"/>
+  <g class="sans">
+    <text x="72" y="76" class="ink" font-size="38" font-weight="700" letter-spacing="-1">Large Models for Unmanned Autonomous Systems Testing</text>
+    <text x="74" y="112" class="muted" font-size="19">A living map of testing workflows, model techniques, system domains, and research gaps</text>
+    <g transform="translate(1312 52)">
+      <rect width="214" height="42" rx="21" fill="#E1EFEA"/>
+      <circle cx="24" cy="21" r="5" fill="#0F766E"/>
+      <text x="42" y="27" fill="#0B5D57" font-size="14" font-weight="700" letter-spacing="1.2">LIVING SURVEY</text>
+    </g>
+
+    <g filter="url(#shadow)">
+      <rect x="64" y="158" width="338" height="488" rx="20" class="node"/>
+      <rect x="446" y="158" width="700" height="488" rx="20" fill="#FFFFFF" stroke="#C7D9D4" stroke-width="1.5"/>
+      <rect x="1190" y="158" width="346" height="488" rx="20" class="node"/>
+    </g>
+
+    <text x="94" y="202" class="label" fill="#647472">SYSTEM UNDER TEST</text>
+    <text x="94" y="238" class="heading ink">Three domains</text>
+    <text x="94" y="266" class="small muted">One shared testing vocabulary</text>
+
+    <g transform="translate(90 296)">
+      <rect width="286" height="88" rx="14" fill="#EAF3FA"/>
+      <g transform="translate(20 20)" stroke="#0072B2" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M3 30l5-15c1-4 4-6 8-6h22c4 0 7 2 9 6l5 15M1 30h54v15H1zM10 45v7M45 45v7M11 30h34M13 18h32"/>
+        <circle cx="13" cy="37" r="3" fill="#0072B2"/><circle cx="43" cy="37" r="3" fill="#0072B2"/>
+      </g>
+      <text x="92" y="35" class="body ink" font-weight="700">Autonomous driving</text>
+      <text x="92" y="61" class="small muted">Vehicles · traffic · simulation</text>
+    </g>
+    <g transform="translate(90 400)">
+      <rect width="286" height="88" rx="14" fill="#FCF3DF"/>
+      <g transform="translate(20 18)" stroke="#B45309" stroke-width="2.3" fill="none" stroke-linecap="round">
+        <path d="M26 22v23M13 45h26M20 22h12l3 12H17zM26 22V8M8 8h36M12 8L3 3M40 8l9-5M12 8L3 13M40 8l9 5"/>
+        <circle cx="4" cy="4" r="7"/><circle cx="48" cy="4" r="7"/><circle cx="4" cy="16" r="7"/><circle cx="48" cy="16" r="7"/>
+      </g>
+      <text x="92" y="35" class="body ink" font-weight="700">Uncrewed aerial vehicles</text>
+      <text x="92" y="61" class="small muted">Flight · missions · telemetry</text>
+    </g>
+    <g transform="translate(90 504)">
+      <rect width="286" height="88" rx="14" fill="#E7F4EE"/>
+      <g transform="translate(20 16)" stroke="#009E73" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="8" y="5" width="38" height="30" rx="7"/><path d="M27 5V0M18 16h2M34 16h2M18 26h18M8 42h38M15 35v7M39 35v7M3 14H0v14h8M46 14h8v14h-8"/>
+      </g>
+      <text x="92" y="35" class="body ink" font-weight="700">Robotic systems</text>
+      <text x="92" y="61" class="small muted">Manipulation · navigation · control</text>
+    </g>
+
+    <text x="480" y="202" class="label" fill="#0F766E">RQ1 · TESTING WORKFLOW</text>
+    <text x="480" y="238" class="heading ink">A closed evidence loop</text>
+    <text x="480" y="266" class="small muted">Generate, execute, explain, repair—and feed the evidence back</text>
+
+    <path d="M652 355H740" stroke="#7D918D" stroke-width="2" marker-end="url(#arrow)"/>
+    <path d="M942 355H1030" stroke="#7D918D" stroke-width="2" marker-end="url(#arrow)"/>
+    <path d="M1030 500H942" stroke="#7D918D" stroke-width="2" marker-end="url(#arrow)"/>
+    <path d="M740 500H652" stroke="#7D918D" stroke-width="2" marker-end="url(#arrow)"/>
+    <path d="M566 476C500 440 500 380 566 355" stroke="#7D918D" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+    <path d="M1030 476C1096 440 1096 380 1030 355" stroke="#7D918D" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+
+    <g transform="translate(480 298)">
+      <rect width="172" height="114" rx="16" fill="#E1EFEA" stroke="#9CC8BC"/>
+      <text x="18" y="30" font-size="13" font-weight="700" fill="#0F766E">01 · GENERATE</text>
+      <text x="18" y="57" class="body ink" font-weight="700">Test scenarios</text>
+      <text x="18" y="82" class="small muted">Descriptions · programs</text>
+      <text x="18" y="101" class="small muted">evaluation · oracles</text>
+    </g>
+    <g transform="translate(754 298)">
+      <rect width="188" height="114" rx="16" fill="#EDF3F7" stroke="#BCD0DC"/>
+      <text x="18" y="30" font-size="13" font-weight="700" fill="#35647F">02 · EXECUTE</text>
+      <text x="18" y="57" class="body ink" font-weight="700">Test execution</text>
+      <text x="18" y="82" class="small muted">Automation</text>
+      <text x="18" y="101" class="small muted">behavior evaluation</text>
+    </g>
+    <g transform="translate(754 442)">
+      <rect width="188" height="116" rx="16" fill="#F3EDF6" stroke="#D5C2DE"/>
+      <text x="18" y="30" font-size="13" font-weight="700" fill="#735185">03 · EXPLAIN</text>
+      <text x="18" y="57" class="body ink" font-weight="700">Faults &amp; diagnosis</text>
+      <text x="18" y="82" class="small muted">Localization</text>
+      <text x="18" y="101" class="small muted">root-cause reasoning</text>
+    </g>
+    <g transform="translate(480 442)">
+      <rect width="172" height="116" rx="16" fill="#FAEEE3" stroke="#E3C5A7"/>
+      <text x="18" y="30" font-size="13" font-weight="700" fill="#9A5B20">04 · REPAIR</text>
+      <text x="18" y="57" class="body ink" font-weight="700">Test repair</text>
+      <text x="18" y="82" class="small muted">Online intervention</text>
+      <text x="18" y="101" class="small muted">offline revision</text>
+    </g>
+
+    <text x="1220" y="202" class="label" fill="#647472">RQ2 · TECHNIQUES</text>
+    <text x="1220" y="238" class="heading ink">Five families</text>
+    <text x="1220" y="266" class="small muted">Adapt, ground, coordinate</text>
+    <g class="body ink">
+      <g transform="translate(1216 296)"><rect width="294" height="48" rx="11" fill="#EAF3FA"/><circle cx="22" cy="24" r="6" fill="#0072B2"/><text x="42" y="30" font-weight="700">Prompt engineering</text></g>
+      <g transform="translate(1216 356)"><rect width="294" height="48" rx="11" fill="#E7F4EE"/><circle cx="22" cy="24" r="6" fill="#009E73"/><text x="42" y="30" font-weight="700">Fine-tuning</text></g>
+      <g transform="translate(1216 416)"><rect width="294" height="48" rx="11" fill="#FCF3DF"/><circle cx="22" cy="24" r="6" fill="#E69F00"/><text x="42" y="30" font-weight="700">Retrieval-augmented generation</text></g>
+      <g transform="translate(1216 476)"><rect width="294" height="48" rx="11" fill="#F3EDF6"/><circle cx="22" cy="24" r="6" fill="#8B5CF6"/><text x="42" y="30" font-weight="700">Multi-agent collaboration</text></g>
+      <g transform="translate(1216 536)"><rect width="294" height="48" rx="11" fill="#F0F3F2"/><circle cx="22" cy="24" r="6" fill="#647472"/><text x="42" y="30" font-weight="700">Other model techniques</text></g>
+    </g>
+
+    <g transform="translate(64 682)">
+      <rect width="1472" height="152" rx="20" fill="#173C37"/>
+      <text x="30" y="39" font-size="14" font-weight="700" letter-spacing="1.6" fill="#A9D8CB">RQ3 · CAPABILITIES, GRANULARITY &amp; RELIABILITY</text>
+      <text x="30" y="76" font-size="21" font-weight="700" fill="#FFFFFF">From model output to trustworthy testing evidence</text>
+      <g font-size="16" fill="#E4F0EC">
+        <text x="30" y="116">01  Valid and effective scenarios</text>
+        <text x="390" y="116">02  Evidence-grounded assessment</text>
+        <text x="795" y="116">03  Traceable tests across levels</text>
+        <text x="1160" y="116">04  Reproducible comparison</text>
+      </g>
+      <path d="M30 94H1438" stroke="#3E625C"/>
+    </g>
+  </g>
+</svg>

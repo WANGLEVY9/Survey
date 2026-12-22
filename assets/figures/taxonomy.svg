@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 980" role="img" aria-labelledby="title desc">
+  <title id="title">A three-lens taxonomy for large-model-based unmanned autonomous system testing</title>
+  <desc id="desc">RQ1 organizes the testing workflow, RQ2 organizes model techniques, and RQ3 organizes capabilities, testing levels, and open research priorities.</desc>
+  <defs>
+    <style>
+      .sans{font-family:Arial,Helvetica,sans-serif}.ink{fill:#172726}.muted{fill:#647472}.h1{font-size:38px;font-weight:700;letter-spacing:-1px}.h2{font-size:25px;font-weight:700}.h3{font-size:20px;font-weight:700}.body{font-size:17px}.small{font-size:15px}.label{font-size:14px;font-weight:700;letter-spacing:1.6px}.card{fill:#fff;stroke:#D8E3E0;stroke-width:1.5}
+    </style>
+  </defs>
+  <rect width="1600" height="980" rx="28" fill="#F7FAF8"/>
+  <g class="sans">
+    <text x="64" y="72" class="h1 ink">Three lenses. One connected research map.</text>
+    <text x="66" y="108" class="body muted">The taxonomy follows the survey’s research questions; categories are multi-label where the underlying study supports them.</text>
+
+    <g transform="translate(56 148)">
+      <rect width="1488" height="290" rx="22" fill="#EDF6F2"/>
+      <text x="28" y="42" class="label" fill="#0F766E">RQ1 · HOW LARGE MODELS ENTER THE TESTING PROCESS</text>
+      <g transform="translate(26 66)">
+        <rect width="342" height="190" rx="16" class="card"/>
+        <text x="22" y="38" class="h3 ink">Test scenario generation</text>
+        <text x="22" y="72" class="body ink">Automatic generation</text>
+        <text x="22" y="98" class="small muted">Knowledge-, data-, hybrid-driven</text>
+        <text x="22" y="130" class="body ink">Evaluation · optimization · oracles</text>
+        <text x="22" y="157" class="small muted">Correctness · criticality · realism</text>
+      </g>
+      <g transform="translate(390 66)">
+        <rect width="342" height="190" rx="16" class="card"/>
+        <text x="22" y="38" class="h3 ink">Test execution</text>
+        <text x="22" y="76" class="body ink">Execution automation</text>
+        <text x="22" y="103" class="small muted">Configuration · orchestration</text>
+        <text x="22" y="139" class="body ink">Execution evaluation</text>
+        <text x="22" y="166" class="small muted">Logs · trajectories · rollout videos</text>
+      </g>
+      <g transform="translate(754 66)">
+        <rect width="342" height="190" rx="16" class="card"/>
+        <text x="22" y="38" class="h3 ink">Faults &amp; diagnosis</text>
+        <text x="22" y="76" class="body ink">Fault localization</text>
+        <text x="22" y="103" class="small muted">Components · steps · code regions</text>
+        <text x="22" y="139" class="body ink">Fault diagnosis</text>
+        <text x="22" y="166" class="small muted">Fault types · causes · recurring patterns</text>
+      </g>
+      <g transform="translate(1118 66)">
+        <rect width="342" height="190" rx="16" class="card"/>
+        <text x="22" y="38" class="h3 ink">Test repair</text>
+        <text x="22" y="76" class="body ink">Online repair</text>
+        <text x="22" y="103" class="small muted">Runtime adaptation · safe continuation</text>
+        <text x="22" y="139" class="body ink">Offline repair</text>
+        <text x="22" y="166" class="small muted">Code · plans · rules · training scenarios</text>
+      </g>
+    </g>
+
+    <g transform="translate(56 462)">
+      <rect width="1488" height="260" rx="22" fill="#F4F1F7"/>
+      <text x="28" y="42" class="label" fill="#735185">RQ2 · HOW MODELS ARE ADAPTED AND SUPPORTED</text>
+      <g transform="translate(26 66)">
+        <rect width="272" height="158" rx="16" class="card"/>
+        <text x="20" y="37" class="h3 ink">Prompt engineering</text>
+        <text x="20" y="70" class="body ink">Zero-shot · in-context</text>
+        <text x="20" y="99" class="body ink">Chain-of-thought</text>
+        <text x="20" y="128" class="small muted">Self-consistency · ToT</text>
+      </g>
+      <g transform="translate(320 66)">
+        <rect width="272" height="158" rx="16" class="card"/>
+        <text x="20" y="37" class="h3 ink">Fine-tuning</text>
+        <text x="20" y="75" class="body ink">Full fine-tuning</text>
+        <text x="20" y="107" class="body ink">Parameter-efficient</text>
+        <text x="20" y="134" class="small muted">Adapters · LoRA</text>
+      </g>
+      <g transform="translate(614 66)">
+        <rect width="272" height="158" rx="16" class="card"/>
+        <text x="20" y="37" class="h3 ink">Retrieval</text>
+        <text x="20" y="72" class="body ink">Static knowledge RAG</text>
+        <text x="20" y="101" class="body ink">Dynamic memory RAG</text>
+        <text x="20" y="130" class="small muted">Dynamic knowledge RAG</text>
+      </g>
+      <g transform="translate(908 66)">
+        <rect width="272" height="158" rx="16" class="card"/>
+        <text x="20" y="37" class="h3 ink">Multi-agent</text>
+        <text x="20" y="74" class="body ink">Centralized</text>
+        <text x="20" y="103" class="body ink">Decentralized</text>
+        <text x="20" y="132" class="small muted">Hierarchical structures</text>
+      </g>
+      <g transform="translate(1202 66)">
+        <rect width="258" height="158" rx="16" class="card"/>
+        <text x="20" y="37" class="h3 ink">Other techniques</text>
+        <text x="20" y="74" class="body ink">Knowledge distillation</text>
+        <text x="20" y="103" class="body ink">Tool augmentation</text>
+        <text x="20" y="132" class="small muted">Symbolic + formal methods</text>
+      </g>
+    </g>
+
+    <g transform="translate(56 746)">
+      <rect width="1488" height="182" rx="22" fill="#173C37"/>
+      <text x="28" y="40" class="label" fill="#A9D8CB">RQ3 · WHAT MAKES THE EVIDENCE TRUSTWORTHY</text>
+      <g transform="translate(28 62)">
+        <text x="0" y="24" class="h3" fill="#FFFFFF">Capabilities</text>
+        <text x="0" y="54" class="body" fill="#E4F0EC">Memorization · reasoning · generalization</text>
+        <text x="0" y="82" class="body" fill="#E4F0EC">Diversification · tool &amp; environment interaction</text>
+      </g>
+      <path d="M514 62V152" stroke="#41665F"/>
+      <g transform="translate(548 62)">
+        <text x="0" y="24" class="h3" fill="#FFFFFF">Testing granularity</text>
+        <text x="0" y="54" class="body" fill="#E4F0EC">System · module · function</text>
+        <text x="0" y="82" class="small" fill="#A9D8CB">Scope the claim to the system under test</text>
+      </g>
+      <path d="M1002 62V152" stroke="#41665F"/>
+      <g transform="translate(1036 62)">
+        <text x="0" y="24" class="h3" fill="#FFFFFF">Reliability</text>
+        <text x="0" y="54" class="body" fill="#E4F0EC">Hallucination prevention</text>
+        <text x="0" y="82" class="body" fill="#E4F0EC">Detection · validation · mitigation</text>
+      </g>
+    </g>
+  </g>
+</svg>

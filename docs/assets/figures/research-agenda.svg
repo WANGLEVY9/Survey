@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 860" role="img" aria-labelledby="title desc">
+  <title id="title">From open challenges to testable research agendas</title>
+  <desc id="desc">Four challenges in large-model-based autonomous-system testing are paired with concrete research directions and measurements.</desc>
+  <defs>
+    <style>
+      .sans{font-family:Arial,Helvetica,sans-serif}.ink{fill:#172726}.muted{fill:#647472}.h1{font-size:38px;font-weight:700;letter-spacing:-1px}.h2{font-size:22px;font-weight:700}.body{font-size:18px}.small{font-size:15px}.label{font-size:14px;font-weight:700;letter-spacing:1.4px}
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#0F766E"/></marker>
+  </defs>
+  <rect width="1600" height="860" rx="28" fill="#F7FAF8"/>
+  <g class="sans">
+    <text x="64" y="72" class="h1 ink">From open challenges to testable research agendas</text>
+    <text x="66" y="108" class="body muted">Each direction is framed around an evidence problem and a comparison that can reveal whether a method actually helps.</text>
+    <text x="76" y="158" class="label muted">OBSERVED CHALLENGE</text>
+    <text x="805" y="158" class="label" fill="#0F766E">RESEARCH DIRECTION + MEASUREMENT</text>
+
+    <g transform="translate(56 184)">
+      <rect width="1488" height="142" rx="18" fill="#FFFFFF" stroke="#D8E3E0"/>
+      <rect x="0" y="0" width="12" height="142" rx="6" fill="#E69F00"/>
+      <text x="30" y="38" class="label" fill="#9A5B20">01 · VALIDITY</text>
+      <text x="30" y="72" class="h2 ink">Valid and effective test scenarios</text>
+      <text x="30" y="105" class="body muted">A failure count alone cannot separate an invalid test from a useful counterexample.</text>
+      <path d="M694 71H766" stroke="#0F766E" stroke-width="2.5" marker-end="url(#arrow)"/>
+      <text x="805" y="40" class="h2 ink">Validity-aware search for system failures</text>
+      <text x="805" y="74" class="body muted">Check programs and scenario constraints before guiding the next search step.</text>
+      <text x="805" y="108" class="small" fill="#0F766E">Measure valid-test rate + distinct failures under matched execution budgets.</text>
+    </g>
+
+    <g transform="translate(56 342)">
+      <rect width="1488" height="142" rx="18" fill="#FFFFFF" stroke="#D8E3E0"/>
+      <rect x="0" y="0" width="12" height="142" rx="6" fill="#0072B2"/>
+      <text x="30" y="38" class="label" fill="#35647F">02 · ASSESSMENT</text>
+      <text x="30" y="72" class="h2 ink">Trustworthy assessment and diagnosis</text>
+      <text x="30" y="105" class="body muted">An observed failure, a proposed cause, and a successful correction are different claims.</text>
+      <path d="M694 71H766" stroke="#0F766E" stroke-width="2.5" marker-end="url(#arrow)"/>
+      <text x="805" y="40" class="h2 ink">Evidence-grounded assessment and diagnosis</text>
+      <text x="805" y="74" class="body muted">Link judgments to frames, signals, and log intervals; allow deferral or more observation.</text>
+      <text x="805" y="108" class="small" fill="#0F766E">Report missed failures + false alarms; test whether diagnosis improves repair.</text>
+    </g>
+
+    <g transform="translate(56 500)">
+      <rect width="1488" height="142" rx="18" fill="#FFFFFF" stroke="#D8E3E0"/>
+      <rect x="0" y="0" width="12" height="142" rx="6" fill="#8B5CF6"/>
+      <text x="30" y="38" class="label" fill="#735185">03 · TRACEABILITY</text>
+      <text x="30" y="72" class="h2 ink">Requirements connected to tests at each level</text>
+      <text x="30" y="105" class="body muted">A syntactically valid property can still omit or misread the source requirement.</text>
+      <path d="M694 71H766" stroke="#0F766E" stroke-width="2.5" marker-end="url(#arrow)"/>
+      <text x="805" y="40" class="h2 ink">Traceable tests across system levels</text>
+      <text x="805" y="74" class="body muted">Preserve requirement-to-check links and translation assumptions from system to function.</text>
+      <text x="805" y="108" class="small" fill="#0F766E">Review requirement fidelity independently from the model that generated the test.</text>
+    </g>
+
+    <g transform="translate(56 658)">
+      <rect width="1488" height="142" rx="18" fill="#FFFFFF" stroke="#D8E3E0"/>
+      <rect x="0" y="0" width="12" height="142" rx="6" fill="#009E73"/>
+      <text x="30" y="38" class="label" fill="#0F766E">04 · COMPARISON</text>
+      <text x="30" y="72" class="h2 ink">Interpretable simulation-based results</text>
+      <text x="30" y="105" class="body muted">Environment fidelity and evaluator accuracy can fail independently.</text>
+      <path d="M694 71H766" stroke="#0F766E" stroke-width="2.5" marker-end="url(#arrow)"/>
+      <text x="805" y="40" class="h2 ink">Validated, reproducible simulation comparison</text>
+      <text x="805" y="74" class="body muted">Compare environment responses and model judgments against recorded or real evidence.</text>
+      <text x="805" y="108" class="small" fill="#0F766E">Match scenarios, prompts, model versions, and model + simulation call budgets.</text>
+    </g>
+  </g>
+</svg>

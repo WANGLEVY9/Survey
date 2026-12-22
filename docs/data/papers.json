@@ -1,0 +1,6385 @@
+{
+  "schema_version": 1,
+  "provenance": {
+    "source": "TOSEM2026_论文清单双视图.xlsx",
+    "manuscript_snapshot": "2026-12-11",
+    "manuscript_commit": "7d6159d4ee",
+    "scope": "Unique papers in the ten RQ1/RQ2 classification tables",
+    "manuscript_reported_total": 131,
+    "catalog_total": 135,
+    "assignment_total": 444,
+    "reconciliation_note": "Manuscript §3.2 reports 131 studies; the ten classification tables contain 135 unique studies. The repository follows the table-level data and preserves this discrepancy for editorial reconciliation."
+  },
+  "papers": [
+    {
+      "id": "P004",
+      "title": "LLM-Enhanced Traffic Editor for Accelerated Testing of Autonomous Vehicles under Various Pedestrian Behaviors",
+      "year": 2025,
+      "venue": "International Conference on Smart Transportation and City Engineering (STCE 2024)",
+      "authors": [
+        "Aiersilan, Aizierjiang",
+        "Liu, Mingzhe"
+      ],
+      "doi": "10.1117/12.3062033",
+      "arxiv": "",
+      "url": "https://doi.org/10.1117/12.3062033",
+      "pdf_url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/13575/135753R/LLM-enhanced-traffic-editor-for-accelerated-testing-of-autonomous-vehicles/10.1117/12.3062033.pdf",
+      "access_status": "PDF 入口，全文未验证",
+      "domain": "ADS",
+      "citation_key": "aiersilan2025trafficeditor",
+      "citation_number": 4,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        5
+      ],
+      "source_lines": [
+        1700,
+        1757,
+        2595
+      ],
+      "note": "",
+      "rqs": [
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 1,
+      "record_status": "classified"
+    },
+    {
+      "id": "P008",
+      "title": "Dialogue-based generation of self-driving simulation scenarios using Large Language Models",
+      "year": 2023,
+      "venue": "CoRR",
+      "authors": [
+        "Antonio Valerio Miceli Barone",
+        "Alex Lascarides",
+        "Craig Innes"
+      ],
+      "doi": "10.48550/ARXIV.2310.17372",
+      "arxiv": "2310.17372",
+      "url": "https://doi.org/10.48550/arXiv.2310.17372",
+      "pdf_url": "https://arxiv.org/pdf/2310.17372",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:journals/corr/abs-2310-17372",
+      "citation_number": 8,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5
+      ],
+      "source_lines": [
+        607,
+        680,
+        1700,
+        1758,
+        2563,
+        2566,
+        2595
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 2,
+      "record_status": "classified"
+    },
+    {
+      "id": "P009",
+      "title": "David vs. Goliath: A comparative study of different-sized LLMs for code generation in the domain of automotive scenario generation",
+      "year": 2025,
+      "venue": "CoRR",
+      "authors": [
+        "Philipp Bauerfeind",
+        "Amir Salarpour",
+        "David Fernandez",
+        "Pedram MohajerAnsari",
+        "Johannes Reschke",
+        "Mert D. Pesé"
+      ],
+      "doi": "10.48550/ARXIV.2510.14115",
+      "arxiv": "2510.14115",
+      "url": "https://doi.org/10.48550/arXiv.2510.14115",
+      "pdf_url": "https://arxiv.org/pdf/2510.14115",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:journals/corr/abs-2510-14115",
+      "citation_number": 9,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5,
+        7
+      ],
+      "source_lines": [
+        618,
+        736,
+        1690,
+        1700,
+        1709,
+        1737,
+        1758,
+        1774,
+        2087,
+        2119
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 5,
+      "record_status": "classified"
+    },
+    {
+      "id": "P011",
+      "title": "Text2Scenario: Text-Driven Scenario Generation for Autonomous Driving Test",
+      "year": 2025,
+      "venue": "CoRR",
+      "authors": [
+        "Xuan Cai",
+        "Xuesong Bai",
+        "Zhiyong Cui",
+        "Danmu Xie",
+        "Daocheng Fu",
+        "Haiyang Yu",
+        "Yilong Ren"
+      ],
+      "doi": "10.48550/ARXIV.2503.02911",
+      "arxiv": "2503.02911",
+      "url": "https://doi.org/10.48550/arXiv.2503.02911",
+      "pdf_url": "https://arxiv.org/pdf/2503.02911",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:journals/corr/abs-2503-02911",
+      "citation_number": 11,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5
+      ],
+      "source_lines": [
+        606,
+        664,
+        665,
+        1707,
+        1717,
+        1769,
+        1789
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 3,
+      "record_status": "classified"
+    },
+    {
+      "id": "P014",
+      "title": "Driving-RAG: Driving Scenarios Embedding, Search, and RAG Applications",
+      "year": 2025,
+      "venue": "CoRR",
+      "authors": [
+        "Cheng Chang",
+        "Jingwei Ge",
+        "Jiazhe Guo",
+        "Zelin Guo",
+        "Binghong Jiang",
+        "Li Li"
+      ],
+      "doi": "10.48550/ARXIV.2504.04419",
+      "arxiv": "2504.04419",
+      "url": "https://doi.org/10.48550/arXiv.2504.04419",
+      "pdf_url": "https://arxiv.org/pdf/2504.04419",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:journals/corr/abs-2504-04419",
+      "citation_number": 14,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        10
+      ],
+      "source_lines": [
+        2740,
+        2761
+      ],
+      "note": "",
+      "rqs": [
+        "RQ3"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 1,
+      "record_status": "classified"
+    },
+    {
+      "id": "P015",
+      "title": "LLMScenario: Large Language Model Driven Scenario Generation",
+      "year": 2024,
+      "venue": "IEEE Transactions on Systems Man and Cybernetics Systems",
+      "authors": [
+        "Chang, Cheng",
+        "Wang, Siqi",
+        "Zhang, Jiawei",
+        "Ge, Jingwei",
+        "Li, Li"
+      ],
+      "doi": "10.1109/TSMC.2024.3392930",
+      "arxiv": "",
+      "url": "https://ieeexplore.ieee.org/document/10529537",
+      "pdf_url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10529537",
+      "access_status": "PDF 入口，全文未验证",
+      "domain": "ADS",
+      "citation_key": "LLMScenario",
+      "citation_number": 15,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5
+      ],
+      "source_lines": [
+        615,
+        722,
+        1707,
+        1768
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 2,
+      "record_status": "classified"
+    },
+    {
+      "id": "P016",
+      "title": "LLM/VLM-Driven Integrated Testing Framework for Autonomous Driving Assistance Systems: From Requirements to Failure Attribution",
+      "year": 2026,
+      "venue": "2026 7th International Conference on Mechatronics Technology and Intelligent Manufacturing (ICMTIM)",
+      "authors": [
+        "Chen, Hao",
+        "Liu, Feiyang",
+        "Li, Bin",
+        "Li, Zhiyun",
+        "Zhang, Yunfei"
+      ],
+      "doi": "",
+      "arxiv": "",
+      "url": "https://ieeexplore.ieee.org/document/11525613",
+      "pdf_url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11525613",
+      "access_status": "PDF 入口，全文未验证",
+      "domain": "ADS",
+      "citation_key": "Chen2026",
+      "citation_number": 16,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1
+      ],
+      "source_lines": [
+        615,
+        721,
+        2595
+      ],
+      "note": "已定位 IEEE 文章号，PDF 需从出版社获取",
+      "rqs": [
+        "RQ1"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 1,
+      "record_status": "classified"
+    },
+    {
+      "id": "P018",
+      "title": "RCareGen: An Interface for Scene and Task Generation in RCareWorld",
+      "year": 2025,
+      "venue": "20th ACM/IEEE International Conference on Human-Robot Interaction, HRI 2025, Melbourne, Australia, March 4-6, 2025",
+      "authors": [
+        "Shuaixing Chen",
+        "Ruolin Ye",
+        "Saurabh Dingwani",
+        "Pooyan Fazli",
+        "Hasti Seifi",
+        "Tapomayukh Bhattacharjee"
+      ],
+      "doi": "10.1109/HRI61500.2025.10973913",
+      "arxiv": "",
+      "url": "https://par.nsf.gov/biblio/10632502",
+      "pdf_url": "https://par.nsf.gov/servlets/purl/10632502",
+      "access_status": "已验证 PDF",
+      "domain": "Robotics",
+      "citation_key": "DBLP:conf/hri/ChenYDFSB25",
+      "citation_number": 18,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5
+      ],
+      "source_lines": [
+        609,
+        635,
+        959,
+        1081,
+        1692,
+        1702,
+        1865,
+        1872,
+        2575,
+        2605
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "Robotics"
+      ],
+      "assignment_count": 4,
+      "record_status": "classified"
+    },
+    {
+      "id": "P019",
+      "title": "RoboTwin 2.0: A Scalable Data Generator and Benchmark with Strong Domain Randomization for Robust Bimanual Robotic Manipulation",
+      "year": 2025,
+      "venue": "CoRR",
+      "authors": [
+        "Tianxing Chen",
+        "Zanxin Chen",
+        "Baijun Chen",
+        "Zijian Cai",
+        "Yibin Liu",
+        "Qiwei Liang",
+        "Zixuan Li",
+        "Xianliang Lin",
+        "Yiheng Ge",
+        "Zhenyu Gu",
+        "Weiliang Deng",
+        "Yubin Guo",
+        "Tian Nian",
+        "Xuanbing Xie",
+        "Qiangyu Chen",
+        "Kailun Su",
+        "Tianling Xu",
+        "Guodong Liu",
+        "Mengkang Hu",
+        "Huan-ang Gao",
+        "Kaixuan Wang",
+        "Zhixuan Liang",
+        "Yusen Qin",
+        "Xiaokang Yang",
+        "Ping Luo",
+        "Yao Mu"
+      ],
+      "doi": "10.48550/ARXIV.2506.18088",
+      "arxiv": "2506.18088",
+      "url": "https://doi.org/10.48550/arXiv.2506.18088",
+      "pdf_url": "https://arxiv.org/pdf/2506.18088",
+      "access_status": "已验证 PDF",
+      "domain": "Robotics",
+      "citation_key": "DBLP:journals/corr/abs-2506-18088",
+      "citation_number": 19,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5,
+        8
+      ],
+      "source_lines": [
+        609,
+        624,
+        635,
+        960,
+        1032,
+        1081,
+        1692,
+        1695,
+        1861,
+        1865,
+        2269,
+        2344,
+        2357,
+        2569,
+        2575,
+        2605
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "Robotics"
+      ],
+      "assignment_count": 6,
+      "record_status": "classified"
+    },
+    {
+      "id": "P020",
+      "title": "ROMAN: Reward-Orchestrated Multi-Head Attention Network for Autonomous Driving System Testing",
+      "year": 2026,
+      "venue": "",
+      "authors": [
+        "Chi, Jianlei",
+        "Wu, Yuzhen",
+        "Hou, Jiaxuan",
+        "Zhang, Xiaodong",
+        "Fan, Ming",
+        "Sun, Suhui",
+        "Dai, Weijun",
+        "Li, Bo",
+        "Sun, Jianguo",
+        "Sun, Jun"
+      ],
+      "doi": "10.48550/arXiv.2602.05629",
+      "arxiv": "2602.05629",
+      "url": "https://arxiv.org/abs/2602.05629",
+      "pdf_url": "https://arxiv.org/pdf/2602.05629",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "chi2026roman",
+      "citation_number": 20,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        10
+      ],
+      "source_lines": [
+        625,
+        755,
+        2595,
+        2740,
+        2764
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ3"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 2,
+      "record_status": "classified"
+    },
+    {
+      "id": "P022",
+      "title": "Recover: A Neuro-Symbolic Framework for Failure Detection and Recovery",
+      "year": 2024,
+      "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems, IROS 2024, Abu Dhabi, United Arab Emirates, October 14-18, 2024",
+      "authors": [
+        "Cristina Cornelio",
+        "Mohammed Diab"
+      ],
+      "doi": "10.1109/IROS58592.2024.10801853",
+      "arxiv": "2404.00756",
+      "url": "https://doi.org/10.1109/IROS58592.2024.10801853",
+      "pdf_url": "https://arxiv.org/pdf/2404.00756",
+      "access_status": "已验证 PDF",
+      "domain": "Robotics",
+      "citation_key": "DBLP:conf/iros/CornelioD24",
+      "citation_number": 22,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        4,
+        9,
+        10
+      ],
+      "source_lines": [
+        1453,
+        1505,
+        1527,
+        2421,
+        2496,
+        2575,
+        2626,
+        2743,
+        2809
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2",
+        "RQ3"
+      ],
+      "domains": [
+        "Robotics"
+      ],
+      "assignment_count": 3,
+      "record_status": "classified"
+    },
+    {
+      "id": "P024",
+      "title": "Automated generation of test scenarios for autonomous driving using LLMs",
+      "year": 2025,
+      "venue": "Electronics",
+      "authors": [
+        "Danso, Aaron Agyapong",
+        "Büker, Ulrich"
+      ],
+      "doi": "10.3390/electronics14163177",
+      "arxiv": "",
+      "url": "https://www.mdpi.com/2079-9292/14/16/3177",
+      "pdf_url": "https://mdpi-res.com/d_attachment/electronics/electronics-14-03177/article_deploy/electronics-14-03177.pdf",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "Danso2025",
+      "citation_number": 24,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5
+      ],
+      "source_lines": [
+        607,
+        680,
+        1697,
+        1700,
+        1709,
+        1715,
+        1754,
+        1759,
+        1774,
+        1781,
+        2595
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 5,
+      "record_status": "classified"
+    },
+    {
+      "id": "P025",
+      "title": "TARGET: Traffic Rule-Based Test Generation for Autonomous Driving via Validated LLM-Guided Knowledge Extraction",
+      "year": 2025,
+      "venue": "IEEE Trans. Software Eng.",
+      "authors": [
+        "Yao Deng",
+        "Zhi Tu",
+        "Jiaohong Yao",
+        "Mengshi Zhang",
+        "Tianyi Zhang",
+        "James Xi Zheng"
+      ],
+      "doi": "10.1109/TSE.2025.3569086",
+      "arxiv": "2305.06018",
+      "url": "https://doi.org/10.1109/TSE.2025.3569086",
+      "pdf_url": "https://arxiv.org/pdf/2305.06018",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:journals/tse/DengTYZZZ25",
+      "citation_number": 25,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5,
+        10
+      ],
+      "source_lines": [
+        607,
+        638,
+        680,
+        840,
+        1700,
+        1758,
+        2595,
+        2741,
+        2768
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2",
+        "RQ3"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 4,
+      "record_status": "classified"
+    },
+    {
+      "id": "P026",
+      "title": "AHA: A Vision-Language-Model for Detecting and Reasoning Over Failures in Robotic Manipulation",
+      "year": 2025,
+      "venue": "The Thirteenth International Conference on Learning Representations, ICLR 2025, Singapore, April 24-28, 2025",
+      "authors": [
+        "Jiafei Duan",
+        "Wilbert Pumacay",
+        "Nishanth Kumar",
+        "Yi Ru Wang",
+        "Shulin Tian",
+        "Wentao Yuan",
+        "Ranjay Krishna",
+        "Dieter Fox",
+        "Ajay Mandlekar",
+        "Yijie Guo"
+      ],
+      "doi": "",
+      "arxiv": "2410.00371",
+      "url": "https://openreview.net/forum?id=JVkdSi7Ekg",
+      "pdf_url": "https://arxiv.org/pdf/2410.00371",
+      "access_status": "已验证 PDF",
+      "domain": "Robotics",
+      "citation_key": "DBLP:conf/iclr/DuanPKWTYKFMG25",
+      "citation_number": 26,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        3,
+        5,
+        6
+      ],
+      "source_lines": [
+        1327,
+        1331,
+        1373,
+        1376,
+        1388,
+        1695,
+        1861,
+        1933,
+        1985,
+        2569,
+        2642
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "Robotics"
+      ],
+      "assignment_count": 4,
+      "record_status": "classified"
+    },
+    {
+      "id": "P027",
+      "title": "LLM-Agents Driven Automated Simulation Testing and Analysis of small Uncrewed Aerial Systems",
+      "year": 2025,
+      "venue": "",
+      "authors": [
+        "Venkata Sai Aswath Duvvuru",
+        "Bohan Zhang",
+        "Michael Vierhauser",
+        "Ankit Agrawal"
+      ],
+      "doi": "",
+      "arxiv": "2501.11864",
+      "url": "https://arxiv.org/abs/2501.11864",
+      "pdf_url": "https://arxiv.org/pdf/2501.11864",
+      "access_status": "已验证 PDF",
+      "domain": "UAV",
+      "citation_key": "DBLP:conf/icse/DuvvuruZV025",
+      "citation_number": 27,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        8,
+        9,
+        10
+      ],
+      "source_lines": [
+        452,
+        616,
+        634,
+        884,
+        923,
+        1129,
+        1190,
+        1193,
+        1227,
+        1232,
+        1264,
+        1330,
+        1358,
+        1694,
+        1698,
+        1701,
+        1819,
+        1825,
+        1831,
+        2088,
+        2091,
+        2149,
+        2158,
+        2268,
+        2327,
+        2355,
+        2415,
+        2466,
+        2601,
+        2658,
+        2673,
+        2746,
+        2799
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2",
+        "RQ3"
+      ],
+      "domains": [
+        "UAV"
+      ],
+      "assignment_count": 13,
+      "record_status": "classified"
+    },
+    {
+      "id": "P028",
+      "title": "Semantic Anomaly Detection with Large Language Models",
+      "year": 2023,
+      "venue": "CoRR",
+      "authors": [
+        "Amine Elhafsi",
+        "Rohan Sinha",
+        "Christopher Agia",
+        "Edward Schmerling",
+        "Issa Nesnas",
+        "Marco Pavone"
+      ],
+      "doi": "10.48550/ARXIV.2305.11307",
+      "arxiv": "2305.11307",
+      "url": "https://doi.org/10.48550/arXiv.2305.11307",
+      "pdf_url": "https://arxiv.org/pdf/2305.11307",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:journals/corr/abs-2305-11307",
+      "citation_number": 28,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        5
+      ],
+      "source_lines": [
+        1712,
+        1778
+      ],
+      "note": "",
+      "rqs": [
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 1,
+      "record_status": "classified"
+    },
+    {
+      "id": "P029",
+      "title": "ScenicNL: Generating Probabilistic Scenario Programs from Natural Language",
+      "year": 2024,
+      "venue": "CoRR",
+      "authors": [
+        "Karim Elmaaroufi",
+        "Devan Shanker",
+        "Ana Cismaru",
+        "Marcell Vazquez-Chanlatte",
+        "Alberto L. Sangiovanni-Vincentelli",
+        "Matei Zaharia",
+        "Sanjit A. Seshia"
+      ],
+      "doi": "10.48550/ARXIV.2405.03709",
+      "arxiv": "2405.03709",
+      "url": "https://doi.org/10.48550/arXiv.2405.03709",
+      "pdf_url": "https://arxiv.org/pdf/2405.03709",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:journals/corr/abs-2405-03709",
+      "citation_number": 29,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5,
+        7,
+        9,
+        10
+      ],
+      "source_lines": [
+        612,
+        704,
+        1129,
+        1687,
+        1690,
+        1715,
+        1729,
+        1736,
+        1781,
+        2087,
+        2119,
+        2414,
+        2454,
+        2566,
+        2575,
+        2595,
+        2741,
+        2769
+      ],
+      "note": "展示链接版本标题，稿件题名见后列",
+      "rqs": [
+        "RQ1",
+        "RQ2",
+        "RQ3"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 7,
+      "record_status": "classified"
+    },
+    {
+      "id": "P031",
+      "title": "AgentDrive: An Open Benchmark Dataset for Agentic AI Reasoning with LLM-Generated Scenarios in Autonomous Systems",
+      "year": 2026,
+      "venue": "",
+      "authors": [
+        "Mohamed Amine Ferrag",
+        "Abderrahmane Lakas",
+        "Merouane Debbah"
+      ],
+      "doi": "",
+      "arxiv": "2601.16964",
+      "url": "https://arxiv.org/abs/2601.16964",
+      "pdf_url": "https://arxiv.org/pdf/2601.16964",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "AgentDrive",
+      "citation_number": 31,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5
+      ],
+      "source_lines": [
+        606,
+        664,
+        665,
+        1687,
+        1729
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 2,
+      "record_status": "classified"
+    },
+    {
+      "id": "P032",
+      "title": "Grammar-Constrained Refinement of Safety Operational Rules Using Language in the Loop: What Could Go Wrong",
+      "year": 2026,
+      "venue": "Proceedings of the 21st International Conference on Software Engineering for Adaptive and Self-Managing Systems (SEAMS 2026)",
+      "authors": [
+        "Gaaloul, Khouloud",
+        "Ghazal, Zaid",
+        "Pulimi, Madhu Latha",
+        "Kathiravan, Sam Emmanuel"
+      ],
+      "doi": "10.1145/3788550.3794884",
+      "arxiv": "2604.23523",
+      "url": "https://arxiv.org/abs/2604.23523",
+      "pdf_url": "https://arxiv.org/pdf/2604.23523",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "gaaloul2026grammarconstrainedrefinement",
+      "citation_number": 32,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        4,
+        5,
+        9,
+        10
+      ],
+      "source_lines": [
+        1454,
+        1473,
+        1527,
+        1700,
+        1759,
+        2414,
+        2419,
+        2456,
+        2458,
+        2515,
+        2741,
+        2745,
+        2773,
+        2786
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2",
+        "RQ3"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 6,
+      "record_status": "classified"
+    },
+    {
+      "id": "P033",
+      "title": "LASER: Script Execution by Autonomous Agents for On-demand Traffic Simulation",
+      "year": 2024,
+      "venue": "CoRR",
+      "authors": [
+        "Hao Gao",
+        "Jingyue Wang",
+        "Wenyang Fang",
+        "Jingwei Xu",
+        "Yunpeng Huang",
+        "Taolue Chen",
+        "Xiaoxing Ma"
+      ],
+      "doi": "10.48550/ARXIV.2410.16197",
+      "arxiv": "2410.16197",
+      "url": "https://doi.org/10.48550/arXiv.2410.16197",
+      "pdf_url": "https://arxiv.org/pdf/2410.16197",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:journals/corr/abs-2410-16197",
+      "citation_number": 33,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        5,
+        8
+      ],
+      "source_lines": [
+        1707,
+        1768,
+        2265,
+        2287,
+        2566
+      ],
+      "note": "",
+      "rqs": [
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 2,
+      "record_status": "classified"
+    },
+    {
+      "id": "P034",
+      "title": "GENMANIP: LLM-driven Simulation for Generalizable Instruction-Following Manipulation",
+      "year": 2025,
+      "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition, CVPR 2025, Nashville, TN, USA, June 11-15, 2025",
+      "authors": [
+        "Ning Gao",
+        "Yilun Chen",
+        "Shuai Yang",
+        "Xinyi Chen",
+        "Yang Tian",
+        "Hao Li",
+        "Haifeng Huang",
+        "Hanqing Wang",
+        "Tai Wang",
+        "Jiangmiao Pang"
+      ],
+      "doi": "10.1109/CVPR52734.2025.01138",
+      "arxiv": "",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Gao_GENMANIP_LLM-driven_Simulation_for_Generalizable_Instruction-Following_Manipulation_CVPR_2025_paper.html",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Gao_GENMANIP_LLM-driven_Simulation_for_Generalizable_Instruction-Following_Manipulation_CVPR_2025_paper.pdf",
+      "access_status": "已验证 PDF",
+      "domain": "Robotics",
+      "citation_key": "DBLP:conf/cvpr/GaoCYCTLHWWP25",
+      "citation_number": 34,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5
+      ],
+      "source_lines": [
+        617,
+        997,
+        1689,
+        1863,
+        2566,
+        2569,
+        2605
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "Robotics"
+      ],
+      "assignment_count": 2,
+      "record_status": "classified"
+    },
+    {
+      "id": "P035",
+      "title": "PlannerForge: LLM Agents for Scenario-Based Testing of Motion Planners in Autonomous Driving",
+      "year": 2026,
+      "venue": "",
+      "authors": [
+        "Gao, Yuan",
+        "Müller, Sebastian",
+        "Piccinini, Mattia",
+        "Kaufeld, Marc",
+        "Zhang, Yuchen",
+        "Schäfer, Finn Rasmus",
+        "Song, Qunying",
+        "Betz, Johannes"
+      ],
+      "doi": "10.48550/arXiv.2609.08965",
+      "arxiv": "2609.08965",
+      "url": "https://arxiv.org/abs/2609.08965",
+      "pdf_url": "https://arxiv.org/pdf/2609.08965",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "gao2026plannerforge",
+      "citation_number": 35,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        2
+      ],
+      "source_lines": [
+        1189,
+        1204
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 1,
+      "record_status": "classified"
+    },
+    {
+      "id": "P036",
+      "title": "From Words to Collisions: LLM-Guided Evaluation and Adversarial Generation of Safety-Critical Driving Scenarios",
+      "year": 2025,
+      "venue": "",
+      "authors": [
+        "Yuan Gao",
+        "Mattia Piccinini",
+        "Korbinian Moller",
+        "Amr Alanwar",
+        "Johannes Betz"
+      ],
+      "doi": "",
+      "arxiv": "2502.02145",
+      "url": "https://arxiv.org/abs/2502.02145",
+      "pdf_url": "https://arxiv.org/pdf/2502.02145",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "gao2025wordscollisionsllmguidedevaluation",
+      "citation_number": 36,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5
+      ],
+      "source_lines": [
+        625,
+        630,
+        755,
+        783,
+        1712,
+        1778,
+        2613
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 3,
+      "record_status": "classified"
+    },
+    {
+      "id": "P038",
+      "title": "Agentic LLM-Driven Simulation Testing and Automated Analysis for Small Uncrewed Aerial Systems",
+      "year": 2026,
+      "venue": "",
+      "authors": [
+        "Jithin Garapati",
+        "Aaditya Shah",
+        "Bohan Zhang",
+        "Michael Vierhauser",
+        "Ankit Agrawal"
+      ],
+      "doi": "10.2139/ssrn.6537456",
+      "arxiv": "",
+      "url": "https://ssrn.com/abstract=6537456",
+      "pdf_url": "https://papers.ssrn.com/sol3/Delivery.cfm/af8260a7-2b8a-42c7-9f19-f3ceca3bbaf3-MECA.pdf?abstractid=6537456&mirid=1",
+      "access_status": "PDF 入口，全文未验证",
+      "domain": "UAV",
+      "citation_key": "garapati2026agentic",
+      "citation_number": 38,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        2,
+        3,
+        8,
+        9
+      ],
+      "source_lines": [
+        616,
+        884,
+        1190,
+        1193,
+        1227,
+        1232,
+        1326,
+        1330,
+        1355,
+        1358,
+        1388,
+        2268,
+        2327,
+        2415,
+        2466,
+        2601,
+        2623
+      ],
+      "note": "AutoSimTest 扩展稿，稿件独立引用并新增日志分析，保留独立条目",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "UAV"
+      ],
+      "assignment_count": 7,
+      "record_status": "classified"
+    },
+    {
+      "id": "P042",
+      "title": "SoVAR: Build Generalizable Scenarios from Accident Reports for Autonomous Driving Testing",
+      "year": 2024,
+      "venue": "Proceedings of the 39th IEEE/ACM International Conference on Automated Software Engineering, ASE 2024, Sacramento, CA, USA, October 27 - November 1, 2024",
+      "authors": [
+        "An Guo",
+        "Yuan Zhou",
+        "Haoxiang Tian",
+        "Chunrong Fang",
+        "Yunjian Sun",
+        "Weisong Sun",
+        "Xinyu Gao",
+        "Anh Tuan Luu",
+        "Yang Liu",
+        "Zhenyu Chen"
+      ],
+      "doi": "10.1145/3691620.3695037",
+      "arxiv": "2409.08081",
+      "url": "https://doi.org/10.1145/3691620.3695037",
+      "pdf_url": "https://arxiv.org/pdf/2409.08081",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:conf/kbse/00020TFSSGL0024",
+      "citation_number": 42,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5
+      ],
+      "source_lines": [
+        611,
+        691,
+        1697,
+        1754,
+        2595
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 2,
+      "record_status": "classified"
+    },
+    {
+      "id": "P044",
+      "title": "DoReMi: Grounding Language Model by Detecting and Recovering from Plan-Execution Misalignment",
+      "year": 2024,
+      "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems, IROS 2024, Abu Dhabi, United Arab Emirates, October 14-18, 2024",
+      "authors": [
+        "Yanjiang Guo",
+        "Yen-Jen Wang",
+        "Lihan Zha",
+        "Jianyu Chen"
+      ],
+      "doi": "10.1109/IROS58592.2024.10802284",
+      "arxiv": "2307.00329",
+      "url": "https://doi.org/10.1109/IROS58592.2024.10802284",
+      "pdf_url": "https://arxiv.org/pdf/2307.00329",
+      "access_status": "已验证 PDF",
+      "domain": "Robotics",
+      "citation_key": "DBLP:conf/iros/GuoWZC24",
+      "citation_number": 44,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        5,
+        6
+      ],
+      "source_lines": [
+        1689,
+        1695,
+        1699,
+        1861,
+        1863,
+        1870,
+        1935,
+        1997,
+        2575,
+        2626
+      ],
+      "note": "",
+      "rqs": [
+        "RQ2"
+      ],
+      "domains": [
+        "Robotics"
+      ],
+      "assignment_count": 4,
+      "record_status": "classified"
+    },
+    {
+      "id": "P045",
+      "title": "RisConFix: LLM-based Automated Repair of Risk-Prone Drone Configurations",
+      "year": 2025,
+      "venue": "",
+      "authors": [
+        "Liping Han",
+        "Tingting Nie",
+        "Le Yu",
+        "Mingzhe Hu",
+        "Tao Yue"
+      ],
+      "doi": "",
+      "arxiv": "2512.07122",
+      "url": "https://arxiv.org/abs/2512.07122",
+      "pdf_url": "https://arxiv.org/pdf/2512.07122",
+      "access_status": "已验证 PDF",
+      "domain": "UAV",
+      "citation_key": "han2025risconfixllmbasedautomatedrepair",
+      "citation_number": 45,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        4,
+        5
+      ],
+      "source_lines": [
+        1452,
+        1484,
+        1527,
+        1688,
+        1813,
+        2601
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "UAV"
+      ],
+      "assignment_count": 2,
+      "record_status": "classified"
+    },
+    {
+      "id": "P047",
+      "title": "LLM-Assisted Tool for Joint Generation of Formulas and Functions in Rule-Based Verification of Map Transformations",
+      "year": 2025,
+      "venue": "2025 IEEE/ACM 40th International Conference on Automated Software Engineering Workshops (ASEW)",
+      "authors": [
+        "Ruidi He",
+        "Yu Zhang",
+        "Meng Zhang",
+        "Andreas Rausch"
+      ],
+      "doi": "10.1109/ASEW67777.2025.00040",
+      "arxiv": "2511.01423",
+      "url": "https://arxiv.org/abs/2511.01423",
+      "pdf_url": "https://arxiv.org/pdf/2511.01423",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "he2025mapverification",
+      "citation_number": 47,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        5
+      ],
+      "source_lines": [
+        1690,
+        1709,
+        1738,
+        1775
+      ],
+      "note": "",
+      "rqs": [
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 2,
+      "record_status": "classified"
+    },
+    {
+      "id": "P049",
+      "title": "ODD-diLLMma: Driving Automation System ODD Compliance Checking using LLMs",
+      "year": 2024,
+      "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems, IROS 2024, Abu Dhabi, United Arab Emirates, October 14-18, 2024",
+      "authors": [
+        "Carl Hildebrandt",
+        "Trey Woodlief",
+        "Sebastian G. Elbaum"
+      ],
+      "doi": "10.1109/IROS58592.2024.10801369",
+      "arxiv": "",
+      "url": "https://par.nsf.gov/biblio/10596349",
+      "pdf_url": "https://par.nsf.gov/servlets/purl/10596349",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:conf/iros/HildebrandtWE24",
+      "citation_number": 49,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5
+      ],
+      "source_lines": [
+        627,
+        762,
+        1693,
+        1741
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 2,
+      "record_status": "classified"
+    },
+    {
+      "id": "P050",
+      "title": "Interactive Robot Action Replanning using Multimodal LLM Trained from Human Demonstration Videos",
+      "year": 2025,
+      "venue": "2025 IEEE International Conference on Acoustics, Speech and Signal Processing, ICASSP 2025, Hyderabad, India, April 6-11, 2025",
+      "authors": [
+        "Chiori Hori",
+        "Motonari Kambara",
+        "Komei Sugiura",
+        "Kei Ota",
+        "Sameer Khurana",
+        "Siddarth Jain",
+        "Radu Corcodel",
+        "Devesh K. Jha",
+        "Diego Romeres",
+        "Jonathan Le Roux"
+      ],
+      "doi": "10.1109/ICASSP49660.2025.10887717",
+      "arxiv": "",
+      "url": "https://www.merl.com/publications/TR2025-034",
+      "pdf_url": "https://www.merl.com/publications/docs/TR2025-034.pdf",
+      "access_status": "已验证 PDF",
+      "domain": "Robotics",
+      "citation_key": "DBLP:conf/icassp/HoriKSOKJCJRR25",
+      "citation_number": 50,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        6
+      ],
+      "source_lines": [
+        617,
+        998,
+        1935,
+        1997,
+        2563,
+        2626
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "Robotics"
+      ],
+      "assignment_count": 2,
+      "record_status": "classified"
+    },
+    {
+      "id": "P052",
+      "title": "Driving Through Uncertainty: Risk-Averse Control with LLM Commonsense for Autonomous Driving under Perception Deficits",
+      "year": 2025,
+      "venue": "CoRR",
+      "authors": [
+        "Yuting Hu",
+        "Chenhui Xu",
+        "Ruiyang Qin",
+        "Dancheng Liu",
+        "Amir Nassereldine",
+        "Yiyu Shi",
+        "Jinjun Xiong"
+      ],
+      "doi": "10.48550/ARXIV.2503.07020",
+      "arxiv": "2503.07020",
+      "url": "https://doi.org/10.48550/arXiv.2503.07020",
+      "pdf_url": "https://arxiv.org/pdf/2503.07020",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:journals/corr/abs-2503-07020",
+      "citation_number": 52,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        4
+      ],
+      "source_lines": [
+        1451,
+        1467,
+        1527
+      ],
+      "note": "展示链接版本标题，稿件题名见后列",
+      "rqs": [
+        "RQ1"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 1,
+      "record_status": "classified"
+    },
+    {
+      "id": "P053",
+      "title": "GenSim2: Scaling Robot Data Generation with Multi-modal and Reasoning LLMs",
+      "year": 2024,
+      "venue": "Conference on Robot Learning, 6-9 November 2024, Munich, Germany",
+      "authors": [
+        "Pu Hua",
+        "Minghuan Liu",
+        "Annabella Macaluso",
+        "Yunfeng Lin",
+        "Weinan Zhang",
+        "Huazhe Xu",
+        "Lirui Wang"
+      ],
+      "doi": "",
+      "arxiv": "2410.03645",
+      "url": "https://proceedings.mlr.press/v270/hua25a.html",
+      "pdf_url": "https://arxiv.org/pdf/2410.03645",
+      "access_status": "已验证 PDF",
+      "domain": "Robotics",
+      "citation_key": "DBLP:conf/corl/HuaLMLZXW24",
+      "citation_number": 53,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5,
+        9
+      ],
+      "source_lines": [
+        620,
+        635,
+        1004,
+        1082,
+        1692,
+        1695,
+        1702,
+        1711,
+        1861,
+        1865,
+        1872,
+        1878,
+        2413,
+        2482,
+        2566,
+        2605
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "Robotics"
+      ],
+      "assignment_count": 7,
+      "record_status": "classified"
+    },
+    {
+      "id": "P054",
+      "title": "Video Perception Models for 3D Scene Synthesis",
+      "year": 2025,
+      "venue": "CoRR",
+      "authors": [
+        "Rui Huang",
+        "Guangyao Zhai",
+        "Zuria Bauer",
+        "Marc Pollefeys",
+        "Federico Tombari",
+        "Leonidas J. Guibas",
+        "Gao Huang",
+        "Francis Engelmann"
+      ],
+      "doi": "10.48550/ARXIV.2506.20601",
+      "arxiv": "2506.20601",
+      "url": "https://doi.org/10.48550/arXiv.2506.20601",
+      "pdf_url": "https://arxiv.org/pdf/2506.20601",
+      "access_status": "已验证 PDF",
+      "domain": "Robotics",
+      "citation_key": "DBLP:journals/corr/abs-2506-20601",
+      "citation_number": 54,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5
+      ],
+      "source_lines": [
+        628,
+        1053,
+        1134,
+        1695,
+        1861,
+        2566,
+        2605
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "Robotics"
+      ],
+      "assignment_count": 2,
+      "record_status": "classified"
+    },
+    {
+      "id": "P055",
+      "title": "DriveSOTIF: Advancing Perception SOTIF Through Multimodal Large Language Models",
+      "year": 2025,
+      "venue": "CoRR",
+      "authors": [
+        "Shucheng Huang",
+        "Freda Shi",
+        "Chen Sun",
+        "Jiaming Zhong",
+        "Minghao Ning",
+        "Yufeng Yang",
+        "Yukun Lu",
+        "Hong Wang",
+        "Amir Khajepour"
+      ],
+      "doi": "10.48550/ARXIV.2505.07084",
+      "arxiv": "2505.07084",
+      "url": "https://doi.org/10.48550/arXiv.2505.07084",
+      "pdf_url": "https://arxiv.org/pdf/2505.07084",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:journals/corr/abs-2505-07084",
+      "citation_number": 55,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        6
+      ],
+      "source_lines": [
+        1934,
+        1957
+      ],
+      "note": "",
+      "rqs": [
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 1,
+      "record_status": "classified"
+    },
+    {
+      "id": "P057",
+      "title": "RAIDER: Tool-Equipped Large Language Model Agent for Robotic Action Issue Detection, Explanation and Recovery",
+      "year": 2025,
+      "venue": "CoRR",
+      "authors": [
+        "Silvia Izquierdo-Badiola",
+        "Carlos Rizzo",
+        "Guillem Alenyà"
+      ],
+      "doi": "10.48550/ARXIV.2503.17703",
+      "arxiv": "2503.17703",
+      "url": "https://doi.org/10.48550/arXiv.2503.17703",
+      "pdf_url": "https://arxiv.org/pdf/2503.17703",
+      "access_status": "已验证 PDF",
+      "domain": "Robotics",
+      "citation_key": "DBLP:journals/corr/abs-2503-17703",
+      "citation_number": 57,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5,
+        9,
+        10
+      ],
+      "source_lines": [
+        624,
+        1033,
+        1689,
+        1702,
+        1863,
+        1872,
+        2416,
+        2490,
+        2575,
+        2642,
+        2747,
+        2815
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2",
+        "RQ3"
+      ],
+      "domains": [
+        "Robotics"
+      ],
+      "assignment_count": 5,
+      "record_status": "classified"
+    },
+    {
+      "id": "P059",
+      "title": "Txt2Sce: Scenario Generation for Autonomous Driving System Testing Based on Textual Reports",
+      "year": 2025,
+      "venue": "",
+      "authors": [
+        "Pin Ji",
+        "Yang Feng",
+        "Zongtai Li",
+        "Xiangchi Zhou",
+        "Jia Liu",
+        "Jun Sun",
+        "Zhihong Zhao"
+      ],
+      "doi": "",
+      "arxiv": "2509.02150",
+      "url": "https://arxiv.org/abs/2509.02150",
+      "pdf_url": "https://arxiv.org/pdf/2509.02150",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "ji2025txt2sce",
+      "citation_number": 59,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1
+      ],
+      "source_lines": [
+        618,
+        736,
+        2595
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 1,
+      "record_status": "classified"
+    },
+    {
+      "id": "P060",
+      "title": "Towards Lawful Autonomous Driving: Deriving Scenario-Aware Driving Requirements from Traffic Laws and Regulations",
+      "year": 2026,
+      "venue": "",
+      "authors": [
+        "Jian, Bowen",
+        "Yu, Rongjie",
+        "Wang, Hong",
+        "Wang, Liqiang",
+        "Zou, Zihang"
+      ],
+      "doi": "10.48550/arXiv.2604.24562",
+      "arxiv": "2604.24562",
+      "url": "https://arxiv.org/abs/2604.24562",
+      "pdf_url": "https://arxiv.org/pdf/2604.24562",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "jian2026lawfulautonomousdriving",
+      "citation_number": 60,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        2,
+        5,
+        6,
+        10
+      ],
+      "source_lines": [
+        638,
+        840,
+        1192,
+        1215,
+        1264,
+        1707,
+        1770,
+        1934,
+        1957,
+        2595,
+        2740,
+        2764
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2",
+        "RQ3"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 5,
+      "record_status": "classified"
+    },
+    {
+      "id": "P061",
+      "title": "SceneDiffuser: Efficient and Controllable Driving Simulation Initialization and Rollout",
+      "year": 2024,
+      "venue": "CoRR",
+      "authors": [
+        "Chiyu Max Jiang",
+        "Yijing Bai",
+        "Andre Cornman",
+        "Christopher Davis",
+        "Xiukun Huang",
+        "Hong Jeon",
+        "Sakshum Kulshrestha",
+        "John Lambert",
+        "Shuangyu Li",
+        "Xuanyu Zhou",
+        "Carlos Fuertes",
+        "Chang Yuan",
+        "Mingxing Tan",
+        "Yin Zhou",
+        "Dragomir Anguelov"
+      ],
+      "doi": "10.48550/ARXIV.2412.12129",
+      "arxiv": "2412.12129",
+      "url": "https://doi.org/10.48550/arXiv.2412.12129",
+      "pdf_url": "https://arxiv.org/pdf/2412.12129",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:journals/corr/abs-2412-12129",
+      "citation_number": 61,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5
+      ],
+      "source_lines": [
+        606,
+        664,
+        665,
+        1697,
+        1754
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 2,
+      "record_status": "classified"
+    },
+    {
+      "id": "P062",
+      "title": "AnchorDrive: LLM Scenario Rollout with Anchor-Guided Diffusion Regeneration for Safety-Critical Scenario Generation",
+      "year": 2026,
+      "venue": "",
+      "authors": [
+        "Jiang, Zhulin",
+        "Li, Zetao",
+        "Wang, Cheng",
+        "Wang, Ziwen",
+        "Xiong, Chen"
+      ],
+      "doi": "10.48550/arXiv.2603.02542",
+      "arxiv": "2603.02542",
+      "url": "https://arxiv.org/abs/2603.02542",
+      "pdf_url": "https://arxiv.org/pdf/2603.02542",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "jiang2026anchordrive",
+      "citation_number": 62,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5,
+        8,
+        10
+      ],
+      "source_lines": [
+        615,
+        618,
+        622,
+        627,
+        633,
+        722,
+        736,
+        749,
+        762,
+        791,
+        1709,
+        1773,
+        2267,
+        2307,
+        2745,
+        2784
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2",
+        "RQ3"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 8,
+      "record_status": "classified"
+    },
+    {
+      "id": "P066",
+      "title": "Llm-based autonomous automotive testing simulation with claude 3.5 sonnet",
+      "year": 2025,
+      "venue": "2025 11th International Conference on Communication and Signal Processing (ICCSP)",
+      "authors": [
+        "Kumar, P",
+        "Dineshkumar, Mithun",
+        "others"
+      ],
+      "doi": "",
+      "arxiv": "",
+      "url": "https://ieeexplore.ieee.org/document/11088758",
+      "pdf_url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11088758",
+      "access_status": "PDF 入口，全文未验证",
+      "domain": "ADS",
+      "citation_key": "P2025",
+      "citation_number": 66,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1
+      ],
+      "source_lines": [
+        612,
+        704,
+        2595
+      ],
+      "note": "已定位 IEEE 文章号，PDF 需从出版社获取",
+      "rqs": [
+        "RQ1"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 1,
+      "record_status": "classified"
+    },
+    {
+      "id": "P067",
+      "title": "Traj-LLM: A New Exploration for Empowering Trajectory Prediction with Pre-trained Large Language Models",
+      "year": 2024,
+      "venue": "CoRR",
+      "authors": [
+        "Zhengxing Lan",
+        "Hongbo Li",
+        "Lingshan Liu",
+        "Bo Fan",
+        "Yisheng Lv",
+        "Yilong Ren",
+        "Zhiyong Cui"
+      ],
+      "doi": "10.48550/ARXIV.2405.04909",
+      "arxiv": "2405.04909",
+      "url": "https://doi.org/10.48550/arXiv.2405.04909",
+      "pdf_url": "https://arxiv.org/pdf/2405.04909",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:journals/corr/abs-2405-04909",
+      "citation_number": 67,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        6
+      ],
+      "source_lines": [
+        1934,
+        1957
+      ],
+      "note": "",
+      "rqs": [
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 1,
+      "record_status": "classified"
+    },
+    {
+      "id": "P068",
+      "title": "Are Requirements Really All You Need? A Case Study of LLM-Driven Configuration Code Generation for Automotive Simulations",
+      "year": 2025,
+      "venue": "",
+      "authors": [
+        "Lebioda, Krzysztof",
+        "Petrovic, Nenad",
+        "Pan, Fengjunjie",
+        "Zolfaghari, Vahid",
+        "Schamschurko, André",
+        "Knoll, Alois"
+      ],
+      "doi": "10.48550/arXiv.2505.13263",
+      "arxiv": "2505.13263",
+      "url": "https://arxiv.org/abs/2505.13263",
+      "pdf_url": "https://arxiv.org/pdf/2505.13263",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "lebioda2025requirements",
+      "citation_number": 68,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        2
+      ],
+      "source_lines": [
+        1189,
+        1204
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 1,
+      "record_status": "classified"
+    },
+    {
+      "id": "P070",
+      "title": "Extracting Formal Specifications from Documents Using LLMs for Automated Testing",
+      "year": 2025,
+      "venue": "",
+      "authors": [
+        "Hui Li",
+        "Zhen Dong",
+        "Siao Wang",
+        "Hui Zhang",
+        "Liwei Shen",
+        "Xin Peng",
+        "Dongdong She"
+      ],
+      "doi": "",
+      "arxiv": "2504.01294",
+      "url": "https://arxiv.org/abs/2504.01294",
+      "pdf_url": "https://arxiv.org/pdf/2504.01294",
+      "access_status": "已验证 PDF",
+      "domain": "UAV",
+      "citation_key": "li2025extractingformalspecificationsdocuments",
+      "citation_number": 70,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5,
+        8,
+        9,
+        10
+      ],
+      "source_lines": [
+        638,
+        639,
+        840,
+        934,
+        1688,
+        1701,
+        1708,
+        1813,
+        1831,
+        1840,
+        2268,
+        2327,
+        2420,
+        2471,
+        2623,
+        2661,
+        2676,
+        2742,
+        2794
+      ],
+      "note": "原表 1 同时列入 ADS 和 UAV；正文 §4.1.2 指向 ArduPilot/PX4，领域视图暂归 UAV，表格视图保留两处",
+      "rqs": [
+        "RQ1",
+        "RQ2",
+        "RQ3"
+      ],
+      "domains": [
+        "ADS",
+        "UAV"
+      ],
+      "assignment_count": 8,
+      "record_status": "classified"
+    },
+    {
+      "id": "P072",
+      "title": "CrashAgent: Crash Scenario Generation via Multi-modal Reasoning",
+      "year": 2025,
+      "venue": "CoRR",
+      "authors": [
+        "Miao Li",
+        "Wenhao Ding",
+        "Haohong Lin",
+        "Yiqi Lyu",
+        "Yihang Yao",
+        "Yuyou Zhang",
+        "Ding Zhao"
+      ],
+      "doi": "10.48550/ARXIV.2505.18341",
+      "arxiv": "2505.18341",
+      "url": "https://doi.org/10.48550/arXiv.2505.18341",
+      "pdf_url": "https://arxiv.org/pdf/2505.18341",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:journals/corr/abs-2505-18341",
+      "citation_number": 72,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5,
+        8
+      ],
+      "source_lines": [
+        611,
+        693,
+        1715,
+        1781,
+        2267,
+        2307
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 3,
+      "record_status": "classified"
+    },
+    {
+      "id": "P074",
+      "title": "Diverse human driving vehicle simulation in background traffic for autonomous driving tests",
+      "year": 2026,
+      "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "authors": [
+        "Li, Wendi",
+        "Wu, Hao",
+        "Gao, Han",
+        "Mao, Bing",
+        "Xu, Fengyuan",
+        "Zhong, Sheng"
+      ],
+      "doi": "10.1609/aaai.v40i43.40950",
+      "arxiv": "",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40950",
+      "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/view/40950/44911",
+      "access_status": "PDF 入口，全文未验证",
+      "domain": "ADS",
+      "citation_key": "HDSim",
+      "citation_number": 74,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5
+      ],
+      "source_lines": [
+        607,
+        680,
+        1700,
+        1757,
+        2595
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 2,
+      "record_status": "classified"
+    },
+    {
+      "id": "P075",
+      "title": "MAVAudit-Graph: A Multi-Agent System for Autonomous UAV Security Testing",
+      "year": 2026,
+      "venue": "2026 9th International Conference on Advanced Algorithms and Control Engineering (ICAACE)",
+      "authors": [
+        "Li, Yi",
+        "Zhang, Tao"
+      ],
+      "doi": "10.1109/ICAACE69793.2026.11508891",
+      "arxiv": "",
+      "url": "https://ieeexplore.ieee.org/document/11508891",
+      "pdf_url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11508891",
+      "access_status": "PDF 入口，全文未验证",
+      "domain": "UAV",
+      "citation_key": "MAVAudit-Graph",
+      "citation_number": 75,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        2
+      ],
+      "source_lines": [
+        1190,
+        1227,
+        2601
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1"
+      ],
+      "domains": [
+        "UAV"
+      ],
+      "assignment_count": 1,
+      "record_status": "classified"
+    },
+    {
+      "id": "P077",
+      "title": "AutoMT: A Multi-Agent LLM Framework for Automated Metamorphic Testing of Autonomous Driving Systems",
+      "year": 2025,
+      "venue": "",
+      "authors": [
+        "Linfeng Liang",
+        "Chenkai Tan",
+        "Yao Deng",
+        "Yingfeng Cai",
+        "T. Y. Chen",
+        "Xi Zheng"
+      ],
+      "doi": "",
+      "arxiv": "2510.19438",
+      "url": "https://arxiv.org/abs/2510.19438",
+      "pdf_url": "https://arxiv.org/pdf/2510.19438",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "liang2025automt",
+      "citation_number": 77,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5,
+        8,
+        9
+      ],
+      "source_lines": [
+        615,
+        622,
+        638,
+        721,
+        749,
+        840,
+        1687,
+        1697,
+        1703,
+        1707,
+        1717,
+        1729,
+        1754,
+        1762,
+        1770,
+        1789,
+        1884,
+        2267,
+        2307,
+        2414,
+        2456
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 10,
+      "record_status": "classified"
+    },
+    {
+      "id": "P078",
+      "title": "DroneTest-Copilot: AGI-Powered Automated Detection and Repair of Flaws in Drone Autotest Suites",
+      "year": 2026,
+      "venue": "IEEE Transactions on Network Science and Engineering",
+      "authors": [
+        "Liang, Ziyi",
+        "Hu, Lei",
+        "Fan, Qiyuan",
+        "Yuan, Bin",
+        "Zhang, Qiankun",
+        "Zou, Deqing",
+        "Jin, Hai"
+      ],
+      "doi": "10.1109/TNSE.2026.3653678",
+      "arxiv": "",
+      "url": "https://ieeexplore.ieee.org/document/11348971",
+      "pdf_url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11348971",
+      "access_status": "PDF 入口，全文未验证",
+      "domain": "UAV",
+      "citation_key": "liang_dronetest-copilot_2026",
+      "citation_number": 78,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5,
+        7
+      ],
+      "source_lines": [
+        623,
+        634,
+        902,
+        923,
+        1134,
+        1688,
+        1691,
+        1694,
+        1813,
+        1816,
+        1819,
+        2088,
+        2149
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "UAV"
+      ],
+      "assignment_count": 6,
+      "record_status": "classified"
+    },
+    {
+      "id": "P079",
+      "title": "FailSafe: Reasoning and Recovery from Failures in Vision-Language-Action Models",
+      "year": 2025,
+      "venue": "",
+      "authors": [
+        "Lin, Zijun",
+        "Duan, Jiafei",
+        "Fang, Haoquan",
+        "Fox, Dieter",
+        "Krishna, Ranjay",
+        "Tan, Cheston",
+        "Wen, Bihan"
+      ],
+      "doi": "10.48550/arXiv.2510.01642",
+      "arxiv": "2510.01642",
+      "url": "https://arxiv.org/abs/2510.01642",
+      "pdf_url": "https://arxiv.org/pdf/2510.01642",
+      "access_status": "已验证 PDF",
+      "domain": "Robotics",
+      "citation_key": "lin2025failsafe",
+      "citation_number": 79,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        2,
+        4,
+        6
+      ],
+      "source_lines": [
+        1194,
+        1247,
+        1453,
+        1505,
+        1933,
+        1986,
+        2605
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "Robotics"
+      ],
+      "assignment_count": 3,
+      "record_status": "classified"
+    },
+    {
+      "id": "P081",
+      "title": "LLM-Based Semantic Modeling and Cooperative Evolutionary Fuzzing for Traffic Violation Scenario Generation",
+      "year": 2025,
+      "venue": "2025 32nd Asia-Pacific Software Engineering Conference (APSEC)",
+      "authors": [
+        "Liu, Yangyang",
+        "Li, Xinyu",
+        "Xiao, Yan",
+        "Zhang, Miao",
+        "Zhang, Pengcheng"
+      ],
+      "doi": "10.1109/APSEC66846.2025.00060",
+      "arxiv": "2610.02222",
+      "url": "https://doi.org/10.1109/APSEC66846.2025.00060",
+      "pdf_url": "https://arxiv.org/pdf/2610.02222",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "SLaFE",
+      "citation_number": 81,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5,
+        10
+      ],
+      "source_lines": [
+        606,
+        664,
+        665,
+        1687,
+        1697,
+        1729,
+        1754,
+        2595,
+        2741,
+        2776
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2",
+        "RQ3"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 4,
+      "record_status": "classified"
+    },
+    {
+      "id": "P082",
+      "title": "REFLECT: Summarizing Robot Experiences for Failure Explanation and Correction",
+      "year": 2023,
+      "venue": "Conference on Robot Learning, CoRL 2023, 6-9 November 2023, Atlanta, GA, USA",
+      "authors": [
+        "Zeyi Liu",
+        "Arpit Bahety",
+        "Shuran Song"
+      ],
+      "doi": "",
+      "arxiv": "",
+      "url": "https://proceedings.mlr.press/v229/liu23g.html",
+      "pdf_url": "https://proceedings.mlr.press/v229/liu23g/liu23g.pdf",
+      "access_status": "已验证 PDF",
+      "domain": "Robotics",
+      "citation_key": "DBLP:conf/corl/LiuBS23",
+      "citation_number": 82,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        3,
+        4,
+        5
+      ],
+      "source_lines": [
+        1327,
+        1331,
+        1373,
+        1376,
+        1388,
+        1456,
+        1518,
+        1689,
+        1695,
+        1861,
+        1863,
+        2566,
+        2605
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "Robotics"
+      ],
+      "assignment_count": 5,
+      "record_status": "classified"
+    },
+    {
+      "id": "P083",
+      "title": "Controllable Traffic Simulation through LLM-Guided Hierarchical Reasoning and Refinement",
+      "year": 2024,
+      "venue": "CoRR",
+      "authors": [
+        "Zhiyuan Liu",
+        "Leheng Li",
+        "Yuning Wang",
+        "Haotian Lin",
+        "Zhizhe Liu",
+        "Lei He",
+        "Jianqiang Wang"
+      ],
+      "doi": "10.48550/ARXIV.2409.15135",
+      "arxiv": "2409.15135",
+      "url": "https://doi.org/10.48550/arXiv.2409.15135",
+      "pdf_url": "https://arxiv.org/pdf/2409.15135",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:journals/corr/abs-2409-15135",
+      "citation_number": 83,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5
+      ],
+      "source_lines": [
+        618,
+        736,
+        1709,
+        1775
+      ],
+      "note": "展示链接版本标题，稿件题名见后列",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 2,
+      "record_status": "classified"
+    },
+    {
+      "id": "P084",
+      "title": "Realistic Corner Case Generation for Autonomous Vehicles with Multimodal Large Language Model",
+      "year": 2024,
+      "venue": "CoRR",
+      "authors": [
+        "Qiujing Lu",
+        "Meng Ma",
+        "Ximiao Dai",
+        "Xuanhan Wang",
+        "Shuo Feng"
+      ],
+      "doi": "10.48550/ARXIV.2412.00243",
+      "arxiv": "2412.00243",
+      "url": "https://doi.org/10.48550/arXiv.2412.00243",
+      "pdf_url": "https://arxiv.org/pdf/2412.00243",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:journals/corr/abs-2412-00243",
+      "citation_number": 84,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5
+      ],
+      "source_lines": [
+        618,
+        736,
+        1700,
+        1707,
+        1709,
+        1758,
+        1768,
+        1773
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 4,
+      "record_status": "classified"
+    },
+    {
+      "id": "P085",
+      "title": "Multimodal Large Language Model Driven Scenario Testing for Autonomous Vehicles",
+      "year": 2024,
+      "venue": "CoRR",
+      "authors": [
+        "Qiujing Lu",
+        "Xuanhan Wang",
+        "Yiwei Jiang",
+        "Guangming Zhao",
+        "Mingyue Ma",
+        "Shuo Feng"
+      ],
+      "doi": "10.48550/ARXIV.2409.06450",
+      "arxiv": "2409.06450",
+      "url": "https://doi.org/10.48550/arXiv.2409.06450",
+      "pdf_url": "https://arxiv.org/pdf/2409.06450",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:journals/corr/abs-2409-06450",
+      "citation_number": 85,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5,
+        7
+      ],
+      "source_lines": [
+        618,
+        633,
+        736,
+        791,
+        1697,
+        1709,
+        1754,
+        1773,
+        2090,
+        2132,
+        2563
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 5,
+      "record_status": "classified"
+    },
+    {
+      "id": "P086",
+      "title": "DiaVio: LLM-Empowered Diagnosis of Safety Violations in ADS Simulation Testing",
+      "year": 2024,
+      "venue": "Proceedings of the 33rd ACM SIGSOFT International Symposium on Software Testing and Analysis, ISSTA 2024, Vienna, Austria, September 16-20, 2024",
+      "authors": [
+        "You Lu",
+        "Yifan Tian",
+        "Yuyang Bi",
+        "Bihuan Chen",
+        "Xin Peng"
+      ],
+      "doi": "10.1145/3650212.3652135",
+      "arxiv": "",
+      "url": "https://dl.acm.org/doi/10.1145/3650212.3652135",
+      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3650212.3652135",
+      "access_status": "PDF 入口，全文未验证",
+      "domain": "ADS",
+      "citation_key": "DBLP:conf/issta/LuTBCP24",
+      "citation_number": 86,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        3,
+        6
+      ],
+      "source_lines": [
+        1329,
+        1344,
+        1388,
+        1934,
+        1957,
+        2018,
+        2595
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 2,
+      "record_status": "classified"
+    },
+    {
+      "id": "P087",
+      "title": "SAFE: Harnessing LLM for Scenario-Driven ADS Testing from Multimodal Crash Data",
+      "year": 2025,
+      "venue": "",
+      "authors": [
+        "Siwei Luo",
+        "Yang Zhang",
+        "Yao Deng",
+        "Linfeng Liang",
+        "Xi Zheng"
+      ],
+      "doi": "",
+      "arxiv": "2502.02025",
+      "url": "https://arxiv.org/abs/2502.02025",
+      "pdf_url": "https://arxiv.org/pdf/2502.02025",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "luo2025safeharnessingllmscenariodriven, DBLP:journals/corr/abs-2502-02025",
+      "citation_number": null,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5,
+        10
+      ],
+      "source_lines": [
+        611,
+        612,
+        691,
+        704,
+        1697,
+        1707,
+        1718,
+        1754,
+        1769,
+        1794,
+        2566,
+        2595,
+        2745,
+        2782
+      ],
+      "note": "同一文章的不同引用键（[87], [88]）",
+      "rqs": [
+        "RQ1",
+        "RQ2",
+        "RQ3"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 6,
+      "record_status": "classified"
+    },
+    {
+      "id": "P088",
+      "title": "Test Suite Augmentation using Language Models -Applying RAG to Improve Robustness Verification",
+      "year": 2024,
+      "venue": "ERTS2024",
+      "authors": [
+        "Mackay, Adam"
+      ],
+      "doi": "",
+      "arxiv": "",
+      "url": "https://hal.science/hal-04615832",
+      "pdf_url": "https://hal.science/hal-04615832v1/file/ERTS%20-%20long%20paper%20-%202024.pdf",
+      "access_status": "PDF 入口，全文未验证",
+      "domain": "Cross-domain",
+      "citation_key": "mackay:hal-04615832",
+      "citation_number": 89,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5,
+        7
+      ],
+      "source_lines": [
+        618,
+        619,
+        736,
+        891,
+        1690,
+        1738,
+        2088,
+        2149,
+        2636,
+        2639
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS",
+        "UAV"
+      ],
+      "assignment_count": 4,
+      "record_status": "classified"
+    },
+    {
+      "id": "P090",
+      "title": "SocRATES: Towards Automated Scenario-based Testing of Social Navigation Algorithms",
+      "year": 2024,
+      "venue": "CoRR",
+      "authors": [
+        "Shashank Rao Marpally",
+        "Pranav Goyal",
+        "Harold Soh"
+      ],
+      "doi": "10.48550/ARXIV.2412.19595",
+      "arxiv": "2412.19595",
+      "url": "https://doi.org/10.48550/arXiv.2412.19595",
+      "pdf_url": "https://arxiv.org/pdf/2412.19595",
+      "access_status": "已验证 PDF",
+      "domain": "Robotics",
+      "citation_key": "DBLP:journals/corr/abs-2412-19595",
+      "citation_number": 91,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5
+      ],
+      "source_lines": [
+        620,
+        635,
+        641,
+        1004,
+        1081,
+        1116,
+        1689,
+        1692,
+        1699,
+        1702,
+        1863,
+        1865,
+        1870,
+        1872,
+        2566,
+        2605
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "Robotics"
+      ],
+      "assignment_count": 7,
+      "record_status": "classified"
+    },
+    {
+      "id": "P091",
+      "title": "LLM-attacker: Enhancing Closed-loop Adversarial Scenario Generation for Autonomous Driving with Large Language Models",
+      "year": 2025,
+      "venue": "CoRR",
+      "authors": [
+        "Yuewen Mei",
+        "Tong Nie",
+        "Jian Sun",
+        "Ye Tian"
+      ],
+      "doi": "10.48550/ARXIV.2501.15850",
+      "arxiv": "2501.15850",
+      "url": "https://doi.org/10.48550/arXiv.2501.15850",
+      "pdf_url": "https://arxiv.org/pdf/2501.15850",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:journals/corr/abs-2501-15850",
+      "citation_number": 92,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5,
+        8
+      ],
+      "source_lines": [
+        633,
+        791,
+        1717,
+        1789,
+        2267,
+        2307,
+        2613,
+        2655,
+        2670
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 3,
+      "record_status": "classified"
+    },
+    {
+      "id": "P092",
+      "title": "Seeking to Collide: Online Safety-Critical Scenario Generation for Autonomous Driving with Retrieval Augmented Large Language Models",
+      "year": 2025,
+      "venue": "CoRR",
+      "authors": [
+        "Yuewen Mei",
+        "Tong Nie",
+        "Jian Sun",
+        "Ye Tian"
+      ],
+      "doi": "10.48550/ARXIV.2505.00972",
+      "arxiv": "2505.00972",
+      "url": "https://doi.org/10.48550/arXiv.2505.00972",
+      "pdf_url": "https://arxiv.org/pdf/2505.00972",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:journals/corr/abs-2505-00972",
+      "citation_number": 93,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5,
+        7
+      ],
+      "source_lines": [
+        618,
+        633,
+        736,
+        791,
+        1703,
+        1762,
+        2094,
+        2138,
+        2199
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 4,
+      "record_status": "classified"
+    },
+    {
+      "id": "P093",
+      "title": "INPROVF: Leveraging Large Language Models to Repair High-level Robot Controllers from Assumption Violations",
+      "year": 2025,
+      "venue": "CoRR",
+      "authors": [
+        "Qian Meng",
+        "Jin Peng Zhou",
+        "Kilian Q. Weinberger",
+        "Hadas Kress-Gazit"
+      ],
+      "doi": "10.48550/ARXIV.2503.13660",
+      "arxiv": "2503.13660",
+      "url": "https://doi.org/10.48550/arXiv.2503.13660",
+      "pdf_url": "https://arxiv.org/pdf/2503.13660",
+      "access_status": "已验证 PDF",
+      "domain": "Robotics",
+      "citation_key": "DBLP:journals/corr/abs-2503-13660",
+      "citation_number": 94,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        4,
+        5,
+        9
+      ],
+      "source_lines": [
+        1453,
+        1505,
+        1527,
+        1689,
+        1692,
+        1863,
+        1865,
+        2421,
+        2496,
+        2515,
+        2566,
+        2626
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "Robotics"
+      ],
+      "assignment_count": 4,
+      "record_status": "classified"
+    },
+    {
+      "id": "P094",
+      "title": "BlindSpotFuzz: Testing Autonomous Driving Systems through Blind-Spot-Guided Fuzzing",
+      "year": 2026,
+      "venue": "Automated Software Engineering",
+      "authors": [
+        "Moussa, Sali",
+        "Ma, Junyan",
+        "Abbasi, Muhammad Umer"
+      ],
+      "doi": "10.1007/s10515-026-00597-x",
+      "arxiv": "",
+      "url": "https://link.springer.com/article/10.1007/s10515-026-00597-x",
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/s10515-026-00597-x.pdf",
+      "access_status": "PDF 入口，全文未验证",
+      "domain": "ADS",
+      "citation_key": "moussa2026blindspotfuzz",
+      "citation_number": 95,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5,
+        10
+      ],
+      "source_lines": [
+        611,
+        630,
+        692,
+        783,
+        1687,
+        1690,
+        1729,
+        1736,
+        2595,
+        2741,
+        2774
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2",
+        "RQ3"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 5,
+      "record_status": "classified"
+    },
+    {
+      "id": "P096",
+      "title": "\"Don't Forget to Put the Milk Back!\" Dataset for Enabling Embodied Agents to Detect Anomalous Situations",
+      "year": 2024,
+      "venue": "IEEE Robotics Autom. Lett.",
+      "authors": [
+        "Mullen, Jr., James F.",
+        "Prasoon Goyal",
+        "Robinson Piramuthu",
+        "Michael Johnston",
+        "Dinesh Manocha",
+        "Reza Ghanadan"
+      ],
+      "doi": "10.1109/LRA.2024.3430129",
+      "arxiv": "2404.08827",
+      "url": "https://doi.org/10.1109/LRA.2024.3430129",
+      "pdf_url": "https://arxiv.org/pdf/2404.08827",
+      "access_status": "已验证 PDF",
+      "domain": "Robotics",
+      "citation_key": "DBLP:journals/ral/MullenGPJMG24",
+      "citation_number": 97,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5
+      ],
+      "source_lines": [
+        626,
+        1045,
+        1695,
+        1705,
+        1714,
+        1861,
+        1874,
+        1880,
+        2566,
+        2605
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "Robotics"
+      ],
+      "assignment_count": 4,
+      "record_status": "classified"
+    },
+    {
+      "id": "P101",
+      "title": "Text-to-Drive: Diverse Driving Behavior Synthesis via Large Language Models",
+      "year": 2024,
+      "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems, IROS 2024, Abu Dhabi, United Arab Emirates, October 14-18, 2024",
+      "authors": [
+        "Phat Nguyen",
+        "Tsun-Hsuan Wang",
+        "Zhang-Wei Hong",
+        "Sertac Karaman",
+        "Daniela Rus"
+      ],
+      "doi": "10.1109/IROS58592.2024.10801754",
+      "arxiv": "2406.04300",
+      "url": "https://doi.org/10.1109/IROS58592.2024.10801754",
+      "pdf_url": "https://arxiv.org/pdf/2406.04300",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:conf/iros/NguyenWHKR24",
+      "citation_number": 102,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        7
+      ],
+      "source_lines": [
+        606,
+        666,
+        2087,
+        2129
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 2,
+      "record_status": "classified"
+    },
+    {
+      "id": "P102",
+      "title": "ReGen: Generative Robot Simulation via Inverse Design",
+      "year": 2025,
+      "venue": "",
+      "authors": [
+        "Nguyen, Phat",
+        "Wang, Tsun-Hsuan",
+        "Hong, Zhang-Wei",
+        "Aasi, Erfan",
+        "Silva, Andrew",
+        "Rosman, Guy",
+        "Karaman, Sertac",
+        "Rus, Daniela"
+      ],
+      "doi": "10.48550/arXiv.2511.04769",
+      "arxiv": "2511.04769",
+      "url": "https://arxiv.org/abs/2511.04769",
+      "pdf_url": "https://arxiv.org/pdf/2511.04769",
+      "access_status": "已验证 PDF",
+      "domain": "Robotics",
+      "citation_key": "nguyen2025regen",
+      "citation_number": 103,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5
+      ],
+      "source_lines": [
+        620,
+        1004,
+        1695,
+        1861,
+        1884,
+        2605
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "Robotics"
+      ],
+      "assignment_count": 2,
+      "record_status": "classified"
+    },
+    {
+      "id": "P104",
+      "title": "EvoDrive: Pareto Evolution for Safety-Critical Autonomous Driving via Self-Improving LLM Agents",
+      "year": 2026,
+      "venue": "",
+      "authors": [
+        "Nie, Tong",
+        "Mei, Yuewen",
+        "Tang, Yihong",
+        "He, Junlin",
+        "Deng, Jie",
+        "Sun, Jian",
+        "Ma, Wei"
+      ],
+      "doi": "",
+      "arxiv": "2606.03678",
+      "url": "https://arxiv.org/abs/2606.03678",
+      "pdf_url": "https://arxiv.org/pdf/2606.03678",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "nie2026evodrive",
+      "citation_number": 105,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        5
+      ],
+      "source_lines": [
+        1690,
+        1693,
+        1737,
+        1741
+      ],
+      "note": "",
+      "rqs": [
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 2,
+      "record_status": "classified"
+    },
+    {
+      "id": "P105",
+      "title": "On Simulation-Guided LLM-based Code Generation for Safe Autonomous Driving Software",
+      "year": 2025,
+      "venue": "CoRR",
+      "authors": [
+        "Ali Nouri",
+        "Johan Andersson",
+        "Kailash De Jesus Hornig",
+        "Zhennan Fei",
+        "Emil Knabe",
+        "Håkan Sivencrona",
+        "Beatriz Cabrero Daniel",
+        "Christian Berger"
+      ],
+      "doi": "10.48550/ARXIV.2504.02141",
+      "arxiv": "2504.02141",
+      "url": "https://doi.org/10.48550/arXiv.2504.02141",
+      "pdf_url": "https://arxiv.org/pdf/2504.02141",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:journals/corr/abs-2504-02141",
+      "citation_number": 106,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        4,
+        5,
+        9,
+        10
+      ],
+      "source_lines": [
+        1454,
+        1473,
+        1527,
+        1690,
+        1738,
+        2414,
+        2456,
+        2636,
+        2745,
+        2780
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2",
+        "RQ3"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 4,
+      "record_status": "classified"
+    },
+    {
+      "id": "P106",
+      "title": "LLM4AV: Large Language Model-Driven Autonomous Vehicle Scenario Generation",
+      "year": 2026,
+      "venue": "Web Information Systems and Applications",
+      "authors": [
+        "Ntwali, Henri Patrick Kanimba",
+        "Liu, Youquan",
+        "Ma, Junyan"
+      ],
+      "doi": "10.1007/978-981-95-6426-2_9",
+      "arxiv": "",
+      "url": "https://link.springer.com/chapter/10.1007/978-981-95-6426-2_9",
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/978-981-95-6426-2_9.pdf",
+      "access_status": "PDF 入口，全文未验证",
+      "domain": "ADS",
+      "citation_key": "ntwali2026llm4av",
+      "citation_number": 107,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1
+      ],
+      "source_lines": [
+        607,
+        680,
+        1264,
+        2595
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 1,
+      "record_status": "classified"
+    },
+    {
+      "id": "P107",
+      "title": "Pre-Execution Safety Gate & Task Safety Contracts for LLM-Controlled Robot Systems",
+      "year": 2026,
+      "venue": "",
+      "authors": [
+        "Obi, Ike",
+        "Venkatesh, Vishnunandan L.N.",
+        "Wang, Weizheng",
+        "Wang, Ruiqi",
+        "Suh, Dayoon",
+        "Amosa, Temitope I.",
+        "Jo, Wonse",
+        "Min, Byung-Cheol"
+      ],
+      "doi": "",
+      "arxiv": "2604.05427",
+      "url": "https://arxiv.org/abs/2604.05427",
+      "pdf_url": "https://arxiv.org/pdf/2604.05427",
+      "access_status": "已验证 PDF",
+      "domain": "Robotics",
+      "citation_key": "obi2026safegate",
+      "citation_number": 108,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        5,
+        9
+      ],
+      "source_lines": [
+        1695,
+        1861,
+        2416,
+        2421,
+        2490,
+        2496,
+        2605
+      ],
+      "note": "",
+      "rqs": [
+        "RQ2"
+      ],
+      "domains": [
+        "Robotics"
+      ],
+      "assignment_count": 3,
+      "record_status": "classified"
+    },
+    {
+      "id": "P109",
+      "title": "Guardian: Detecting Robotic Manipulation Failures with Vision-Language Models",
+      "year": 2026,
+      "venue": "",
+      "authors": [
+        "Pacaud, Paul",
+        "Garcia, Ricardo",
+        "Chen, Shizhe",
+        "Schmid, Cordelia"
+      ],
+      "doi": "10.48550/arXiv.2512.01946",
+      "arxiv": "2512.01946",
+      "url": "https://arxiv.org/abs/2512.01946",
+      "pdf_url": "https://arxiv.org/pdf/2512.01946",
+      "access_status": "已验证 PDF",
+      "domain": "Robotics",
+      "citation_key": "pacaud2026guardian",
+      "citation_number": 110,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        3,
+        5,
+        6
+      ],
+      "source_lines": [
+        1331,
+        1377,
+        1714,
+        1880,
+        1935,
+        1998,
+        2020,
+        2605
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "Robotics"
+      ],
+      "assignment_count": 3,
+      "record_status": "classified"
+    },
+    {
+      "id": "P111",
+      "title": "Scenario Generation for Testing of Autonomous Driving Systems Using Real-World Failure Records",
+      "year": 2026,
+      "venue": "arXiv preprint arXiv:2606.31131",
+      "authors": [
+        "Parashar, Anjali",
+        "Fan, Chuchu"
+      ],
+      "doi": "",
+      "arxiv": "2606.31131",
+      "url": "https://arxiv.org/abs/2606.31131",
+      "pdf_url": "https://arxiv.org/pdf/2606.31131",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "Parashar2026",
+      "citation_number": 112,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5
+      ],
+      "source_lines": [
+        612,
+        704,
+        1700,
+        1758,
+        2595
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 2,
+      "record_status": "classified"
+    },
+    {
+      "id": "P112",
+      "title": "LD-Scene: LLM-Guided Diffusion for Controllable Generation of Adversarial Safety-Critical Driving Scenarios",
+      "year": 2025,
+      "venue": "CoRR",
+      "authors": [
+        "Mingxing Peng",
+        "Yuting Xie",
+        "Xusen Guo",
+        "Ruoyu Yao",
+        "Hai Yang",
+        "Jun Ma"
+      ],
+      "doi": "10.48550/ARXIV.2505.11247",
+      "arxiv": "2505.11247",
+      "url": "https://doi.org/10.48550/arXiv.2505.11247",
+      "pdf_url": "https://arxiv.org/pdf/2505.11247",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:journals/corr/abs-2505-11247",
+      "citation_number": 113,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5
+      ],
+      "source_lines": [
+        607,
+        680,
+        1709,
+        1775
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 2,
+      "record_status": "classified"
+    },
+    {
+      "id": "P116",
+      "title": "WorldGym: World Model as An Environment for Policy Evaluation",
+      "year": 2025,
+      "venue": "CoRR",
+      "authors": [
+        "Julian Quevedo",
+        "Percy Liang",
+        "Sherry Yang"
+      ],
+      "doi": "10.48550/ARXIV.2506.00613",
+      "arxiv": "2506.00613",
+      "url": "https://doi.org/10.48550/arXiv.2506.00613",
+      "pdf_url": "https://arxiv.org/pdf/2506.00613",
+      "access_status": "已验证 PDF",
+      "domain": "Robotics",
+      "citation_key": "DBLP:journals/corr/abs-2506-00613",
+      "citation_number": 117,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        2,
+        5
+      ],
+      "source_lines": [
+        1194,
+        1247,
+        1264,
+        1695,
+        1861,
+        2575,
+        2626,
+        2664,
+        2679
+      ],
+      "note": "展示链接版本标题，稿件题名见后列",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "Robotics"
+      ],
+      "assignment_count": 2,
+      "record_status": "classified"
+    },
+    {
+      "id": "P118",
+      "title": "Traffic Scene Generation from Natural Language Description for Autonomous Vehicles with Large Language Model",
+      "year": 2024,
+      "venue": "CoRR",
+      "authors": [
+        "Bo-Kai Ruan",
+        "Hao-Tang Tsui",
+        "Yung-Hui Li",
+        "Hong-Han Shuai"
+      ],
+      "doi": "10.48550/ARXIV.2409.09575",
+      "arxiv": "2409.09575",
+      "url": "https://doi.org/10.48550/arXiv.2409.09575",
+      "pdf_url": "https://arxiv.org/pdf/2409.09575",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:journals/corr/abs-2409-09575",
+      "citation_number": 119,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1
+      ],
+      "source_lines": [
+        615,
+        721
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 1,
+      "record_status": "classified"
+    },
+    {
+      "id": "P119",
+      "title": "Conversational Code Generation: a Case Study of Designing a Dialogue System for Generating Driving Scenarios for Testing Autonomous Vehicles",
+      "year": 2025,
+      "venue": "",
+      "authors": [
+        "Rimvydas Rubavicius",
+        "Antonio Valerio Miceli-Barone",
+        "Alex Lascarides",
+        "Subramanian Ramamoorthy"
+      ],
+      "doi": "",
+      "arxiv": "2410.09829",
+      "url": "https://arxiv.org/abs/2410.09829",
+      "pdf_url": "https://arxiv.org/pdf/2410.09829",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "rubavicius2025conversationalcodegenerationcase",
+      "citation_number": 120,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5,
+        10
+      ],
+      "source_lines": [
+        607,
+        680,
+        1700,
+        1758,
+        2563,
+        2595,
+        2745,
+        2781
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2",
+        "RQ3"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 3,
+      "record_status": "classified"
+    },
+    {
+      "id": "P121",
+      "title": "An LLM-driven Scenario Generation Pipeline Using an Extended Scenic DSL for Autonomous Driving Safety Validation",
+      "year": 2026,
+      "venue": "",
+      "authors": [
+        "Safa, Fida Khandaker",
+        "Jiang, Yupeng",
+        "Zheng, Xi"
+      ],
+      "doi": "10.48550/arXiv.2602.20644",
+      "arxiv": "2602.20644",
+      "url": "https://arxiv.org/abs/2602.20644",
+      "pdf_url": "https://arxiv.org/pdf/2602.20644",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "safa2026extendedscenic",
+      "citation_number": 122,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        2,
+        5,
+        10
+      ],
+      "source_lines": [
+        618,
+        622,
+        736,
+        749,
+        1192,
+        1215,
+        1264,
+        1697,
+        1718,
+        1754,
+        1794,
+        1884,
+        2595,
+        2741,
+        2745,
+        2774,
+        2786
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2",
+        "RQ3"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 7,
+      "record_status": "classified"
+    },
+    {
+      "id": "P123",
+      "title": "TRACE: Topology-aware Reconstruction of Accidents in CARLA for AV Evaluation",
+      "year": 2026,
+      "venue": "34th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (FSE Companion '26)",
+      "authors": [
+        "Salsabil, Nahian",
+        "Elbaum, Sebastian"
+      ],
+      "doi": "10.1145/3803437.3806426",
+      "arxiv": "2604.22068",
+      "url": "https://doi.org/10.1145/3803437.3806426",
+      "pdf_url": "https://arxiv.org/pdf/2604.22068",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "salsabil2026trace",
+      "citation_number": 124,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5,
+        9,
+        10
+      ],
+      "source_lines": [
+        633,
+        791,
+        1687,
+        1707,
+        1729,
+        1769,
+        2414,
+        2454,
+        2740,
+        2741,
+        2745,
+        2764,
+        2774,
+        2786
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2",
+        "RQ3"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 7,
+      "record_status": "classified"
+    },
+    {
+      "id": "P124",
+      "title": "VISOR: A Vision-Language Model-based Test Oracle for Testing Robots",
+      "year": 2026,
+      "venue": "",
+      "authors": [
+        "Saurabh, Prasun",
+        "Valle, Pablo",
+        "Arrieta, Aitor"
+      ],
+      "doi": "10.48550/arXiv.2605.10408",
+      "arxiv": "2605.10408",
+      "url": "https://arxiv.org/abs/2605.10408",
+      "pdf_url": "https://arxiv.org/pdf/2605.10408",
+      "access_status": "已验证 PDF",
+      "domain": "Robotics",
+      "citation_key": "saurabh2026visor",
+      "citation_number": 125,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        2,
+        5
+      ],
+      "source_lines": [
+        452,
+        1194,
+        1247,
+        1264,
+        1695,
+        1861,
+        2605,
+        2658,
+        2673
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "Robotics"
+      ],
+      "assignment_count": 2,
+      "record_status": "classified"
+    },
+    {
+      "id": "P125",
+      "title": "Creating and Repairing Robot Programs in Open-World Domains",
+      "year": 2024,
+      "venue": "CoRR",
+      "authors": [
+        "Claire Schlesinger",
+        "Arjun Guha",
+        "Joydeep Biswas"
+      ],
+      "doi": "10.48550/ARXIV.2410.18893",
+      "arxiv": "2410.18893",
+      "url": "https://doi.org/10.48550/arXiv.2410.18893",
+      "pdf_url": "https://arxiv.org/pdf/2410.18893",
+      "access_status": "已验证 PDF",
+      "domain": "Robotics",
+      "citation_key": "DBLP:journals/corr/abs-2410-18893",
+      "citation_number": 126,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        4,
+        5
+      ],
+      "source_lines": [
+        1453,
+        1505,
+        1527,
+        1699,
+        1702,
+        1870,
+        1872,
+        2563,
+        2642
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "Robotics"
+      ],
+      "assignment_count": 3,
+      "record_status": "classified"
+    },
+    {
+      "id": "P127",
+      "title": "Talk2Traffic: Interactive and Editable Traffic Scenario Generation for Autonomous Driving with Multimodal Large Language Model",
+      "year": 2025,
+      "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops, CVPR Workshops 2025, Nashville, TN, USA, June 11-15, 2025",
+      "authors": [
+        "Zihao Sheng",
+        "Zilin Huang",
+        "Yansong Qu",
+        "Yue Leng",
+        "Sikai Chen"
+      ],
+      "doi": "",
+      "arxiv": "",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025W/WDFM-AD/html/Sheng_Talk2Traffic_Interactive_and_Editable_Traffic_Scenario_Generation_for_Autonomous_Driving_CVPRW_2025_paper.html",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025W/WDFM-AD/papers/Sheng_Talk2Traffic_Interactive_and_Editable_Traffic_Scenario_Generation_for_Autonomous_Driving_CVPRW_2025_paper.pdf",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:conf/cvpr/ShengHQLC25",
+      "citation_number": 128,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5,
+        10
+      ],
+      "source_lines": [
+        633,
+        791,
+        1697,
+        1700,
+        1754,
+        1757,
+        2740,
+        2760
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2",
+        "RQ3"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 4,
+      "record_status": "classified"
+    },
+    {
+      "id": "P128",
+      "title": "LinguaSim: Interactive Multi-Vehicle Testing Scenario Generation via Natural Language Instruction Based on Large Language Models",
+      "year": 2025,
+      "venue": "",
+      "authors": [
+        "Qingyuan Shi",
+        "Qingwen Meng",
+        "Hao Cheng",
+        "Qing Xu",
+        "Jianqiang Wang"
+      ],
+      "doi": "",
+      "arxiv": "2510.08046",
+      "url": "https://arxiv.org/abs/2510.08046",
+      "pdf_url": "https://arxiv.org/pdf/2510.08046",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "LinguaSim",
+      "citation_number": 129,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        7,
+        8,
+        9
+      ],
+      "source_lines": [
+        607,
+        625,
+        633,
+        680,
+        755,
+        791,
+        1134,
+        2087,
+        2129,
+        2267,
+        2307,
+        2355,
+        2357,
+        2414,
+        2454,
+        2513
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 6,
+      "record_status": "classified"
+    },
+    {
+      "id": "P129",
+      "title": "CRASH: Cognitive Reasoning Agent for Safety Hazards in Autonomous Driving",
+      "year": 2026,
+      "venue": "",
+      "authors": [
+        "Silva, Erick",
+        "Yasmin, Rehana",
+        "Shoker, Ali"
+      ],
+      "doi": "10.48550/arXiv.2603.15364",
+      "arxiv": "2603.15364",
+      "url": "https://arxiv.org/abs/2603.15364",
+      "pdf_url": "https://arxiv.org/pdf/2603.15364",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "silva2026crash",
+      "citation_number": 130,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        3
+      ],
+      "source_lines": [
+        1329,
+        1344
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 1,
+      "record_status": "classified"
+    },
+    {
+      "id": "P130",
+      "title": "Real-Time Anomaly Detection and Reactive Planning with Large Language Models",
+      "year": 2024,
+      "venue": "",
+      "authors": [
+        "Rohan Sinha",
+        "Amine Elhafsi",
+        "Christopher Agia",
+        "Matthew Foutter",
+        "Edward Schmerling",
+        "Marco Pavone"
+      ],
+      "doi": "",
+      "arxiv": "2407.08735",
+      "url": "https://arxiv.org/abs/2407.08735",
+      "pdf_url": "https://arxiv.org/pdf/2407.08735",
+      "access_status": "已验证 PDF",
+      "domain": "UAV",
+      "citation_key": "sinha2024realtimeanomalydetectionreactive",
+      "citation_number": 131,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        4,
+        5
+      ],
+      "source_lines": [
+        1452,
+        1484,
+        1527,
+        1713,
+        1846,
+        2575,
+        2601
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "UAV"
+      ],
+      "assignment_count": 2,
+      "record_status": "classified"
+    },
+    {
+      "id": "P133",
+      "title": "Automatically Generating Content for Testing Autonomous Vehicles from User Descriptions",
+      "year": 2025,
+      "venue": "Proceedings of the IEEE/ACM 47th International Conference on Software Engineering: New Ideas and Emerging Results",
+      "authors": [
+        "Steininger, Benedikt",
+        "Papamichail, Chrysanthi",
+        "Stark, David",
+        "Nickovic, Dejan",
+        "Gambi, Alessio"
+      ],
+      "doi": "10.1109/ICSE-NIER66352.2025.00021",
+      "arxiv": "",
+      "url": "https://ieeexplore.ieee.org/document/11023959",
+      "pdf_url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11023959",
+      "access_status": "PDF 入口，全文未验证",
+      "domain": "ADS",
+      "citation_key": "10.1109/ICSE-NIER66352.2025.00021",
+      "citation_number": 135,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5
+      ],
+      "source_lines": [
+        606,
+        666,
+        1687,
+        1729
+      ],
+      "note": "已定位 IEEE 文章号，PDF 需从出版社获取",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 2,
+      "record_status": "classified"
+    },
+    {
+      "id": "P134",
+      "title": "Indoor and Outdoor 3D Scene Graph Generation Via Language-Enabled Spatial Ontologies",
+      "year": 2024,
+      "venue": "IEEE Robotics Autom. Lett.",
+      "authors": [
+        "Jared Strader",
+        "Nathan Hughes",
+        "William Chen",
+        "Alberto Speranzon",
+        "Luca Carlone"
+      ],
+      "doi": "10.1109/LRA.2024.3384084",
+      "arxiv": "2312.11713",
+      "url": "https://doi.org/10.1109/LRA.2024.3384084",
+      "pdf_url": "https://arxiv.org/pdf/2312.11713",
+      "access_status": "已验证 PDF",
+      "domain": "Robotics",
+      "citation_key": "DBLP:journals/ral/StraderHCSC24",
+      "citation_number": 136,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        9
+      ],
+      "source_lines": [
+        2421,
+        2496
+      ],
+      "note": "",
+      "rqs": [
+        "RQ2"
+      ],
+      "domains": [
+        "Robotics"
+      ],
+      "assignment_count": 1,
+      "record_status": "classified"
+    },
+    {
+      "id": "P135",
+      "title": "FixDrive: Automatically Repairing Autonomous Vehicle Driving Behaviour for $0.08 per Violation",
+      "year": 2025,
+      "venue": "CoRR",
+      "authors": [
+        "Yang Sun",
+        "Christopher M. Poskitt",
+        "Kun Wang",
+        "Jun Sun"
+      ],
+      "doi": "10.48550/ARXIV.2502.08260",
+      "arxiv": "2502.08260",
+      "url": "https://doi.org/10.48550/arXiv.2502.08260",
+      "pdf_url": "https://arxiv.org/pdf/2502.08260",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:journals/corr/abs-2502-08260",
+      "citation_number": 137,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        4,
+        5
+      ],
+      "source_lines": [
+        1454,
+        1473,
+        1527,
+        1690,
+        1738,
+        2575,
+        2595
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 2,
+      "record_status": "classified"
+    },
+    {
+      "id": "P136",
+      "title": "Promptable Closed-loop Traffic Simulation",
+      "year": 2024,
+      "venue": "Conference on Robot Learning, 6-9 November 2024, Munich, Germany",
+      "authors": [
+        "Shuhan Tan",
+        "Boris Ivanovic",
+        "Yuxiao Chen",
+        "Boyi Li",
+        "Xinshuo Weng",
+        "Yulong Cao",
+        "Philipp Krähenbühl",
+        "Marco Pavone"
+      ],
+      "doi": "",
+      "arxiv": "2409.05863",
+      "url": "https://proceedings.mlr.press/v270/tan25a.html",
+      "pdf_url": "https://arxiv.org/pdf/2409.05863",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:conf/corl/TanI0LWCK024",
+      "citation_number": 138,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1
+      ],
+      "source_lines": [
+        615,
+        722
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 1,
+      "record_status": "classified"
+    },
+    {
+      "id": "P137",
+      "title": "Language Conditioned Traffic Generation",
+      "year": 2023,
+      "venue": "",
+      "authors": [
+        "Shuhan Tan",
+        "Boris Ivanovic",
+        "Xinshuo Weng",
+        "Marco Pavone",
+        "Philipp Kraehenbuehl"
+      ],
+      "doi": "",
+      "arxiv": "2307.07947",
+      "url": "https://arxiv.org/abs/2307.07947",
+      "pdf_url": "https://arxiv.org/pdf/2307.07947",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "tan2023languageconditionedtrafficgeneration",
+      "citation_number": 139,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5
+      ],
+      "source_lines": [
+        615,
+        721,
+        1697,
+        1707,
+        1754,
+        1769
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 3,
+      "record_status": "classified"
+    },
+    {
+      "id": "P140",
+      "title": "LeGEND: A Top-Down Approach to Scenario Generation of Autonomous Driving Systems Assisted by Large Language Models",
+      "year": 2024,
+      "venue": "Proceedings of the 39th IEEE/ACM International Conference on Automated Software Engineering, ASE 2024, Sacramento, CA, USA, October 27 - November 1, 2024",
+      "authors": [
+        "Shuncheng Tang",
+        "Zhenya Zhang",
+        "Jixiang Zhou",
+        "Lei Lei",
+        "Yuan Zhou",
+        "Yinxing Xue"
+      ],
+      "doi": "10.1145/3691620.3695520",
+      "arxiv": "2409.10066",
+      "url": "https://doi.org/10.1145/3691620.3695520",
+      "pdf_url": "https://arxiv.org/pdf/2409.10066",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:conf/kbse/TangZZL0X24",
+      "citation_number": 142,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5
+      ],
+      "source_lines": [
+        612,
+        704,
+        1700,
+        1758,
+        2595
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 2,
+      "record_status": "classified"
+    },
+    {
+      "id": "P141",
+      "title": "BEV-TSR: Text-Scene Retrieval in BEV Space for Autonomous Driving",
+      "year": 2025,
+      "venue": "AAAI-25, Sponsored by the Association for the Advancement of Artificial Intelligence, February 25 - March 4, 2025, Philadelphia, PA, USA",
+      "authors": [
+        "Tao Tang",
+        "Dafeng Wei",
+        "Zhengyu Jia",
+        "Tian Gao",
+        "Changwei Cai",
+        "Chengkai Hou",
+        "Peng Jia",
+        "Kun Zhan",
+        "Haiyang Sun",
+        "Jingchen Fan",
+        "Yixing Zhao",
+        "Xiaodan Liang",
+        "Xianpeng Lang",
+        "Yang Wang"
+      ],
+      "doi": "10.1609/AAAI.V39I7.32782",
+      "arxiv": "2401.01065",
+      "url": "https://doi.org/10.1609/aaai.v39i7.32782",
+      "pdf_url": "https://arxiv.org/pdf/2401.01065",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:conf/aaai/TangWJGCHJZSFZL25",
+      "citation_number": 143,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        6
+      ],
+      "source_lines": [
+        1934,
+        1957,
+        2613
+      ],
+      "note": "",
+      "rqs": [
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 1,
+      "record_status": "classified"
+    },
+    {
+      "id": "P142",
+      "title": "Domain Knowledge Distillation from Large Language Model: An Empirical Study in the Autonomous Driving Domain",
+      "year": 2023,
+      "venue": "",
+      "authors": [
+        "Yun Tang",
+        "Antonio A. Bruto da Costa",
+        "Jason Zhang",
+        "Irvine Patrick",
+        "Siddartha Khastgir",
+        "Paul Jennings"
+      ],
+      "doi": "",
+      "arxiv": "2307.11769",
+      "url": "https://arxiv.org/abs/2307.11769",
+      "pdf_url": "https://arxiv.org/pdf/2307.11769",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:conf/itsc/0003CZIKJ23",
+      "citation_number": 144,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        9
+      ],
+      "source_lines": [
+        2412,
+        2449,
+        2517,
+        2569
+      ],
+      "note": "",
+      "rqs": [
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 1,
+      "record_status": "classified"
+    },
+    {
+      "id": "P144",
+      "title": "An LLM-Empowered Adaptive Evolutionary Algorithm for Multi-Component Deep Learning Systems",
+      "year": 2025,
+      "venue": "AAAI-25, Sponsored by the Association for the Advancement of Artificial Intelligence, February 25 - March 4, 2025, Philadelphia, PA, USA",
+      "authors": [
+        "Haoxiang Tian",
+        "Xingshuo Han",
+        "Guoquan Wu",
+        "An Guo",
+        "Yuan Zhou",
+        "Jie Zhang",
+        "Shuo Li",
+        "Jun Wei",
+        "Tianwei Zhang"
+      ],
+      "doi": "10.1609/AAAI.V39I19.34303",
+      "arxiv": "2501.00829",
+      "url": "https://doi.org/10.1609/aaai.v39i19.34303",
+      "pdf_url": "https://arxiv.org/pdf/2501.00829",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:conf/aaai/TianHWG0ZL0025",
+      "citation_number": 146,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5
+      ],
+      "source_lines": [
+        630,
+        783,
+        1132,
+        1697,
+        1754,
+        2595
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 2,
+      "record_status": "classified"
+    },
+    {
+      "id": "P145",
+      "title": "LMM-enhanced Safety-Critical Scenario Generation for Autonomous Driving System Testing From Non-Accident Traffic Videos",
+      "year": 2025,
+      "venue": "",
+      "authors": [
+        "Haoxiang Tian",
+        "Xingshuo Han",
+        "Yuan Zhou",
+        "Guoquan Wu",
+        "An Guo",
+        "Mingfei Cheng",
+        "Shuo Li",
+        "Jun Wei",
+        "Tianwei Zhang"
+      ],
+      "doi": "",
+      "arxiv": "2406.10857",
+      "url": "https://arxiv.org/abs/2406.10857",
+      "pdf_url": "https://arxiv.org/pdf/2406.10857",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "tian2025lmmenhancedsafetycriticalscenariogeneration",
+      "citation_number": 147,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5
+      ],
+      "source_lines": [
+        612,
+        630,
+        637,
+        640,
+        704,
+        783,
+        835,
+        857,
+        1709,
+        1774,
+        2613
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 5,
+      "record_status": "classified"
+    },
+    {
+      "id": "P146",
+      "title": "Enhancing Autonomous Vehicle Training with Language Model Integration and Critical Scenario Generation",
+      "year": 2024,
+      "venue": "",
+      "authors": [
+        "Hanlin Tian",
+        "Kethan Reddy",
+        "Yuxiang Feng",
+        "Mohammed Quddus",
+        "Yiannis Demiris",
+        "Panagiotis Angeloudis"
+      ],
+      "doi": "10.48550/arXiv.2404.08570",
+      "arxiv": "2404.08570",
+      "url": "https://arxiv.org/abs/2404.08570",
+      "pdf_url": "https://arxiv.org/pdf/2404.08570",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "tian2024enhancingautonomousvehicletraining",
+      "citation_number": 148,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        10
+      ],
+      "source_lines": [
+        633,
+        791,
+        2741,
+        2774
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ3"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 2,
+      "record_status": "classified"
+    },
+    {
+      "id": "P147",
+      "title": "Multi-modal Traffic Scenario Generation for Autonomous Driving System Testing",
+      "year": 2025,
+      "venue": "CoRR",
+      "authors": [
+        "Zhi Tu",
+        "Liangkun Niu",
+        "Wei Fan",
+        "Tianyi Zhang"
+      ],
+      "doi": "10.48550/ARXIV.2505.14881",
+      "arxiv": "2505.14881",
+      "url": "https://doi.org/10.48550/arXiv.2505.14881",
+      "pdf_url": "https://arxiv.org/pdf/2505.14881",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:journals/corr/abs-2505-14881",
+      "citation_number": 149,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5
+      ],
+      "source_lines": [
+        618,
+        736,
+        1709,
+        1774
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 2,
+      "record_status": "classified"
+    },
+    {
+      "id": "P148",
+      "title": "TrafficAlign: Aligning Large Language Models for Traffic Scenario Generation",
+      "year": 2026,
+      "venue": "",
+      "authors": [
+        "Zhi Tu",
+        "Liangkun Niu",
+        "Tianyi Zhang"
+      ],
+      "doi": "",
+      "arxiv": "2606.29097",
+      "url": "https://arxiv.org/abs/2606.29097",
+      "pdf_url": "https://arxiv.org/pdf/2606.29097",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "TrafficAlign",
+      "citation_number": 150,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5
+      ],
+      "source_lines": [
+        611,
+        691,
+        1697,
+        1707,
+        1754,
+        1768
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 3,
+      "record_status": "classified"
+    },
+    {
+      "id": "P149",
+      "title": "Context-Aware Remote ID Anomaly Detection for UAS Activity Monitoring Using Multi-Agent LLM Reasoning",
+      "year": 2026,
+      "venue": "2026 Integrated Communications, Navigation and Surveillance Conference (ICNS)",
+      "authors": [
+        "Vidhyadharan, Sreejith",
+        "Snyder, Paul",
+        "Ullrich, Michael"
+      ],
+      "doi": "10.1109/ICNS69853.2026.11570603",
+      "arxiv": "",
+      "url": "https://ieeexplore.ieee.org/document/11570603",
+      "pdf_url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11570603",
+      "access_status": "PDF 入口，全文未验证",
+      "domain": "UAV",
+      "citation_key": "11570603",
+      "citation_number": 151,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        8
+      ],
+      "source_lines": [
+        2268,
+        2327
+      ],
+      "note": "",
+      "rqs": [
+        "RQ2"
+      ],
+      "domains": [
+        "UAV"
+      ],
+      "assignment_count": 1,
+      "record_status": "classified"
+    },
+    {
+      "id": "P150",
+      "title": "Detection of vulnerabilities in software for unmanned aerial vehicles by using large language models",
+      "year": 2026,
+      "venue": "Eastern-European Journal of Enterprise Technologies",
+      "authors": [
+        "Andrii Voiteskhovskyi",
+        "Iryna Stopochkina",
+        "Pu Sun",
+        "Junfei Xie",
+        "Mykola Ilin",
+        "Oleksii Novikov"
+      ],
+      "doi": "10.15587/1729-4061.2026.352029",
+      "arxiv": "",
+      "url": "https://journals.uran.ua/eejet/article/view/352029",
+      "pdf_url": "https://journals.uran.ua/eejet/article/download/352029/339833",
+      "access_status": "已验证 PDF",
+      "domain": "UAV",
+      "citation_key": "Vteskhvsky2026DetectionOV",
+      "citation_number": 152,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        3,
+        5,
+        9
+      ],
+      "source_lines": [
+        1326,
+        1330,
+        1355,
+        1358,
+        1694,
+        1819,
+        2415,
+        2466,
+        2639
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "UAV"
+      ],
+      "assignment_count": 4,
+      "record_status": "classified"
+    },
+    {
+      "id": "P152",
+      "title": "GenSim: Generating Robotic Simulation Tasks via Large Language Models",
+      "year": 2024,
+      "venue": "The Twelfth International Conference on Learning Representations, ICLR 2024, Vienna, Austria, May 7-11, 2024",
+      "authors": [
+        "Lirui Wang",
+        "Yiyang Ling",
+        "Zhecheng Yuan",
+        "Mohit Shridhar",
+        "Chen Bao",
+        "Yuzhe Qin",
+        "Bailin Wang",
+        "Huazhe Xu",
+        "Xiaolong Wang"
+      ],
+      "doi": "",
+      "arxiv": "2310.01361",
+      "url": "https://openreview.net/forum?id=OI3RoHoWAN",
+      "pdf_url": "https://arxiv.org/pdf/2310.01361",
+      "access_status": "已验证 PDF",
+      "domain": "Robotics",
+      "citation_key": "DBLP:conf/iclr/WangLYSBQWX024",
+      "citation_number": 154,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5,
+        6,
+        7,
+        9,
+        10
+      ],
+      "source_lines": [
+        620,
+        628,
+        1004,
+        1053,
+        1134,
+        1695,
+        1702,
+        1861,
+        1872,
+        1935,
+        1997,
+        2018,
+        2095,
+        2190,
+        2201,
+        2413,
+        2482,
+        2517,
+        2563,
+        2569,
+        2605,
+        2747,
+        2813
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2",
+        "RQ3"
+      ],
+      "domains": [
+        "Robotics"
+      ],
+      "assignment_count": 8,
+      "record_status": "classified"
+    },
+    {
+      "id": "P153",
+      "title": "ADEPT: A Testing Platform for Simulated Autonomous Driving",
+      "year": 2022,
+      "venue": "37th IEEE/ACM International Conference on Automated Software Engineering, ASE 2022, Rochester, MI, USA, October 10-14, 2022",
+      "authors": [
+        "Sen Wang",
+        "Zhuheng Sheng",
+        "Jingwei Xu",
+        "Taolue Chen",
+        "Junjun Zhu",
+        "Shuhui Zhang",
+        "Yuan Yao",
+        "Xiaoxing Ma"
+      ],
+      "doi": "10.1145/3551349.3559528",
+      "arxiv": "",
+      "url": "https://doi.org/10.1145/3551349.3559528",
+      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3551349.3559528",
+      "access_status": "PDF 入口，全文未验证",
+      "domain": "ADS",
+      "citation_key": "DBLP:conf/kbse/WangS0CZZ0M22",
+      "citation_number": 155,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5
+      ],
+      "source_lines": [
+        611,
+        612,
+        692,
+        704,
+        1687,
+        1729,
+        2595
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 3,
+      "record_status": "classified"
+    },
+    {
+      "id": "P154",
+      "title": "Large Language Model-Driven Closed-Loop UAV Operation with Semantic Observations",
+      "year": 2025,
+      "venue": "CoRR",
+      "authors": [
+        "Wenhao Wang",
+        "Yanyan Li",
+        "Long Jiao",
+        "Jiawei Yuan"
+      ],
+      "doi": "10.48550/ARXIV.2507.01930",
+      "arxiv": "2507.01930",
+      "url": "https://doi.org/10.48550/arXiv.2507.01930",
+      "pdf_url": "https://arxiv.org/pdf/2507.01930",
+      "access_status": "已验证 PDF",
+      "domain": "UAV",
+      "citation_key": "DBLP:journals/corr/abs-2507-01930",
+      "citation_number": 156,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        2,
+        4,
+        5
+      ],
+      "source_lines": [
+        1193,
+        1232,
+        1264,
+        1455,
+        1491,
+        1701,
+        1704,
+        1710,
+        1831,
+        1834,
+        1843,
+        2601
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "UAV"
+      ],
+      "assignment_count": 5,
+      "record_status": "classified"
+    },
+    {
+      "id": "P155",
+      "title": "Fine-grained Testing for Autonomous Driving Software: a Study on Autoware with LLM-driven Unit Testing",
+      "year": 2025,
+      "venue": "CoRR",
+      "authors": [
+        "Wenhan Wang",
+        "Xuan Xie",
+        "Yuheng Huang",
+        "Renzhi Wang",
+        "An Ran Chen",
+        "Lei Ma"
+      ],
+      "doi": "10.48550/ARXIV.2501.09866",
+      "arxiv": "2501.09866",
+      "url": "https://doi.org/10.48550/arXiv.2501.09866",
+      "pdf_url": "https://arxiv.org/pdf/2501.09866",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:journals/corr/abs-2501-09866",
+      "citation_number": 157,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        5,
+        10
+      ],
+      "source_lines": [
+        1700,
+        1759,
+        2636,
+        2741,
+        2770
+      ],
+      "note": "",
+      "rqs": [
+        "RQ2",
+        "RQ3"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 2,
+      "record_status": "classified"
+    },
+    {
+      "id": "P157",
+      "title": "Learning from Risk: LLM-Guided Generation of Safety-Critical Scenarios with Prior Knowledge",
+      "year": 2025,
+      "venue": "",
+      "authors": [
+        "Yuhang Wang",
+        "Heye Huang",
+        "Zhenhua Xu",
+        "Kailai Sun",
+        "Baoshen Guo",
+        "Jinhua Zhao"
+      ],
+      "doi": "10.48550/arXiv.2511.20726",
+      "arxiv": "2511.20726",
+      "url": "https://arxiv.org/abs/2511.20726",
+      "pdf_url": "https://arxiv.org/pdf/2511.20726",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "wang2025learningfromrisk",
+      "citation_number": 159,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5
+      ],
+      "source_lines": [
+        615,
+        630,
+        722,
+        783,
+        1697,
+        1707,
+        1754,
+        1770
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 4,
+      "record_status": "classified"
+    },
+    {
+      "id": "P158",
+      "title": "RoboPlayground: Democratizing Robotic Evaluation through Structured Physical Domains",
+      "year": 2026,
+      "venue": "",
+      "authors": [
+        "Wang, Yi Ru",
+        "Ung, Carter",
+        "Gubarev, Evan",
+        "Tan, Christopher",
+        "Srinivasa, Siddhartha",
+        "Fox, Dieter"
+      ],
+      "doi": "",
+      "arxiv": "2604.05226",
+      "url": "https://arxiv.org/abs/2604.05226",
+      "pdf_url": "https://arxiv.org/pdf/2604.05226",
+      "access_status": "已验证 PDF",
+      "domain": "Robotics",
+      "citation_key": "wang2026roboplayground",
+      "citation_number": 160,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5,
+        7
+      ],
+      "source_lines": [
+        620,
+        624,
+        635,
+        641,
+        1004,
+        1033,
+        1081,
+        1116,
+        1702,
+        1872,
+        1884,
+        2089,
+        2175,
+        2199,
+        2605
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "Robotics"
+      ],
+      "assignment_count": 6,
+      "record_status": "classified"
+    },
+    {
+      "id": "P160",
+      "title": "ChatDyn: Language-Driven Multi-Actor Dynamics Generation in Street Scenes",
+      "year": 2024,
+      "venue": "CoRR",
+      "authors": [
+        "Yuxi Wei",
+        "Jingbo Wang",
+        "Yuwen Du",
+        "Dingju Wang",
+        "Liang Pan",
+        "Chenxin Xu",
+        "Yao Feng",
+        "Bo Dai",
+        "Siheng Chen"
+      ],
+      "doi": "10.48550/ARXIV.2412.08685",
+      "arxiv": "2412.08685",
+      "url": "https://doi.org/10.48550/arXiv.2412.08685",
+      "pdf_url": "https://arxiv.org/pdf/2412.08685",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:journals/corr/abs-2412-08685",
+      "citation_number": 162,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5,
+        8
+      ],
+      "source_lines": [
+        606,
+        666,
+        1697,
+        1754,
+        2265,
+        2287,
+        2355
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 3,
+      "record_status": "classified"
+    },
+    {
+      "id": "P161",
+      "title": "Editable Scene Simulation for Autonomous Driving via Collaborative LLM-Agents",
+      "year": 2024,
+      "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition, CVPR 2024, Seattle, WA, USA, June 16-22, 2024",
+      "authors": [
+        "Yuxi Wei",
+        "Zi Wang",
+        "Yifan Lu",
+        "Chenxin Xu",
+        "Changxing Liu",
+        "Hao Zhao",
+        "Siheng Chen",
+        "Yanfeng Wang"
+      ],
+      "doi": "10.1109/CVPR52733.2024.01428",
+      "arxiv": "2402.05766",
+      "url": "https://arxiv.org/abs/2402.05766",
+      "pdf_url": "https://arxiv.org/pdf/2402.05746",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:conf/cvpr/WeiWLXLZCW24",
+      "citation_number": 163,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        8
+      ],
+      "source_lines": [
+        618,
+        633,
+        736,
+        791,
+        2265,
+        2287,
+        2613
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 3,
+      "record_status": "classified"
+    },
+    {
+      "id": "P162",
+      "title": "PAVE-MAVLink: Formal Verification of MAVLink 2 for Secure UAV Communications",
+      "year": 2025,
+      "venue": "2025 IEEE Military Communications Conference (MILCOM)",
+      "authors": [
+        "Tom Wray",
+        "Ying Wang"
+      ],
+      "doi": "10.1109/MILCOM64451.2025.11310743",
+      "arxiv": "",
+      "url": "https://ieeexplore.ieee.org/document/11310743",
+      "pdf_url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11310743",
+      "access_status": "PDF 入口，全文未验证",
+      "domain": "UAV",
+      "citation_key": "wray2025pavemavlink",
+      "citation_number": 164,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        9
+      ],
+      "source_lines": [
+        639,
+        934,
+        2415,
+        2420,
+        2466,
+        2471,
+        2623
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "UAV"
+      ],
+      "assignment_count": 3,
+      "record_status": "classified"
+    },
+    {
+      "id": "P163",
+      "title": "TrustPKBG: Trustworthy Protocol Knowledge Blueprints Generation via LLM for Low-Altitude AAV Networks",
+      "year": 2026,
+      "venue": "IEEE Transactions on Cognitive Communications and Networking",
+      "authors": [
+        "Fan Wu",
+        "Yuxin Zhang",
+        "Gaolei Li",
+        "Jianhua Li",
+        "Jin Ma"
+      ],
+      "doi": "10.1109/TCCN.2026.3658765",
+      "arxiv": "",
+      "url": "https://ieeexplore.ieee.org/document/11366924",
+      "pdf_url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11366924",
+      "access_status": "PDF 入口，全文未验证",
+      "domain": "UAV",
+      "citation_key": "trustpkbg2026",
+      "citation_number": 165,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        5,
+        8
+      ],
+      "source_lines": [
+        1708,
+        1840,
+        2268,
+        2327,
+        2623
+      ],
+      "note": "",
+      "rqs": [
+        "RQ2"
+      ],
+      "domains": [
+        "UAV"
+      ],
+      "assignment_count": 2,
+      "record_status": "classified"
+    },
+    {
+      "id": "P164",
+      "title": "Vision Language Model-based Testing of Industrial Autonomous Mobile Robots",
+      "year": 2026,
+      "venue": "",
+      "authors": [
+        "Wu, Jiahui",
+        "Ali, Shaukat",
+        "Luckcuck, Marie",
+        "Fyodorov, Roman",
+        "Arcaini, Paolo",
+        "Hasani, Iman",
+        "Aleti, Anders"
+      ],
+      "doi": "10.48550/arXiv.2508.02338",
+      "arxiv": "2508.02338",
+      "url": "https://arxiv.org/abs/2508.02338",
+      "pdf_url": "https://arxiv.org/pdf/2508.02338",
+      "access_status": "已验证 PDF",
+      "domain": "Robotics",
+      "citation_key": "wu2026rvsg",
+      "citation_number": 166,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5
+      ],
+      "source_lines": [
+        620,
+        635,
+        1004,
+        1084,
+        1702,
+        1872,
+        2605
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "Robotics"
+      ],
+      "assignment_count": 3,
+      "record_status": "classified"
+    },
+    {
+      "id": "P165",
+      "title": "A Tool for Benchmarking Large Language Models' Robustness in Assessing the Realism of Driving Scenarios",
+      "year": 2025,
+      "venue": "CoRR",
+      "authors": [
+        "Jiahui Wu",
+        "Chengjie Lu",
+        "Aitor Arrieta",
+        "Shaukat Ali"
+      ],
+      "doi": "10.48550/ARXIV.2511.04267",
+      "arxiv": "2511.04267",
+      "url": "https://doi.org/10.48550/arXiv.2511.04267",
+      "pdf_url": "https://arxiv.org/pdf/2511.04267",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:journals/corr/abs-2511-04267",
+      "citation_number": 167,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5
+      ],
+      "source_lines": [
+        627,
+        762,
+        1134,
+        1693,
+        1741
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 2,
+      "record_status": "classified"
+    },
+    {
+      "id": "P166",
+      "title": "Reality Bites: Assessing the Realism of Driving Scenarios with Large Language Models",
+      "year": 2024,
+      "venue": "Proceedings of the 2024 IEEE/ACM First International Conference on AI Foundation Models and Software Engineering, FORGE 2024, Lisbon, Portugal, 14 April 2024",
+      "authors": [
+        "Jiahui Wu",
+        "Chengjie Lu",
+        "Aitor Arrieta",
+        "Tao Yue",
+        "Shaukat Ali"
+      ],
+      "doi": "10.1145/3650105.3652296",
+      "arxiv": "2403.09906",
+      "url": "https://doi.org/10.1145/3650105.3652296",
+      "pdf_url": "https://arxiv.org/pdf/2403.09906",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:conf/forge/WuLA0024",
+      "citation_number": 168,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        5
+      ],
+      "source_lines": [
+        1703,
+        1762
+      ],
+      "note": "",
+      "rqs": [
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 1,
+      "record_status": "classified"
+    },
+    {
+      "id": "P167",
+      "title": "Language-Driven Interactive Traffic Trajectory Generation",
+      "year": 2024,
+      "venue": "CoRR",
+      "authors": [
+        "Junkai Xia",
+        "Chenxin Xu",
+        "Qingyao Xu",
+        "Chen Xie",
+        "Yanfeng Wang",
+        "Siheng Chen"
+      ],
+      "doi": "10.48550/ARXIV.2405.15388",
+      "arxiv": "2405.15388",
+      "url": "https://doi.org/10.48550/arXiv.2405.15388",
+      "pdf_url": "https://arxiv.org/pdf/2405.15388",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:journals/corr/abs-2405-15388",
+      "citation_number": 169,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5
+      ],
+      "source_lines": [
+        606,
+        666,
+        1687,
+        1729,
+        2613
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 2,
+      "record_status": "classified"
+    },
+    {
+      "id": "P168",
+      "title": "From Failures to Fixes: LLM-Driven Scenario Repair for Self-Evolving Autonomous Driving",
+      "year": 2025,
+      "venue": "CoRR",
+      "authors": [
+        "Xinyu Xia",
+        "Xingjun Ma",
+        "Yunfeng Hu",
+        "Ting Qu",
+        "Hong Chen",
+        "Xun Gong"
+      ],
+      "doi": "10.48550/ARXIV.2505.22067",
+      "arxiv": "2505.22067",
+      "url": "https://doi.org/10.48550/arXiv.2505.22067",
+      "pdf_url": "https://arxiv.org/pdf/2505.22067",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:journals/corr/abs-2505-22067",
+      "citation_number": 170,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        2,
+        4
+      ],
+      "source_lines": [
+        1192,
+        1215,
+        1454,
+        1473,
+        2572,
+        2575,
+        2595
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 2,
+      "record_status": "classified"
+    },
+    {
+      "id": "P169",
+      "title": "Learning From Failures: LLM-Guided Safety-Critical Scenario Recommendation for Self-Evolving Autonomous Driving",
+      "year": 2026,
+      "venue": "IEEE Vehicular Technology Magazine",
+      "authors": [
+        "Xia, Xinyu",
+        "Qu, Ting",
+        "Hu, Yunfeng",
+        "Chen, Hong",
+        "Gong, Xun"
+      ],
+      "doi": "10.1109/MVT.2025.3648491",
+      "arxiv": "",
+      "url": "https://ieeexplore.ieee.org/document/11359300",
+      "pdf_url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11359300",
+      "access_status": "PDF 入口，全文未验证",
+      "domain": "ADS",
+      "citation_key": "xia2026learningfromfailures",
+      "citation_number": 171,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        5
+      ],
+      "source_lines": [
+        1693,
+        1707,
+        1741,
+        1770
+      ],
+      "note": "",
+      "rqs": [
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 2,
+      "record_status": "classified"
+    },
+    {
+      "id": "P171",
+      "title": "ChatBEV: Empowering Traffic Scene Understanding and Simulation via Vision-Language Model",
+      "year": 2025,
+      "venue": "CoRR",
+      "authors": [
+        "Qingyao Xu",
+        "Siheng Chen",
+        "Guang Chen",
+        "Yanfeng Wang",
+        "Ya Zhang"
+      ],
+      "doi": "10.48550/ARXIV.2503.13938",
+      "arxiv": "2503.13938",
+      "url": "https://doi.org/10.48550/arXiv.2503.13938",
+      "pdf_url": "https://arxiv.org/pdf/2503.13938",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:journals/corr/abs-2503-13938",
+      "citation_number": 173,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        6
+      ],
+      "source_lines": [
+        1934,
+        1957
+      ],
+      "note": "展示链接版本标题，稿件题名见后列",
+      "rqs": [
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 1,
+      "record_status": "classified"
+    },
+    {
+      "id": "P172",
+      "title": "Exploring Critical Testing Scenarios for Decision-Making Policies: An LLM Approach",
+      "year": 2024,
+      "venue": "CoRR",
+      "authors": [
+        "Weichao Xu",
+        "Huaxin Pei",
+        "Jingxuan Yang",
+        "Yuchen Shi",
+        "Yi Zhang",
+        "Qianchuan Zhao"
+      ],
+      "doi": "10.48550/ARXIV.2412.06684",
+      "arxiv": "2412.06684",
+      "url": "https://doi.org/10.48550/arXiv.2412.06684",
+      "pdf_url": "https://arxiv.org/pdf/2412.06684",
+      "access_status": "已验证 PDF",
+      "domain": "Cross-domain",
+      "citation_key": "DBLP:journals/corr/abs-2412-06684",
+      "citation_number": 174,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5
+      ],
+      "source_lines": [
+        632,
+        1075,
+        1132,
+        1689,
+        1692,
+        1709,
+        1711,
+        1774,
+        1863,
+        1865,
+        1878,
+        2572,
+        2613,
+        2626
+      ],
+      "note": "历史飞书台账三域有记录；当前稿件表格标作 ADS、Robotics",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS",
+        "Robotics"
+      ],
+      "assignment_count": 5,
+      "record_status": "classified"
+    },
+    {
+      "id": "P173",
+      "title": "Boosting resilience design of cargo UAVs: a fault diagnosis method utilizing MRKG and LLM-FCT reasoning",
+      "year": 2025,
+      "venue": "Journal of Engineering Design",
+      "authors": [
+        "Wei Yan",
+        "Haikun Sun",
+        "Xumei Zhang",
+        "Xiaolei Liang",
+        "Shuo Zhu",
+        "Zhigang Jiang"
+      ],
+      "doi": "10.1080/09544828.2025.2508124",
+      "arxiv": "",
+      "url": "https://doi.org/10.1080/09544828.2025.2508124",
+      "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/09544828.2025.2508124",
+      "access_status": "PDF 入口，全文未验证",
+      "domain": "UAV",
+      "citation_key": "Yan2025BoostingRD",
+      "citation_number": 175,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        7
+      ],
+      "source_lines": [
+        2091,
+        2158,
+        2563,
+        2623
+      ],
+      "note": "",
+      "rqs": [
+        "RQ2"
+      ],
+      "domains": [
+        "UAV"
+      ],
+      "assignment_count": 1,
+      "record_status": "classified"
+    },
+    {
+      "id": "P174",
+      "title": "RoboLab: A High-Fidelity Simulation Benchmark for Analysis of Task Generalist Policies",
+      "year": 2026,
+      "venue": "",
+      "authors": [
+        "Yang, Jenai Xuning",
+        "Dagli, Rishit",
+        "Zook, Alex",
+        "Hadfield, Hugo",
+        "Goyal, Ankit",
+        "Birchfield, Stan",
+        "Ramos, Fabio",
+        "Tremblay, Jonathan"
+      ],
+      "doi": "",
+      "arxiv": "2604.09860",
+      "url": "https://arxiv.org/abs/2604.09860",
+      "pdf_url": "https://arxiv.org/pdf/2604.09860",
+      "access_status": "已验证 PDF",
+      "domain": "Robotics",
+      "citation_key": "yang2026robolab",
+      "citation_number": 176,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5,
+        9
+      ],
+      "source_lines": [
+        609,
+        624,
+        635,
+        641,
+        960,
+        1033,
+        1081,
+        1116,
+        1129,
+        1134,
+        1695,
+        1702,
+        1861,
+        1872,
+        2416,
+        2490,
+        2605
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "Robotics"
+      ],
+      "assignment_count": 7,
+      "record_status": "classified"
+    },
+    {
+      "id": "P175",
+      "title": "Natural-language-driven Simulation Benchmark and Copilot for Efficient Production of Object Interactions in Virtual Road Scenes",
+      "year": 2023,
+      "venue": "CoRR",
+      "authors": [
+        "Kairui Yang",
+        "Zihao Guo",
+        "Gengjie Lin",
+        "Haotian Dong",
+        "Die Zuo",
+        "Jibin Peng",
+        "Zhao Huang",
+        "Zhecheng Xu",
+        "Fupeng Li",
+        "Ziyun Bai",
+        "Di Lin"
+      ],
+      "doi": "10.48550/ARXIV.2312.04008",
+      "arxiv": "2312.04008",
+      "url": "https://doi.org/10.48550/arXiv.2312.04008",
+      "pdf_url": "https://arxiv.org/pdf/2312.04008",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:journals/corr/abs-2312-04008",
+      "citation_number": 177,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1
+      ],
+      "source_lines": [
+        607,
+        680
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 1,
+      "record_status": "classified"
+    },
+    {
+      "id": "P179",
+      "title": "AGENTS-LLM: Augmentative GENeration of Challenging Traffic Scenarios with an Agentic LLM Framework",
+      "year": 2025,
+      "venue": "",
+      "authors": [
+        "Yu Yao",
+        "Salil Bhatnagar",
+        "Markus Mazzola",
+        "Vasileios Belagiannis",
+        "Igor Gilitschenski",
+        "Luigi Palmieri",
+        "Simon Razniewski",
+        "Marcel Hallgarten"
+      ],
+      "doi": "",
+      "arxiv": "2507.13729",
+      "url": "https://arxiv.org/abs/2507.13729",
+      "pdf_url": "https://arxiv.org/pdf/2507.13729",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "AGENTSLLM",
+      "citation_number": 181,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5,
+        8,
+        9
+      ],
+      "source_lines": [
+        615,
+        622,
+        627,
+        633,
+        721,
+        749,
+        762,
+        791,
+        1687,
+        1707,
+        1712,
+        1729,
+        1769,
+        1778,
+        2267,
+        2307,
+        2414,
+        2456
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 9,
+      "record_status": "classified"
+    },
+    {
+      "id": "P181",
+      "title": "RoboFailRing: Retrieval-Augmented and Language Grounding Failure Detection for VLM-enabled Robotic Manipulation",
+      "year": 2026,
+      "venue": "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+      "authors": [
+        "Ying, Chenduo",
+        "Du, Linkang",
+        "Shu, Yuanchao",
+        "Cheng, Peng"
+      ],
+      "doi": "10.18653/v1/2026.acl-long.602",
+      "arxiv": "",
+      "url": "https://aclanthology.org/2026.acl-long.602/",
+      "pdf_url": "https://aclanthology.org/2026.acl-long.602.pdf",
+      "access_status": "已验证 PDF",
+      "domain": "Robotics",
+      "citation_key": "ying2026robofailring",
+      "citation_number": 183,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        3,
+        7,
+        9
+      ],
+      "source_lines": [
+        1331,
+        1377,
+        1388,
+        2092,
+        2180,
+        2416,
+        2490,
+        2605
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "Robotics"
+      ],
+      "assignment_count": 3,
+      "record_status": "classified"
+    },
+    {
+      "id": "P182",
+      "title": "LOFT: An LLM-Enhanced Multi-Objective Search Framework for Fault Injection Testing of Autonomous Driving Systems",
+      "year": 2025,
+      "venue": "2025 IEEE 36th International Symposium on Software Reliability Engineering (ISSRE)",
+      "authors": [
+        "You, Guangdong",
+        "Tang, Shuncheng",
+        "Zhou, Jixiang",
+        "Liu, Hezhen",
+        "Jiang, Junfang",
+        "Xue, Yinxing",
+        "Li, Yan-Fu"
+      ],
+      "doi": "10.1109/ISSRE66568.2025.00027",
+      "arxiv": "",
+      "url": "https://ieeexplore.ieee.org/document/11229755",
+      "pdf_url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11229755",
+      "access_status": "PDF 入口，全文未验证",
+      "domain": "ADS",
+      "citation_key": "LOFT2025, you2025loft",
+      "citation_number": null,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        5
+      ],
+      "source_lines": [
+        1697,
+        1754,
+        2595
+      ],
+      "note": "同一文章的不同引用键（[184], [185]）",
+      "rqs": [
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 1,
+      "record_status": "classified"
+    },
+    {
+      "id": "P183",
+      "title": "A Comprehensive LLM-powered Framework for Driving Intelligence Evaluation",
+      "year": 2025,
+      "venue": "CoRR",
+      "authors": [
+        "Shanhe You",
+        "Xuewen Luo",
+        "Xinhe Liang",
+        "Jiashu Yu",
+        "Chen Zheng",
+        "Jiangtao Gong"
+      ],
+      "doi": "10.48550/ARXIV.2503.05164",
+      "arxiv": "2503.05164",
+      "url": "https://doi.org/10.48550/arXiv.2503.05164",
+      "pdf_url": "https://arxiv.org/pdf/2503.05164",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:journals/corr/abs-2503-05164",
+      "citation_number": 186,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        2,
+        5,
+        7
+      ],
+      "source_lines": [
+        1192,
+        1215,
+        1264,
+        1712,
+        1778,
+        2090,
+        2132,
+        2595
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 3,
+      "record_status": "classified"
+    },
+    {
+      "id": "P186",
+      "title": "PCASim: Promptable Closed-loop Adversarial Simulation for Urban Traffic Environment",
+      "year": 2026,
+      "venue": "",
+      "authors": [
+        "Zhang, Chuancheng",
+        "Wang, Zhenhao",
+        "Li, Kaizheng",
+        "Lin, Yaran",
+        "Guo, Qiang",
+        "Jiang, Bin"
+      ],
+      "doi": "10.48550/arXiv.2605.15654",
+      "arxiv": "2605.15654",
+      "url": "https://arxiv.org/abs/2605.15654",
+      "pdf_url": "https://arxiv.org/pdf/2605.15654",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "zhang2026pcasim",
+      "citation_number": 189,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5,
+        7,
+        9,
+        10
+      ],
+      "source_lines": [
+        618,
+        622,
+        633,
+        736,
+        749,
+        791,
+        1134,
+        1700,
+        1709,
+        1717,
+        1758,
+        1774,
+        1789,
+        2087,
+        2094,
+        2129,
+        2138,
+        2201,
+        2414,
+        2454,
+        2513,
+        2740,
+        2745,
+        2764,
+        2783
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2",
+        "RQ3"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 11,
+      "record_status": "classified"
+    },
+    {
+      "id": "P188",
+      "title": "ChatScene: Knowledge-Enabled Safety-Critical Scenario Generation for Autonomous Vehicles",
+      "year": 2024,
+      "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition, CVPR 2024, Seattle, WA, USA, June 16-22, 2024",
+      "authors": [
+        "Jiawei Zhang",
+        "Chejian Xu",
+        "Bo Li"
+      ],
+      "doi": "10.1109/CVPR52733.2024.01464",
+      "arxiv": "",
+      "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Zhang_ChatScene_Knowledge-Enabled_Safety-Critical_Scenario_Generation_for_Autonomous_Vehicles_CVPR_2024_paper.html",
+      "pdf_url": "https://openaccess.thecvf.com//content/CVPR2024/papers/Zhang_ChatScene_Knowledge-Enabled_Safety-Critical_Scenario_Generation_for_Autonomous_Vehicles_CVPR_2024_paper.pdf",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:conf/cvpr/ZhangXL24",
+      "citation_number": 191,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5,
+        7,
+        10
+      ],
+      "source_lines": [
+        606,
+        607,
+        664,
+        665,
+        680,
+        1697,
+        1700,
+        1754,
+        1757,
+        2087,
+        2119,
+        2199,
+        2563,
+        2566,
+        2595,
+        2655,
+        2740,
+        2759
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2",
+        "RQ3"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 6,
+      "record_status": "classified"
+    },
+    {
+      "id": "P190",
+      "title": "DriveGen: Towards Infinite Diverse Traffic Scenarios with Large Models",
+      "year": 2025,
+      "venue": "CoRR",
+      "authors": [
+        "Shenyu Zhang",
+        "Jiaguo Tian",
+        "Zhengbang Zhu",
+        "Shan Huang",
+        "Jucheng Yang",
+        "Weinan Zhang"
+      ],
+      "doi": "10.48550/ARXIV.2503.05808",
+      "arxiv": "2503.05808",
+      "url": "https://doi.org/10.48550/arXiv.2503.05808",
+      "pdf_url": "https://arxiv.org/pdf/2503.05808",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:journals/corr/abs-2503-05808",
+      "citation_number": 193,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5
+      ],
+      "source_lines": [
+        633,
+        791,
+        1700,
+        1757
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 2,
+      "record_status": "classified"
+    },
+    {
+      "id": "P192",
+      "title": "AccidentSim: Generating Vehicle Collision Videos with Physically Realistic Collision Trajectories from Real-World Accident Reports",
+      "year": 2025,
+      "venue": "CoRR",
+      "authors": [
+        "Xiangwen Zhang",
+        "Qian Zhang",
+        "Longfei Han",
+        "Qiang Qu",
+        "Xiaoming Chen"
+      ],
+      "doi": "10.48550/ARXIV.2503.20654",
+      "arxiv": "2503.20654",
+      "url": "https://doi.org/10.48550/arXiv.2503.20654",
+      "pdf_url": "https://arxiv.org/pdf/2503.20654",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:journals/corr/abs-2503-20654",
+      "citation_number": 195,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5
+      ],
+      "source_lines": [
+        611,
+        693,
+        1697,
+        1754
+      ],
+      "note": "展示链接版本标题，稿件题名见后列",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 2,
+      "record_status": "classified"
+    },
+    {
+      "id": "P193",
+      "title": "Code-as-Monitor: Constraint-aware Visual Programming for Reactive and Proactive Robotic Failure Detection",
+      "year": 2025,
+      "venue": "",
+      "authors": [
+        "Zhang, Zhizheng",
+        "Zhou, Enshen",
+        "Su, Qi",
+        "Chi, Cheng",
+        "Lu, Hexue",
+        "Chen, Sixian",
+        "Gu, Y Hang",
+        "others"
+      ],
+      "doi": "10.48550/arXiv.2412.04455",
+      "arxiv": "2412.04455",
+      "url": "https://arxiv.org/abs/2412.04455",
+      "pdf_url": "https://arxiv.org/pdf/2412.04455",
+      "access_status": "已验证 PDF",
+      "domain": "Robotics",
+      "citation_key": "zhang2025codeasmonitor",
+      "citation_number": 196,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        3,
+        9
+      ],
+      "source_lines": [
+        1331,
+        1377,
+        2416,
+        2490,
+        2605
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "Robotics"
+      ],
+      "assignment_count": 2,
+      "record_status": "classified"
+    },
+    {
+      "id": "P194",
+      "title": "DriveDreamer-2: LLM-Enhanced World Models for Diverse Driving Video Generation",
+      "year": 2024,
+      "venue": "CoRR",
+      "authors": [
+        "Guosheng Zhao",
+        "Xiaofeng Wang",
+        "Zheng Zhu",
+        "Xinze Chen",
+        "Guan Huang",
+        "Xiaoyi Bao",
+        "Xingang Wang"
+      ],
+      "doi": "10.48550/ARXIV.2403.06845",
+      "arxiv": "2403.06845",
+      "url": "https://doi.org/10.48550/arXiv.2403.06845",
+      "pdf_url": "https://arxiv.org/pdf/2403.06845",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:journals/corr/abs-2403-06845",
+      "citation_number": 197,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        6
+      ],
+      "source_lines": [
+        607,
+        680,
+        1931,
+        1947,
+        2613
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 2,
+      "record_status": "classified"
+    },
+    {
+      "id": "P195",
+      "title": "SG-CADVLM: A Context-Aware Decoding Powered Vision-Language Model for Safety-Critical Scenario Generation in Autonomous Driving",
+      "year": 2026,
+      "venue": "Transportmetrica A: Transport Science",
+      "authors": [
+        "Zhao, Hongyi",
+        "Wang, Shuo",
+        "He, Qijie",
+        "Pu, Ziyuan"
+      ],
+      "doi": "10.1080/23249935.2026.2666104",
+      "arxiv": "2601.18442",
+      "url": "https://doi.org/10.1080/23249935.2026.2666104",
+      "pdf_url": "https://arxiv.org/pdf/2601.18442",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "zhao2026sgcadvlm",
+      "citation_number": 198,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5,
+        7,
+        10
+      ],
+      "source_lines": [
+        612,
+        704,
+        1700,
+        1709,
+        1757,
+        1773,
+        2087,
+        2129,
+        2741,
+        2776
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2",
+        "RQ3"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 5,
+      "record_status": "classified"
+    },
+    {
+      "id": "P197",
+      "title": "Chat2Scenario: Scenario Extraction From Dataset Through Utilization of Large Language Model",
+      "year": 2024,
+      "venue": "IEEE Intelligent Vehicles Symposium, IV 2024, Jeju Island, Republic of Korea, June 2-5, 2024",
+      "authors": [
+        "Yongqi Zhao",
+        "Wenbo Xiao",
+        "Tomislav Mihalj",
+        "Jia Hu",
+        "Arno Eichberger"
+      ],
+      "doi": "10.1109/IV55156.2024.10588843",
+      "arxiv": "2404.16147",
+      "url": "https://doi.org/10.1109/IV55156.2024.10588843",
+      "pdf_url": "https://arxiv.org/pdf/2404.16147",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:conf/ivs/ZhaoXMHE24",
+      "citation_number": 200,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5
+      ],
+      "source_lines": [
+        452,
+        615,
+        722,
+        1697,
+        1754,
+        2613
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 2,
+      "record_status": "classified"
+    },
+    {
+      "id": "P199",
+      "title": "Testing Learning-Enabled Cyber-Physical Systems with Large-Language Models: A Formal Approach",
+      "year": 2024,
+      "venue": "Companion Proceedings of the 32nd ACM International Conference on the Foundations of Software Engineering, FSE 2024, Porto de Galinhas, Brazil, July 15-19, 2024",
+      "authors": [
+        "Xi Zheng",
+        "Aloysius K. Mok",
+        "Ruzica Piskac",
+        "Yong Jae Lee",
+        "Bhaskar Krishnamachari",
+        "Dakai Zhu",
+        "Oleg Sokolsky",
+        "Insup Lee"
+      ],
+      "doi": "10.1145/3663529.3663779",
+      "arxiv": "2311.07377",
+      "url": "https://doi.org/10.1145/3663529.3663779",
+      "pdf_url": "https://arxiv.org/pdf/2311.07377",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:conf/sigsoft/0002MPLK0S024",
+      "citation_number": 202,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        5
+      ],
+      "source_lines": [
+        1700,
+        1758
+      ],
+      "note": "",
+      "rqs": [
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 1,
+      "record_status": "classified"
+    },
+    {
+      "id": "P200",
+      "title": "Language-Guided Traffic Simulation via Scene-Level Diffusion",
+      "year": 2023,
+      "venue": "CoRR",
+      "authors": [
+        "Ziyuan Zhong",
+        "Davis Rempe",
+        "Yuxiao Chen",
+        "Boris Ivanovic",
+        "Yulong Cao",
+        "Danfei Xu",
+        "Marco Pavone",
+        "Baishakhi Ray"
+      ],
+      "doi": "10.48550/ARXIV.2306.06344",
+      "arxiv": "2306.06344",
+      "url": "https://doi.org/10.48550/arXiv.2306.06344",
+      "pdf_url": "https://arxiv.org/pdf/2306.06344",
+      "access_status": "已验证 PDF",
+      "domain": "ADS",
+      "citation_key": "DBLP:journals/corr/abs-2306-06344",
+      "citation_number": 203,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5
+      ],
+      "source_lines": [
+        607,
+        680,
+        1700,
+        1759,
+        2613
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "ADS"
+      ],
+      "assignment_count": 2,
+      "record_status": "classified"
+    },
+    {
+      "id": "P203",
+      "title": "SAFLITE: Fuzzing Autonomous Systems via Large Language Models",
+      "year": 2024,
+      "venue": "CoRR",
+      "authors": [
+        "Taohong Zhu",
+        "Adrians Skapars",
+        "Fardeen Mackenzie",
+        "Declan Kehoe",
+        "William Newton",
+        "Suzanne M. Embury",
+        "Youcheng Sun"
+      ],
+      "doi": "10.48550/ARXIV.2412.18727",
+      "arxiv": "2412.18727",
+      "url": "https://doi.org/10.48550/arXiv.2412.18727",
+      "pdf_url": "https://arxiv.org/pdf/2412.18727",
+      "access_status": "已验证 PDF",
+      "domain": "UAV",
+      "citation_key": "DBLP:journals/corr/abs-2412-18727",
+      "citation_number": 206,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5
+      ],
+      "source_lines": [
+        631,
+        917,
+        1132,
+        1713,
+        1846,
+        2601
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "UAV"
+      ],
+      "assignment_count": 2,
+      "record_status": "classified"
+    },
+    {
+      "id": "P204",
+      "title": "GRS: Generating Robotic Simulation Tasks from Real-World Images",
+      "year": 2025,
+      "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops, CVPR Workshops 2025, Nashville, TN, USA, June 11-15, 2025",
+      "authors": [
+        "Alex Zook",
+        "Fan-Yun Sun",
+        "Josef B. Spjut",
+        "Valts Blukis",
+        "Stan Birchfield",
+        "Jonathan Tremblay"
+      ],
+      "doi": "",
+      "arxiv": "",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025W/CV2/html/Zook_GRS_Generating_Robotic_Simulation_Tasks_from_Real-World_Images_CVPRW_2025_paper.html",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025W/CV2/papers/Zook_GRS_Generating_Robotic_Simulation_Tasks_from_Real-World_Images_CVPRW_2025_paper.pdf",
+      "access_status": "已验证 PDF",
+      "domain": "Robotics",
+      "citation_key": "DBLP:conf/cvpr/ZookSSBBT25",
+      "citation_number": 207,
+      "source_usage": "稿件表格",
+      "table_numbers": [
+        1,
+        5
+      ],
+      "source_lines": [
+        613,
+        624,
+        635,
+        979,
+        1031,
+        1081,
+        1129,
+        1692,
+        1695,
+        1702,
+        1861,
+        1865,
+        1872,
+        2575,
+        2605
+      ],
+      "note": "",
+      "rqs": [
+        "RQ1",
+        "RQ2"
+      ],
+      "domains": [
+        "Robotics"
+      ],
+      "assignment_count": 6,
+      "record_status": "classified"
+    }
+  ]
+}

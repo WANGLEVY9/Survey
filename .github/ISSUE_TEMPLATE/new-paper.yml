@@ -1,0 +1,77 @@
+name: Suggest a paper
+description: Propose a study for human scope and classification review
+title: "[Paper]: <title or DOI>"
+labels: [literature, triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for contributing. A database match is not an inclusion decision. Please explain how the large model participates in testing.
+  - type: input
+    id: title
+    attributes:
+      label: Paper title
+      description: Use the authoritative published or preprint title.
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Article or repository URL
+      description: Publisher, arXiv, OpenReview, or institutional repository page.
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: doi
+    attributes:
+      label: DOI
+      description: Leave blank if no DOI is assigned; do not guess.
+      placeholder: 10.xxxx/xxxxx
+  - type: input
+    id: arxiv
+    attributes:
+      label: arXiv identifier
+      description: Leave blank if not applicable.
+      placeholder: 2506.11526
+  - type: dropdown
+    id: domain
+    attributes:
+      label: Primary system domain
+      options:
+        - Autonomous driving
+        - Uncrewed aerial vehicles
+        - Robotics
+        - Cross-domain
+        - Uncertain
+    validations:
+      required: true
+  - type: checkboxes
+    id: rqs
+    attributes:
+      label: Candidate research questions
+      options:
+        - label: RQ1 · Testing workflow
+        - label: RQ2 · Model techniques
+        - label: RQ3 · Reliability and hallucination handling
+  - type: textarea
+    id: contribution
+    attributes:
+      label: How does the large model contribute to testing?
+      description: Name the testing activity and the artifact or judgment it produces.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence for the proposed classification
+      description: Point to the method, experiment, table, or section supporting the domain and RQ labels.
+    validations:
+      required: true
+  - type: checkboxes
+    id: check
+    attributes:
+      label: Scope check
+      options:
+        - label: The model actively participates in testing rather than only serving as a component of the system under test.
+          required: true

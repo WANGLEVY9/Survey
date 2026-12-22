@@ -1,0 +1,50 @@
+name: Validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  data-and-code:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Install build dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Validate canonical data
+        run: python scripts/validate_data.py
+      - name: Regenerate exports and figures
+        run: |
+          python scripts/build.py
+          python scripts/make_figures.py
+      - name: Run regression tests
+        run: python -m unittest discover -s tests -v
+      - name: Check browser JavaScript
+        run: node --check docs/app.js
+      - name: Reject stale generated artifacts
+        run: git diff --exit-code
+
+  browser:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install Playwright
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Serve the static explorer
+        run: python -m http.server 8765 --bind 127.0.0.1 --directory docs &
+      - name: Test desktop and mobile interactions
+        run: python tests/browser_smoke.py

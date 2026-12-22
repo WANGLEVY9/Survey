@@ -1,0 +1,54 @@
+name: Discover candidate papers
+
+on:
+  schedule:
+    - cron: '17 3 * * 1'
+  workflow_dispatch:
+    inputs:
+      since:
+        description: Earliest publication date (YYYY-MM-DD); blank uses the last 35 days
+        required: false
+        type: string
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Refresh candidate review queue
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          DISCOVERY_SINCE: ${{ inputs.since }}
+        run: |
+          if [ -n "$DISCOVERY_SINCE" ]; then
+            python scripts/discover.py --since "$DISCOVERY_SINCE"
+          else
+            python scripts/discover.py
+          fi
+      - name: Validate review queue and canonical catalog
+        run: python scripts/validate_data.py
+      - name: Open a review pull request when candidates change
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- data/candidates.json; then
+            echo "No candidate changes"
+            exit 0
+          fi
+          branch="discovery/candidates-$(date -u +%Y%m%d)-${GITHUB_RUN_ATTEMPT}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branch"
+          git add data/candidates.json
+          git commit -m "Update scholarly discovery candidates"
+          git push --set-upstream origin "$branch"
+          gh pr create --base main --head "$branch" \
+            --title "Review scholarly candidates ($(date -u +%Y-%m-%d))" \
+            --body "## Automated discovery only"$'\n\n'"This pull request updates the candidate review queue. No candidate has been accepted into the curated catalog."$'\n\n'"Review the discovery report in data/candidates.json, verify full text and scope, and document every inclusion or classification decision. See DATA.md and CONTRIBUTING.md."
