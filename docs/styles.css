@@ -268,6 +268,28 @@ h1 em { color: var(--accent); font-weight: 500; }
 .resources-panel { margin-bottom: 18px; }
 .resources-subhead { margin: 18px 0 10px; font-size: 13px; letter-spacing: .02em; }
 .resources-panel .domain-bars { margin-top: 8px; gap: 12px; }
+
+/* Palette-native scrollbars */
+* { scrollbar-width: thin; scrollbar-color: var(--accent-soft-2) transparent; }
+*::-webkit-scrollbar { width: 10px; height: 10px; }
+*::-webkit-scrollbar-track { background: transparent; }
+*::-webkit-scrollbar-thumb { background: var(--accent-soft-2); border-radius: 8px; border: 2px solid var(--canvas); }
+*::-webkit-scrollbar-thumb:hover { background: var(--accent); }
+
+/* Layered, subject-derived ambient background */
+.overview-section {
+  background:
+    radial-gradient(900px 420px at 12% -6%, color-mix(in srgb, var(--accent) 10%, transparent), transparent 62%),
+    radial-gradient(760px 380px at 88% -4%, color-mix(in srgb, #0072B2 8%, transparent), transparent 60%),
+    radial-gradient(620px 320px at 55% 108%, color-mix(in srgb, #E69F00 6%, transparent), transparent 62%);
+  border-radius: 0 0 22px 22px;
+}
+.page-section { position: relative; }
+.papers-section { border-top: 3px solid color-mix(in srgb, #0072B2 45%, transparent); }
+.figures-section { border-top: 3px solid color-mix(in srgb, #8B5CF6 40%, transparent); }
+.data-section { border-top: 3px solid color-mix(in srgb, #009E73 45%, transparent); }
+.metric-primary { background: linear-gradient(135deg, var(--accent-soft), color-mix(in srgb, #0072B2 10%, var(--accent-soft))); }
+.domain-emoji { margin-right: 6px; }
 .toast { position: fixed; z-index: 70; left: 50%; bottom: 24px; transform: translate(-50%, 20px); padding: 11px 16px; color: var(--on-accent); background: var(--inverse); border-radius: 7px; box-shadow: var(--shadow-md); opacity: 0; pointer-events: none; transition: opacity 150ms ease, transform 150ms ease; }
 .toast.visible { opacity: 1; transform: translate(-50%, 0); }
 .skeleton-text { position: relative; }

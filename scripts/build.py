@@ -207,10 +207,15 @@ def model_display(paper):
 def code_display(paper):
     links = []
     if paper.get("code_url"):
-        links.append("[Code]({})".format(paper["code_url"]))
+        links.append("[🔗 Code]({})".format(paper["code_url"]))
     if paper.get("project_url"):
-        links.append("[Project]({})".format(paper["project_url"]))
+        links.append("[🌐 Project]({})".format(paper["project_url"]))
+    if paper.get("hardware"):
+        links.append("💻 {}".format(paper["hardware"]))
     return " · ".join(links) if links else "—"
+
+
+DOMAIN_EMOJI = {"ADS": "🚗", "UAV": "🛸", "Robotics": "🤖", "Cross-domain": "🔀"}
 
 
 def rq_display(paper, assignments):
@@ -223,15 +228,14 @@ def rq_display(paper, assignments):
 
 
 def catalog_table(group, assignments):
-    lines = ["| Paper | Date | Venue | Domain | RQ families | Models / family | Code / Project | Hardware | Citations |", "|:---|:---|:---|:---|:---|:---|:---|:---|---:|"]
+    lines = ["| Paper | Date | Venue | RQ families | Models / family | Code / Hardware | Citations |", "|:---|:---:|:---|:---|:---|:---|---:|"]
     for paper in group:
         title = "[{}]({})".format(md(paper["title"]), paper["url"])
         citations = paper.get("citation_count")
         citations = str(citations) if citations is not None else "—"
-        lines.append("| {} | {} | {} | {} | {} | {} | {} | {} | {} |".format(
-            title, date_display(paper), md(short_venue(paper)), md(paper["domain"]),
-            md(rq_display(paper, assignments)), md(model_display(paper)), md(code_display(paper)),
-            md(paper.get("hardware") or "—"), citations))
+        lines.append("| {} | {} | {} | {} | {} | {} | {} |".format(
+            title, date_display(paper), md(short_venue(paper)),
+            md(rq_display(paper, assignments)), md(model_display(paper)), md(code_display(paper)), citations))
     return lines
 
 
@@ -253,7 +257,7 @@ def write_catalog(paper_document, assignments, summary):
     ]
     for domain in ("ADS", "UAV", "Robotics", "Cross-domain"):
         group = [paper for paper in papers if paper["domain"] == domain]
-        lines.extend(["## {} ({})".format(DOMAIN_LABELS[domain], len(group)), ""])
+        lines.extend(["## {} {} ({})".format(DOMAIN_EMOJI[domain], DOMAIN_LABELS[domain], len(group)), ""])
         lines.extend(catalog_table(group, assignments))
         lines.append("")
     (ROOT / "CATALOG.md").write_text("\n".join(lines), encoding="utf-8")
@@ -327,7 +331,7 @@ def update_readme_catalog(paper_document, assignments, summary):
               "Citation counts are Semantic Scholar snapshots checked on {}. Model names are title/abstract mentions unless explicitly reviewed; model families may be inferred. Code/project links are included only when recorded or verified.".format(summary.get("metadata_enriched_at") or "an unrecorded date"), ""]
     for domain in ("ADS", "UAV", "Robotics", "Cross-domain"):
         group = [paper for paper in papers if paper["domain"] == domain]
-        blocks.extend(["<details open>", "<summary><strong>{} ({})</strong></summary>".format(DOMAIN_LABELS[domain], len(group)), ""])
+        blocks.extend(["<details open>", "<summary><strong>{} {} ({})</strong></summary>".format(DOMAIN_EMOJI[domain], DOMAIN_LABELS[domain], len(group)), ""])
         blocks.extend(catalog_table(group, assignments))
         blocks.extend(["", "</details>", ""])
     blocks.append("<!-- END GENERATED CATALOG -->")

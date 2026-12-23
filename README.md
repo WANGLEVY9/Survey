@@ -1,35 +1,50 @@
-# Large Models for Unmanned Autonomous Systems Testing
+<div align="center">
+
+# 🧪 Large Models for Unmanned Autonomous Systems Testing
 
 **A living, evidence-grounded companion to the survey _Unmanned Autonomous Systems Testing in the Era of Large Models: State of the Art, Challenges, and Opportunities_.**
 
 [![Validate](https://github.com/WANGLEVY9/Survey/actions/workflows/validate.yml/badge.svg)](https://github.com/WANGLEVY9/Survey/actions/workflows/validate.yml)
-[![Explorer](https://img.shields.io/badge/interactive-explorer-0F766E)](https://wanglevy9.github.io/Survey/)
-[![Stars](https://img.shields.io/github/stars/WANGLEVY9/Survey)](https://github.com/WANGLEVY9/Survey/stargazers)
-[![Forks](https://img.shields.io/github/forks/WANGLEVY9/Survey)](https://github.com/WANGLEVY9/Survey/network/members)
-[![Issues](https://img.shields.io/github/issues/WANGLEVY9/Survey)](https://github.com/WANGLEVY9/Survey/issues)
-[![Pull Requests](https://img.shields.io/github/issues-pr/WANGLEVY9/Survey)](https://github.com/WANGLEVY9/Survey/pulls)
-[![License](https://img.shields.io/github/license/WANGLEVY9/Survey)](LICENSE)
-[![Contributions](https://img.shields.io/badge/contributions-welcome-B45309)](CONTRIBUTING.md)
+[![Explorer](https://img.shields.io/badge/🖥️_interactive-explorer-0F766E)](https://wanglevy9.github.io/Survey/)
+[![Stars](https://img.shields.io/github/stars/WANGLEVY9/Survey?style=flat&color=E69F00)](https://github.com/WANGLEVY9/Survey/stargazers)
+[![Forks](https://img.shields.io/github/forks/WANGLEVY9/Survey?style=flat&color=0072B2)](https://github.com/WANGLEVY9/Survey/network/members)
+[![Issues](https://img.shields.io/github/issues/WANGLEVY9/Survey?style=flat&color=CC79A7)](https://github.com/WANGLEVY9/Survey/issues)
+[![Pull Requests](https://img.shields.io/github/issues-pr/WANGLEVY9/Survey?style=flat&color=8B5CF6)](https://github.com/WANGLEVY9/Survey/pulls)
+[![License](https://img.shields.io/github/license/WANGLEVY9/Survey?style=flat&color=647472)](LICENSE)
 
-<p align="center">
-  <img src="assets/figures/survey-overview.png" alt="Overview of three autonomous-system domains, the four-stage testing loop, five model-technique families, and four reliability priorities." width="100%">
-</p>
+<img src="assets/figures/survey-overview.png" alt="Overview of three autonomous-system domains, the four-stage testing loop, five model-technique families, and four reliability priorities." width="100%">
 
-The repository tracks how large language, vision-language, and multimodal models support testing for **autonomous driving systems, uncrewed aerial vehicles, and robotic systems**. It is designed as a maintained research instrument rather than a static reading list: every summary figure, detailed paper row, and export is regenerated from the same structured catalog, with citation counts, model mentions, and code/project links refreshed from public metadata.
+</div>
 
-## Start here
+> 🧭 **What this is.** A maintained research instrument — not a static reading list. Every figure, paper row, and export is regenerated from one structured catalog of **135 studies / 444 classification links** spanning 🚗 autonomous driving, 🛸 uncrewed aerial vehicles, and 🤖 robotic systems, with citation counts, model mentions, and code/project links refreshed from public metadata.
 
-| I want to… | Go to |
-|:---|:---|
-| Search and filter all studies | **[Interactive explorer](https://wanglevy9.github.io/Survey/)** |
-| Read the complete table | **[Paper catalog](CATALOG.md)** |
-| Cite the collection | **[BibTeX](data/papers.bib)** |
-| Analyze the data | **[Papers CSV](data/papers.csv) · [Assignments CSV](data/assignments.csv) · [JSON](data/papers.json)** |
-| Understand definitions and counts | **[Data provenance](DATA.md)** |
-| Suggest a new study | **[New-paper issue](https://github.com/WANGLEVY9/Survey/issues/new?template=new-paper.yml)** |
-| See what changed | **[Update log](NEWS.md)** |
+## 📌 Table of contents
 
-## The collection at a glance
+- [🔥 What's new](#-whats-new)
+- [🧭 The collection at a glance](#-the-collection-at-a-glance)
+- [🗺️ Research map](#️-research-map)
+- [📚 Paper catalog](#-paper-catalog)
+- [🧰 Resources & platforms](#-resources--platforms)
+- [🏆 Benchmarks & challenges](#-benchmarks--challenges)
+- [🔍 Search methodology](#-search-methodology)
+- [📊 Figure gallery](#-figure-gallery)
+- [🖥️ Interactive explorer](#️-interactive-explorer)
+- [🗄️ Data & provenance](#️-data--provenance)
+- [🤝 Contributing](#-contributing)
+- [⭐ Citation](#-citation)
+- [📄 License](#-license)
+
+---
+
+## 🔥 What's new
+
+- **2026-12-23** — Illustrated isometric figures; corpus-grounded simulator/dataset/model-family resources; hardware + citation + model columns; model-family filter and platforms panel in the explorer.
+- **2026-12-23** — Semantic Scholar metadata enrichment (citations, dates, abstracts, model mentions, code/project links).
+- **2026-12-22** — Initial living atlas: canonical catalog, interactive explorer, reproducible figures, CI, and candidate-only discovery.
+
+Full history in [NEWS.md](NEWS.md). · [⬆ back to top](#-table-of-contents)
+
+## 🧭 The collection at a glance
 
 <!-- BEGIN GENERATED SUMMARY -->
 | Measure | Value |
@@ -45,86 +60,210 @@ The repository tracks how large language, vision-language, and multimodal models
 | Metadata checked | **2026-12-23** |
 <!-- END GENERATED SUMMARY -->
 
-The catalog counts unique papers in the survey’s ten RQ classification tables. It preserves multi-label classifications and distinguishes them from unique-study totals. The manuscript’s current §3.2 reports 131 studies; the table-level source contains 135. This known editorial difference is documented rather than silently normalized. See [Data provenance](DATA.md).
+The catalog counts unique papers in the survey's ten RQ classification tables and preserves multi-label assignments. The manuscript's §3.2 reports **131** studies while the table-level source contains **135**; this editorial difference is documented, not silently normalized. See [DATA.md](DATA.md).
 
-## Three questions, one research map
+## 🗺️ Research map
 
-### RQ1 — Where do large models enter the testing process?
+**RQ1 — Where do large models enter the testing process?**
+- 🧩 **Test scenario generation** — descriptions, programs, evaluation, optimization, oracles.
+- ▶️ **Test execution** — configuration/orchestration, then evaluation of logs, trajectories, rollout videos.
+- 🔍 **Fault localization & diagnosis** — implicated components/steps, fault types, root causes.
+- 🛠️ **Test repair** — online intervention and offline revision of code/plans/rules/training artifacts.
 
-- **Test scenario generation:** scenario descriptions and programs, scenario evaluation and optimization, and test oracles.
-- **Test execution:** configuration and orchestration, followed by evaluation of logs, trajectories, and rollout videos.
-- **Fault localization and diagnosis:** locating implicated components or steps and explaining fault types and causes.
-- **Test repair:** online intervention during execution and offline revision of code, plans, rules, or training artifacts.
+**RQ2 — How are models adapted and supported?**
+- 💬 Prompt engineering · 🎚️ Fine-tuning · 📚 Retrieval-augmented generation · 🕸️ Multi-agent collaboration · 🧰 Other techniques (distillation, tool augmentation, formal methods). Hallucination prevention/mitigation is tracked cross-cutting.
 
-### RQ2 — How are models adapted and supported?
-
-The technique taxonomy covers **prompt engineering, fine-tuning, retrieval-augmented generation, multi-agent collaboration, and other techniques** such as distillation, tool augmentation, and formal-methods integration. Hallucination prevention and mitigation are tracked as cross-cutting reliability mechanisms.
-
-### RQ3 — What makes the resulting evidence trustworthy?
-
-The analysis connects five model capabilities—memorization, reasoning, generalization, diversification, and tool/environment interaction—to **system-, module-, and function-level testing**. It also examines validity, evidence-grounded assessment, requirement traceability, simulation fidelity, and reproducible comparison.
+**RQ3 — What makes the evidence trustworthy?**
+- 🧠 Five capabilities (memorization, reasoning, generalization, diversification, tool/environment interaction) mapped to 🎚️ system / module / function levels, plus validity, evidence-grounding, traceability, and reproducible comparison.
 
 <p align="center">
-  <img src="assets/figures/taxonomy.png" alt="Detailed three-question taxonomy of testing activities, model techniques, capabilities, levels, and reliability." width="100%">
+  <img src="assets/figures/taxonomy.png" alt="Detailed three-question taxonomy with per-family study counts." width="100%">
 </p>
 
-## Figures and findings
+[⬆ back to top](#-table-of-contents)
 
-All numerical figures below are generated from the catalog. SVG and PDF are available for publication use; PNG is rendered at 300 dpi.
+## 📚 Paper catalog
 
-### Publication timeline
+Every curated study with article link, date, venue, RQ families, model information, code/hardware, and citation count. The same records power the [interactive explorer](https://wanglevy9.github.io/Survey/) (search, combined filters, classification paths, export). Legend: 🔗 code · 🌐 project · 💻 hardware ·  models/family · — unrecorded.
 
-<p align="center">
-  <img src="assets/figures/publication-timeline.svg" alt="Annual study counts by domain from 2022 to 2026 with cumulative catalog growth." width="100%">
-</p>
+<!-- BEGIN GENERATED CATALOG -->
 
-### Research landscape
+Citation counts are Semantic Scholar snapshots checked on 2026-12-23. Model names are title/abstract mentions unless explicitly reviewed; model families may be inferred. Code/project links are included only when recorded or verified.
 
-<p align="center">
-  <img src="assets/figures/research-landscape.svg" alt="Distinct study and assignment counts for each testing activity and model technique." width="100%">
-</p>
+<details open>
+<summary><strong>🚗 Autonomous driving (90)</strong></summary>
 
-<details>
-<summary><strong>Domain-by-RQ matrices</strong></summary>
-<br>
-<p align="center">
-  <img src="assets/figures/domain-rq-matrices.svg" alt="Heatmaps of distinct study counts across system domains, testing activities, and model techniques." width="100%">
-</p>
+| Paper | Date | Venue | RQ families | Models / family | Code / Hardware | Citations |
+|:---|:---:|:---|:---|:---|:---|---:|
+| [AgentDrive: An Open Benchmark Dataset for Agentic AI Reasoning with LLM-Generated Scenarios in Autonomous Systems](https://arxiv.org/abs/2601.16964) | 2026-01-23 | arXiv.org | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | LLM | [🔗 Code](https://github.com/maferrag/AgentDrive) · 💻 - | 5 |
+| [An LLM-driven Scenario Generation Pipeline Using an Extended Scenic DSL for Autonomous Driving Safety Validation](https://arxiv.org/abs/2602.20644) | 2026-02-24 | arXiv.org | RQ1: Test Execution; Test Scenario Generation<br>RQ2: Prompt Engineering<br>RQ3: Hallucination Handling | GPT-4o-mini, GPT-4o | — | 3 |
+| [AnchorDrive: LLM Scenario Rollout with Anchor-Guided Diffusion Regeneration for Safety-Critical Scenario Generation](https://arxiv.org/abs/2603.02542) | 2026-03-03 | arXiv.org | RQ1: Test Scenario Generation<br>RQ2: Multi-Agent Collaboration; Prompt Engineering<br>RQ3: Hallucination Handling | Diffusion Model, LLM | 💻 - | 2 |
+| [BlindSpotFuzz: Testing Autonomous Driving Systems through Blind-Spot-Guided Fuzzing](https://link.springer.com/article/10.1007/s10515-026-00597-x) | 2026-02-07 | Automated Software Engineering | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering<br>RQ3: Hallucination Handling | — | — | 3 |
+| [CRASH: Cognitive Reasoning Agent for Safety Hazards in Autonomous Driving](https://arxiv.org/abs/2603.15364) | 2026-03-16 | arXiv.org | RQ1: Fault Localization and Diagnosis | LLM | — | 2 |
+| [Diverse human driving vehicle simulation in background traffic for autonomous driving tests](https://ojs.aaai.org/index.php/AAAI/article/view/40950) | 2026-03-14 | AAAI | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | LLM | [🌐 Project](https://ojs.aaai.org/index.php/AAAI/article/download/40950/44911) | 2 |
+| [EvoDrive: Pareto Evolution for Safety-Critical Autonomous Driving via Self-Improving LLM Agents](https://arxiv.org/abs/2606.03678) | 2026-06-02 | arXiv.org | RQ2: Prompt Engineering | LLM | — | 1 |
+| [Grammar-Constrained Refinement of Safety Operational Rules Using Language in the Loop: What Could Go Wrong](https://arxiv.org/abs/2604.23523) | 2026 | ICSE 2026 | RQ1: Test Repair<br>RQ2: Other Techniques; Prompt Engineering<br>RQ3: Hallucination Handling | — | — | — |
+| [Learning From Failures: LLM-Guided Safety-Critical Scenario Recommendation for Self-Evolving Autonomous Driving](https://ieeexplore.ieee.org/document/11359300) | 2026-03-01 | IEEE Vehicular Technology Magazine | RQ2: Prompt Engineering | LLM | — | 1 |
+| [LLM/VLM-Driven Integrated Testing Framework for Autonomous Driving Assistance Systems: From Requirements to Failure Attribution](https://ieeexplore.ieee.org/document/11525613) | 2026 | 2026 7th International Conference on Mechatroni… | RQ1: Test Scenario Generation | — | — | — |
+| [LLM4AV: Large Language Model-Driven Autonomous Vehicle Scenario Generation](https://link.springer.com/chapter/10.1007/978-981-95-6426-2_9) | 2026 | Web Information Systems and Applications | RQ1: Test Scenario Generation | LLM | — | 0 |
+| [PCASim: Promptable Closed-loop Adversarial Simulation for Urban Traffic Environment](https://arxiv.org/abs/2605.15654) | 2026 | arXiv | RQ1: Test Scenario Generation<br>RQ2: Other Techniques; Prompt Engineering; Retrieval-Augmented Generation<br>RQ3: Hallucination Handling | LLM | [🌐 Project](https://zhenhaooo.github.io/PCASim.github.io/) · 💻 - | — |
+| [PlannerForge: LLM Agents for Scenario-Based Testing of Motion Planners in Autonomous Driving](https://arxiv.org/abs/2609.08965) | 2026 | arXiv | RQ1: Test Execution | LLM | [🔗 Code](https://github.com/TUM-AVS/PlannerForge) · 💻 RTX5090 & API | — |
+| [ROMAN: Reward-Orchestrated Multi-Head Attention Network for Autonomous Driving System Testing](https://arxiv.org/abs/2602.05629) | 2026-02-05 | arXiv.org | RQ1: Test Scenario Generation<br>RQ3: Hallucination Handling | LLM | — | 0 |
+| [Scenario Generation for Testing of Autonomous Driving Systems Using Real-World Failure Records](https://arxiv.org/abs/2606.31131) | 2026-06-30 | arXiv preprint arXiv:2606.31131 | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | LLM | [🔗 Code](https://github.com/anjaliParashar/crash2scenario.) · 💻 API | 0 |
+| [SG-CADVLM: A Context-Aware Decoding Powered Vision-Language Model for Safety-Critical Scenario Generation in Autonomous Driving](https://doi.org/10.1080/23249935.2026.2666104) | 2026 | Transportmetrica A: Transport Science | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering; Retrieval-Augmented Generation<br>RQ3: Hallucination Handling | — | — | — |
+| [Towards Lawful Autonomous Driving: Deriving Scenario-Aware Driving Requirements from Traffic Laws and Regulations](https://arxiv.org/abs/2604.24562) | 2026-04-27 | Communications in Transportation Research | RQ1: Test Execution; Test Scenario Generation<br>RQ2: Fine-Tuning; Prompt Engineering<br>RQ3: Hallucination Handling | LLM | 💻 - | 0 |
+| [TRACE: Topology-aware Reconstruction of Accidents in CARLA for AV Evaluation](https://doi.org/10.1145/3803437.3806426) | 2026-04-23 | FSE | RQ1: Test Scenario Generation<br>RQ2: Other Techniques; Prompt Engineering<br>RQ3: Hallucination Handling | LLM | [🔗 Code](https://github.com/NahianSalsabil/carla-benchmark) · 💻 API | 2 |
+| [TrafficAlign: Aligning Large Language Models for Traffic Scenario Generation](https://arxiv.org/abs/2606.29097) | 2026-06-01 | CVPR | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | LLM | [🔗 Code](https://github.com/TrafficComposer/TrafficAlign) · [🌐 Project](https://openaccess.thecvf.com/content/CVPR2026/papers/Tu_TrafficAlign_Aligning_Large_Language_Models_for_Traffic_Scenario_Generation_CVPR_2026_paper.pdf) · 💻 - | 2 |
+| [A Comprehensive LLM-powered Framework for Driving Intelligence Evaluation](https://doi.org/10.48550/arXiv.2503.05164) | 2025 | arXiv | RQ1: Test Execution<br>RQ2: Prompt Engineering; Retrieval-Augmented Generation | LLM | [🔗 Code](https://github.com/AIR-DISCOVER/Driving-Intellenge-Evaluation-Framework) · 💻 API | — |
+| [A Tool for Benchmarking Large Language Models' Robustness in Assessing the Realism of Driving Scenarios](https://doi.org/10.48550/arXiv.2511.04267) | 2025 | arXiv | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | VLM | 💻 API | — |
+| [AccidentSim: Generating Vehicle Collision Videos with Physically Realistic Collision Trajectories from Real-World Accident Reports](https://doi.org/10.48550/arXiv.2503.20654) | 2025 | arXiv | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | — | — | 4 |
+| [AGENTS-LLM: Augmentative GENeration of Challenging Traffic Scenarios with an Agentic LLM Framework](https://arxiv.org/abs/2507.13729) | 2025-07-18 | IROS | RQ1: Test Scenario Generation<br>RQ2: Multi-Agent Collaboration; Other Techniques; Prompt Engineering | LLM | 💻 API | 12 |
+| [An LLM-Empowered Adaptive Evolutionary Algorithm for Multi-Component Deep Learning Systems](https://doi.org/10.1609/aaai.v39i19.34303) | 2025 | AAAI 2025 | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | — | — | — |
+| [Are Requirements Really All You Need? A Case Study of LLM-Driven Configuration Code Generation for Automotive Simulations](https://arxiv.org/abs/2505.13263) | 2025-05-19 | arXiv.org | RQ1: Test Execution | LLM | — | 2 |
+| [Automated generation of test scenarios for autonomous driving using LLMs](https://www.mdpi.com/2079-9292/14/16/3177) | 2025 | Electronics | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | — | [🌐 Project](https://www.mdpi.com/2079-9292/14/16/3177) | — |
+| [Automatically Generating Content for Testing Autonomous Vehicles from User Descriptions](https://ieeexplore.ieee.org/document/11023959) | 2025-04-27 | ICSE | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | ChatGPT | — | 4 |
+| [AutoMT: A Multi-Agent LLM Framework for Automated Metamorphic Testing of Autonomous Driving Systems](https://arxiv.org/abs/2510.19438) | 2025-10-22 | arXiv.org | RQ1: Test Scenario Generation<br>RQ2: Multi-Agent Collaboration; Other Techniques; Prompt Engineering | LLM | — | 3 |
+| [BEV-TSR: Text-Scene Retrieval in BEV Space for Autonomous Driving](https://doi.org/10.1609/aaai.v39i7.32782) | 2024-01-02 | AAAI 2025 | RQ2: Fine-Tuning | LLM | [🌐 Project](https://ojs.aaai.org/index.php/AAAI/article/download/32782/34937) | 27 |
+| [ChatBEV: Empowering Traffic Scene Understanding and Simulation via Vision-Language Model](https://doi.org/10.48550/arXiv.2503.13938) | 2025 | arXiv | RQ2: Fine-Tuning | VLM | 💻 - | — |
+| [Conversational Code Generation: a Case Study of Designing a Dialogue System for Generating Driving Scenarios for Testing Autonomous Vehicles](https://arxiv.org/abs/2410.09829) | 2024-10-13 | GeCoIn@ECAI | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering<br>RQ3: Hallucination Handling | LLM | 💻 A6000 | 5 |
+| [CrashAgent: Crash Scenario Generation via Multi-modal Reasoning](https://doi.org/10.48550/arXiv.2505.18341) | 2025-05-23 | arXiv | RQ1: Test Scenario Generation<br>RQ2: Multi-Agent Collaboration; Prompt Engineering | LLM, VLM | 💻 API | 11 |
+| [David vs. Goliath: A comparative study of different-sized LLMs for code generation in the domain of automotive scenario generation](https://doi.org/10.48550/arXiv.2510.14115) | 2025-10-15 | arXiv | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering; Retrieval-Augmented Generation | GPT-4o, GPT-5, Gemini 2.5, Gemini, CodeLlama | — | 4 |
+| [DriveGen: Towards Infinite Diverse Traffic Scenarios with Large Models](https://doi.org/10.48550/arXiv.2503.05808) | 2025 | arXiv | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | Diffusion Model | 💻 - | — |
+| [DriveSOTIF: Advancing Perception SOTIF Through Multimodal Large Language Models](https://doi.org/10.48550/arXiv.2505.07084) | 2025 | arXiv | RQ2: Fine-Tuning | LLM, MLLM | [🔗 Code](https://github.com/s95huang/DriveSOTIF) · 💻 - | 3 |
+| [Driving Through Uncertainty: Risk-Averse Control with LLM Commonsense for Autonomous Driving under Perception Deficits](https://doi.org/10.48550/arXiv.2503.07020) | 2025 | arXiv | RQ1: Test Repair | — | — | — |
+| [Driving-RAG: Driving Scenarios Embedding, Search, and RAG Applications](https://doi.org/10.48550/arXiv.2504.04419) | 2025 | arXiv | RQ3: Hallucination Handling | — | — | — |
+| [Fine-grained Testing for Autonomous Driving Software: a Study on Autoware with LLM-driven Unit Testing](https://doi.org/10.48550/arXiv.2501.09866) | 2025-01-16 | arXiv | RQ2: Prompt Engineering<br>RQ3: Hallucination Handling | LLM | — | 6 |
+| [FixDrive: Automatically Repairing Autonomous Vehicle Driving Behaviour for $0.08 per Violation](https://doi.org/10.48550/arXiv.2502.08260) | 2025 | arXiv | RQ1: Test Repair<br>RQ2: Prompt Engineering | — | — | — |
+| [From Failures to Fixes: LLM-Driven Scenario Repair for Self-Evolving Autonomous Driving](https://doi.org/10.48550/arXiv.2505.22067) | 2025 | arXiv | RQ1: Test Execution; Test Repair | LLM | 💻 RTX4090 | — |
+| [From Words to Collisions: LLM-Guided Evaluation and Adversarial Generation of Safety-Critical Driving Scenarios](https://arxiv.org/abs/2502.02145) | 2025-02-04 | IEEE ITSC 2025 | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | LLM | [🔗 Code](https://github.com/TUM-AVS/From-Words-to-Collisions.) · 💻 API | 14 |
+| [LD-Scene: LLM-Guided Diffusion for Controllable Generation of Adversarial Safety-Critical Driving Scenarios](https://doi.org/10.48550/arXiv.2505.11247) | 2025-05-16 | arXiv | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | Diffusion Model, LLM | 💻 RTX4090 | 29 |
+| [Learning from Risk: LLM-Guided Generation of Safety-Critical Scenarios with Prior Knowledge](https://arxiv.org/abs/2511.20726) | 2025-11-25 | Transportation Research Part E: Logistics and T… | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | LLM | [🔗 Code](https://github.com/echoleaeperw/LRF) · 💻 - | 3 |
+| [LinguaSim: Interactive Multi-Vehicle Testing Scenario Generation via Natural Language Instruction Based on Large Language Models](https://arxiv.org/abs/2510.08046) | 2025-10-09 | IEEE ITSC 2025 | RQ1: Test Scenario Generation<br>RQ2: Multi-Agent Collaboration; Other Techniques; Retrieval-Augmented Generation | LLM | 💻 - | 4 |
+| [LLM-Assisted Tool for Joint Generation of Formulas and Functions in Rule-Based Verification of Map Transformations](https://arxiv.org/abs/2511.01423) | 2025-11-03 | ASE 2025 | RQ2: Prompt Engineering | LLM | — | 2 |
+| [LLM-attacker: Enhancing Closed-loop Adversarial Scenario Generation for Autonomous Driving with Large Language Models](https://doi.org/10.48550/arXiv.2501.15850) | 2025 | arXiv | RQ1: Test Scenario Generation<br>RQ2: Multi-Agent Collaboration; Prompt Engineering | LLM | 💻 RTX 4000 | — |
+| [Llm-based autonomous automotive testing simulation with claude 3.5 sonnet](https://ieeexplore.ieee.org/document/11088758) | 2025 | 2025 11th International Conference on Communica… | RQ1: Test Scenario Generation | — | — | — |
+| [LLM-Based Semantic Modeling and Cooperative Evolutionary Fuzzing for Traffic Violation Scenario Generation](https://doi.org/10.1109/APSEC66846.2025.00060) | 2025-12-02 | 2025 32nd Asia-Pacific Software Engineering Con… | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering<br>RQ3: Hallucination Handling | LLM | — | 1 |
+| [LLM-Enhanced Traffic Editor for Accelerated Testing of Autonomous Vehicles under Various Pedestrian Behaviors](https://doi.org/10.1117/12.3062033) | 2025-04-28 | International Conference on Smart Transportatio… | RQ2: Prompt Engineering | LLM | [🌐 Project](https://aizierjiang.github.io/LLM4TrafficEditor) | 2 |
+| [LMM-enhanced Safety-Critical Scenario Generation for Autonomous Driving System Testing From Non-Accident Traffic Videos](https://arxiv.org/abs/2406.10857) | 2024-06-16 | arXiv | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | MLLM | [🌐 Project](https://anonymous.4open.science/r/CRISER/README.md) · 💻 RTX2080 | 12 |
+| [LOFT: An LLM-Enhanced Multi-Objective Search Framework for Fault Injection Testing of Autonomous Driving Systems](https://ieeexplore.ieee.org/document/11229755) | 2025-10-21 | 2025 IEEE 36th International Symposium on Softw… | RQ2: Prompt Engineering | LLM | — | 3 |
+| [Multi-modal Traffic Scenario Generation for Autonomous Driving System Testing](https://doi.org/10.48550/arXiv.2505.14881) | 2025 | arXiv | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | MLLM | 💻 API | — |
+| [On Simulation-Guided LLM-based Code Generation for Safe Autonomous Driving Software](https://doi.org/10.48550/arXiv.2504.02141) | 2025 | arXiv | RQ1: Test Repair<br>RQ2: Other Techniques; Prompt Engineering<br>RQ3: Hallucination Handling | — | — | — |
+| [SAFE: Harnessing LLM for Scenario-Driven ADS Testing from Multimodal Crash Data](https://arxiv.org/abs/2502.02025) | 2025-02-04 | ICSE | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering<br>RQ3: Hallucination Handling | LLM, VLM | 💻 API | 5 |
+| [Seeking to Collide: Online Safety-Critical Scenario Generation for Autonomous Driving with Retrieval Augmented Large Language Models](https://doi.org/10.48550/arXiv.2505.00972) | 2025 | arXiv | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering; Retrieval-Augmented Generation | LLM | 💻 API | — |
+| [Talk2Traffic: Interactive and Editable Traffic Scenario Generation for Autonomous Driving with Multimodal Large Language Model](https://openaccess.thecvf.com/content/CVPR2025W/WDFM-AD/html/Sheng_Talk2Traffic_Interactive_and_Editable_Traffic_Scenario_Generation_for_Autonomous_Driving_CVPRW_2025_paper.html) | 2025 | CVPR 2025 | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering<br>RQ3: Hallucination Handling | MLLM | [🌐 Project](https://zihaosheng.github.io/Talk2Traffic/) · 💻 - | — |
+| [TARGET: Traffic Rule-Based Test Generation for Autonomous Driving via Validated LLM-Guided Knowledge Extraction](https://doi.org/10.1109/TSE.2025.3569086) | 2023-05-10 | IEEE Trans. Software Eng. | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering<br>RQ3: Hallucination Handling | LLM | 💻 API&RTX4090 | 31 |
+| [Text2Scenario: Text-Driven Scenario Generation for Autonomous Driving Test](https://doi.org/10.48550/arXiv.2503.02911) | 2025-03-04 | arXiv | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | LLM | [🌐 Project](https://caixxuan.github.io/Text2Scenario.GitHub.io.) · 💻 - | 44 |
+| [Txt2Sce: Scenario Generation for Autonomous Driving System Testing Based on Textual Reports](https://arxiv.org/abs/2509.02150) | 2025-09-02 | arXiv.org | RQ1: Test Scenario Generation | LLM | 💻 RTX3070Ti | 7 |
+| [Chat2Scenario: Scenario Extraction From Dataset Through Utilization of Large Language Model](https://doi.org/10.1109/IV55156.2024.10588843) | 2024-04-24 | IEEE IV 2024 | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | LLM | [🔗 Code](https://github.com/ftgTUGraz/Chat2Scenario) · 💻 - | 31 |
+| [ChatDyn: Language-Driven Multi-Actor Dynamics Generation in Street Scenes](https://doi.org/10.48550/arXiv.2412.08685) | 2024-12-11 | arXiv | RQ1: Test Scenario Generation<br>RQ2: Multi-Agent Collaboration; Prompt Engineering | LLM | [🌐 Project](https://vfishc.github.io/chatdyn.) | 7 |
+| [ChatScene: Knowledge-Enabled Safety-Critical Scenario Generation for Autonomous Vehicles](https://openaccess.thecvf.com/content/CVPR2024/html/Zhang_ChatScene_Knowledge-Enabled_Safety-Critical_Scenario_Generation_for_Autonomous_Vehicles_CVPR_2024_paper.html) | 2024-05-22 | CVPR 2024 | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering; Retrieval-Augmented Generation<br>RQ3: Hallucination Handling | LLM | [🔗 Code](https://github.com/javyduck/ChatScene) · [🌐 Project](https://openaccess.thecvf.com/content/CVPR2024/html/Zhang_ChatScene_Knowledge-Enabled_Safety-Critical_Scenario_Generation_for_Autonomous_Vehicles_CVPR_2024_paper.html) · 💻 API | 223 |
+| [Controllable Traffic Simulation through LLM-Guided Hierarchical Reasoning and Refinement](https://doi.org/10.48550/arXiv.2409.15135) | 2024 | arXiv | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | Diffusion Model, LLM | 💻 - | 9 |
+| [DiaVio: LLM-Empowered Diagnosis of Safety Violations in ADS Simulation Testing](https://dl.acm.org/doi/10.1145/3650212.3652135) | 2024-09-11 | ISSTA 2024 | RQ1: Fault Localization and Diagnosis<br>RQ2: Fine-Tuning | LLM | — | 27 |
+| [DriveDreamer-2: LLM-Enhanced World Models for Diverse Driving Video Generation](https://doi.org/10.48550/arXiv.2403.06845) | 2024-03-11 | arXiv | RQ1: Test Scenario Generation<br>RQ2: Fine-Tuning | DriveDreamer | [🔗 Code](https://github.com/f1yfisher/DriveDreamer2) · 💻 A800 | 282 |
+| [Editable Scene Simulation for Autonomous Driving via Collaborative LLM-Agents](https://arxiv.org/abs/2402.05766) | 2024-02-08 | CVPR 2024 | RQ1: Test Scenario Generation<br>RQ2: Multi-Agent Collaboration | LLM | [🔗 Code](https://github.com/yifanlu0227/ChatSim) · [🌐 Project](https://openaccess.thecvf.com/content/CVPR2024/papers/Wei_Editable_Scene_Simulation_for_Autonomous_Driving_via_Collaborative_LLM-Agents_CVPR_2024_paper.pdf) · 💻 API | 175 |
+| [Enhancing Autonomous Vehicle Training with Language Model Integration and Critical Scenario Generation](https://arxiv.org/abs/2404.08570) | 2024-04-12 | arXiv.org | RQ1: Test Scenario Generation<br>RQ3: Hallucination Handling | LLM | [🔗 Code](https://github.com/zachtian/CRITICAL) · 💻 A6000 | 35 |
+| [Language-Driven Interactive Traffic Trajectory Generation](https://doi.org/10.48550/arXiv.2405.15388) | 2024-05-24 | arXiv | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | — | [🔗 Code](https://github.com/X1a-jk/InteractTraj.git) | 31 |
+| [LASER: Script Execution by Autonomous Agents for On-demand Traffic Simulation](https://doi.org/10.48550/arXiv.2410.16197) | 2024 | arXiv | RQ2: Multi-Agent Collaboration; Prompt Engineering | — | — | — |
+| [LeGEND: A Top-Down Approach to Scenario Generation of Autonomous Driving Systems Assisted by Large Language Models](https://doi.org/10.1145/3691620.3695520) | 2024-09-16 | ASE 2024 | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | LLM | [🔗 Code](https://github.com/MayDGT/LeGEND) · [🌐 Project](https://zenodo.org/records/13374264/files/ASE2024_AE.pdf) · 💻 RTX3090 | 64 |
+| [LLMScenario: Large Language Model Driven Scenario Generation](https://ieeexplore.ieee.org/document/10529537) | 2024-11-01 | IEEE Transactions on Systems Man and Cybernetic… | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | LLM | 💻 API | 112 |
+| [Multimodal Large Language Model Driven Scenario Testing for Autonomous Vehicles](https://doi.org/10.48550/arXiv.2409.06450) | 2024-09-10 | arXiv | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering; Retrieval-Augmented Generation | LLM, MLLM | 💻 - | 36 |
+| [ODD-diLLMma: Driving Automation System ODD Compliance Checking using LLMs](https://par.nsf.gov/biblio/10596349) | 2024-10-14 | IROS 2024 | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | LLM | [🌐 Project](https://par.nsf.gov/biblio/10596349) | 8 |
+| [Promptable Closed-loop Traffic Simulation](https://proceedings.mlr.press/v270/tan25a.html) | 2024-09-09 | CoRL 2024 | RQ1: Test Scenario Generation | LLM | [🌐 Project](https://ariostgx.github.io/ProSim.) · 💻 A100 | 44 |
+| [Realistic Corner Case Generation for Autonomous Vehicles with Multimodal Large Language Model](https://doi.org/10.48550/arXiv.2412.00243) | 2024-11-29 | arXiv | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | LLM, MLLM | 💻 API&RTX3090 | 21 |
+| [Reality Bites: Assessing the Realism of Driving Scenarios with Large Language Models](https://doi.org/10.1145/3650105.3652296) | 2024-03-14 | Proceedings of the 2024 IEEE/ACM First Internat… | RQ2: Prompt Engineering | GPT-3.5, Llama 2, Mistral | [🔗 Code](https://github.com/Simula-COMPLEX/RealityBites) · 💻 API | 23 |
+| [SceneDiffuser: Efficient and Controllable Driving Simulation Initialization and Rollout](https://doi.org/10.48550/arXiv.2412.12129) | 2024-12-05 | arXiv | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | Diffusion Model, LLM | 💻 - | 92 |
+| [ScenicNL: Generating Probabilistic Scenario Programs from Natural Language](https://doi.org/10.48550/arXiv.2405.03709) | 2024-05-03 | arXiv | RQ1: Test Scenario Generation<br>RQ2: Other Techniques; Prompt Engineering; Retrieval-Augmented Generation<br>RQ3: Hallucination Handling | LLM | — | 37 |
+| [SoVAR: Build Generalizable Scenarios from Accident Reports for Autonomous Driving Testing](https://doi.org/10.1145/3691620.3695037) | 2024-09-12 | ASE 2024 | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | LLM | 💻 RTX4070 | 54 |
+| [Testing Learning-Enabled Cyber-Physical Systems with Large-Language Models: A Formal Approach](https://doi.org/10.1145/3663529.3663779) | 2023-11-13 | FSE 2024 | RQ2: Prompt Engineering | — | — | 14 |
+| [Text-to-Drive: Diverse Driving Behavior Synthesis via Large Language Models](https://doi.org/10.1109/IROS58592.2024.10801754) | 2024-06-06 | IROS 2024 | RQ1: Test Scenario Generation<br>RQ2: Retrieval-Augmented Generation | LLM | — | 16 |
+| [Traffic Scene Generation from Natural Language Description for Autonomous Vehicles with Large Language Model](https://doi.org/10.48550/arXiv.2409.09575) | 2024-09-15 | arXiv | RQ1: Test Scenario Generation | LLM | [🔗 Code](https://github.com/basiclab/TTSG) · 💻 API | 28 |
+| [Traj-LLM: A New Exploration for Empowering Trajectory Prediction with Pre-trained Large Language Models](https://doi.org/10.48550/arXiv.2405.04909) | 2024-05-08 | arXiv | RQ2: Fine-Tuning | LLM | — | 0 |
+| [Dialogue-based generation of self-driving simulation scenarios using Large Language Models](https://doi.org/10.48550/arXiv.2310.17372) | 2023-10-26 | arXiv | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | LLM | — | 12 |
+| [Domain Knowledge Distillation from Large Language Model: An Empirical Study in the Autonomous Driving Domain](https://arxiv.org/abs/2307.11769) | 2023-07-17 | IEEE ITSC 2023 | RQ2: Other Techniques | ChatGPT | [🌐 Project](https://wrap.warwick.ac.uk/id/eprint/177623/1/WRAP-Domain-knowledge-distillation-large-language-model-driving-23.pdf) | 30 |
+| [Language Conditioned Traffic Generation](https://arxiv.org/abs/2307.07947) | 2023-07-16 | CoRL | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | LLM | [🔗 Code](https://github.com/Ariostgx/lctgen/) · [🌐 Project](https://ariostgx.github.io/lctgen.) · 💻 API | 133 |
+| [Language-Guided Traffic Simulation via Scene-Level Diffusion](https://doi.org/10.48550/arXiv.2306.06344) | 2023-06-10 | arXiv | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | Diffusion Model, LLM | 💻 RTX 3090 | 193 |
+| [Natural-language-driven Simulation Benchmark and Copilot for Efficient Production of Object Interactions in Virtual Road Scenes](https://doi.org/10.48550/arXiv.2312.04008) | 2023-12-07 | arXiv | RQ1: Test Scenario Generation | — | — | 4 |
+| [Semantic Anomaly Detection with Large Language Models](https://doi.org/10.48550/arXiv.2305.11307) | 2023 | arXiv | RQ2: Prompt Engineering | LLM | 💻 - | — |
+| [ADEPT: A Testing Platform for Simulated Autonomous Driving](https://doi.org/10.1145/3551349.3559528) | 2022-10-10 | ASE 2022 | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | — | — | 18 |
+
 </details>
 
-### Citation landscape
+<details open>
+<summary><strong>🛸 Uncrewed aerial vehicles (14)</strong></summary>
 
-<p align="center">
-  <img src="assets/figures/citation-landscape.svg" alt="Top cited studies in the curated catalog with citation counts and publication years." width="100%">
-</p>
+| Paper | Date | Venue | RQ families | Models / family | Code / Hardware | Citations |
+|:---|:---:|:---|:---|:---|:---|---:|
+| [Agentic LLM-Driven Simulation Testing and Automated Analysis for Small Uncrewed Aerial Systems](https://ssrn.com/abstract=6537456) | 2026 | Venue not recorded | RQ1: Fault Localization and Diagnosis; Test Execution; Test Scenario Generation<br>RQ2: Multi-Agent Collaboration; Other Techniques | — | [🌐 Project](https://ssrn.com/abstract=6537456) | — |
+| [Context-Aware Remote ID Anomaly Detection for UAS Activity Monitoring Using Multi-Agent LLM Reasoning](https://ieeexplore.ieee.org/document/11570603) | 2026-04-14 | 2026 Integrated Communications, Navigation and… | RQ2: Multi-Agent Collaboration | LLM | — | 0 |
+| [Detection of vulnerabilities in software for unmanned aerial vehicles by using large language models](https://journals.uran.ua/eejet/article/view/352029) | 2026-02-27 | Eastern-European Journal of Enterprise Technolo… | RQ1: Fault Localization and Diagnosis<br>RQ2: Other Techniques; Prompt Engineering | LLM | [🌐 Project](https://journals.uran.ua/eejet/article/view/352029) | 3 |
+| [DroneTest-Copilot: AGI-Powered Automated Detection and Repair of Flaws in Drone Autotest Suites](https://ieeexplore.ieee.org/document/11348971) | 2026 | IEEE TNSE | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering; Retrieval-Augmented Generation | LLM | — | 3 |
+| [MAVAudit-Graph: A Multi-Agent System for Autonomous UAV Security Testing](https://ieeexplore.ieee.org/document/11508891) | 2026-03-20 | 2026 9th International Conference on Advanced A… | RQ1: Test Execution | — | — | 1 |
+| [TrustPKBG: Trustworthy Protocol Knowledge Blueprints Generation via LLM for Low-Altitude AAV Networks](https://ieeexplore.ieee.org/document/11366924) | 2026 | IEEE Transactions on Cognitive Communications a… | RQ2: Multi-Agent Collaboration; Prompt Engineering | LLM | — | 2 |
+| [Boosting resilience design of cargo UAVs: a fault diagnosis method utilizing MRKG and LLM-FCT reasoning](https://doi.org/10.1080/09544828.2025.2508124) | 2025-05-26 | Journal of Engineering Design | RQ2: Retrieval-Augmented Generation | LLM | — | 12 |
+| [Extracting Formal Specifications from Documents Using LLMs for Automated Testing](https://arxiv.org/abs/2504.01294) | 2025-04-02 | arXiv.org | RQ1: Test Scenario Generation<br>RQ2: Multi-Agent Collaboration; Other Techniques; Prompt Engineering<br>RQ3: Hallucination Handling | GPT-4o, Llama | — | 11 |
+| [Large Language Model-Driven Closed-Loop UAV Operation with Semantic Observations](https://doi.org/10.48550/arXiv.2507.01930) | 2025 | arXiv | RQ1: Test Execution; Test Repair<br>RQ2: Prompt Engineering | — | — | — |
+| [LLM-Agents Driven Automated Simulation Testing and Analysis of small Uncrewed Aerial Systems](https://arxiv.org/abs/2501.11864) | 2025-01-21 | ICSE | RQ1: Fault Localization and Diagnosis; Test Execution; Test Scenario Generation<br>RQ2: Multi-Agent Collaboration; Other Techniques; Prompt Engineering; Retrieval-Augmented Generation<br>RQ3: Hallucination Handling | LLM | — | 17 |
+| [PAVE-MAVLink: Formal Verification of MAVLink 2 for Secure UAV Communications](https://ieeexplore.ieee.org/document/11310743) | 2025-10-06 | 2025 IEEE Military Communications Conference (M… | RQ1: Test Scenario Generation<br>RQ2: Other Techniques | LLM | — | 7 |
+| [RisConFix: LLM-based Automated Repair of Risk-Prone Drone Configurations](https://arxiv.org/abs/2512.07122) | 2025-12-08 | IEEE International Conference on Software Analy… | RQ1: Test Repair<br>RQ2: Prompt Engineering | LLM | — | 0 |
+| [Real-Time Anomaly Detection and Reactive Planning with Large Language Models](https://arxiv.org/abs/2407.08735) | 2024-07-11 | Robotics: Science and Systems Conference | RQ1: Test Repair<br>RQ2: Prompt Engineering | LLM | [🌐 Project](https://sites.google.com/view/aesop-llm.) | 141 |
+| [SAFLITE: Fuzzing Autonomous Systems via Large Language Models](https://doi.org/10.48550/arXiv.2412.18727) | 2024-12-25 | arXiv | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | GPT-3.5, Llama 2, Mistral | — | 4 |
 
-### Research agenda
+</details>
 
-<p align="center">
-  <img src="assets/figures/research-agenda.svg" alt="Four testing challenges paired with research directions and concrete measurements." width="100%">
-</p>
+<details open>
+<summary><strong>🤖 Robotics (29)</strong></summary>
 
-### Model families
+| Paper | Date | Venue | RQ families | Models / family | Code / Hardware | Citations |
+|:---|:---:|:---|:---|:---|:---|---:|
+| [Guardian: Detecting Robotic Manipulation Failures with Vision-Language Models](https://arxiv.org/abs/2512.01946) | 2026 | arXiv.org | RQ1: Fault Localization and Diagnosis<br>RQ2: Fine-Tuning; Prompt Engineering | VLM | — | 22 |
+| [Pre-Execution Safety Gate & Task Safety Contracts for LLM-Controlled Robot Systems](https://arxiv.org/abs/2604.05427) | 2026-04-07 | arXiv.org | RQ2: Other Techniques; Prompt Engineering | LLM | — | 7 |
+| [RoboFailRing: Retrieval-Augmented and Language Grounding Failure Detection for VLM-enabled Robotic Manipulation](https://aclanthology.org/2026.acl-long.602/) | 2026 | Proceedings of the 64th Annual Meeting of the A… | RQ1: Fault Localization and Diagnosis<br>RQ2: Other Techniques; Retrieval-Augmented Generation | VLM | [🔗 Code](https://github.com/DynamicPoet/) · [🌐 Project](https://aclanthology.org/2026.acl-long.602/) | 4 |
+| [RoboLab: A High-Fidelity Simulation Benchmark for Analysis of Task Generalist Policies](https://arxiv.org/abs/2604.09860) | 2026-04-10 | Robotics | RQ1: Test Scenario Generation<br>RQ2: Other Techniques; Prompt Engineering | LLM | [🌐 Project](https://research.nvidia.com/labs/srl/projects/robolab/.) | 125 |
+| [RoboPlayground: Democratizing Robotic Evaluation through Structured Physical Domains](https://arxiv.org/abs/2604.05226) | 2026-04-06 | arXiv.org | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering; Retrieval-Augmented Generation | — | [🌐 Project](https://roboplayground.github.io) | 4 |
+| [Vision Language Model-based Testing of Industrial Autonomous Mobile Robots](https://arxiv.org/abs/2508.02338) | 2026 | arXiv | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | VLM | 💻 - | — |
+| [VISOR: A Vision-Language Model-based Test Oracle for Testing Robots](https://arxiv.org/abs/2605.10408) | 2026 | arXiv | RQ1: Test Execution<br>RQ2: Prompt Engineering | — | — | — |
+| [AHA: A Vision-Language-Model for Detecting and Reasoning Over Failures in Robotic Manipulation](https://openreview.net/forum?id=JVkdSi7Ekg) | 2024-10-01 | ICLR 2025 | RQ1: Fault Localization and Diagnosis<br>RQ2: Fine-Tuning; Prompt Engineering | GPT-4o, GPT-4 | [🌐 Project](https://openreview.net/forum?id=JVkdSi7Ekg) | 300 |
+| [Code-as-Monitor: Constraint-aware Visual Programming for Reactive and Proactive Robotic Failure Detection](https://arxiv.org/abs/2412.04455) | 2025 | arXiv | RQ1: Fault Localization and Diagnosis<br>RQ2: Other Techniques | — | — | — |
+| [FailSafe: Reasoning and Recovery from Failures in Vision-Language-Action Models](https://arxiv.org/abs/2510.01642) | 2025 | arXiv | RQ1: Test Execution; Test Repair<br>RQ2: Fine-Tuning | — | — | — |
+| [GENMANIP: LLM-driven Simulation for Generalizable Instruction-Following Manipulation](https://openaccess.thecvf.com/content/CVPR2025/html/Gao_GENMANIP_LLM-driven_Simulation_for_Generalizable_Instruction-Following_Manipulation_CVPR_2025_paper.html) | 2025-06-10 | CVPR 2025 | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | LLM | [🌐 Project](https://openaccess.thecvf.com/content/CVPR2025/papers/Gao_GENMANIP_LLM-driven_Simulation_for_Generalizable_Instruction-Following_Manipulation_CVPR_2025_paper.pdf) | 39 |
+| [GRS: Generating Robotic Simulation Tasks from Real-World Images](https://openaccess.thecvf.com/content/CVPR2025W/CV2/html/Zook_GRS_Generating_Robotic_Simulation_Tasks_from_Real-World_Images_CVPRW_2025_paper.html) | 2025 | CVPR 2025 | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | — | [🌐 Project](https://openaccess.thecvf.com/content/CVPR2025W/CV2/html/Zook_GRS_Generating_Robotic_Simulation_Tasks_from_Real-World_Images_CVPRW_2025_paper.html) | — |
+| [INPROVF: Leveraging Large Language Models to Repair High-level Robot Controllers from Assumption Violations](https://doi.org/10.48550/arXiv.2503.13660) | 2025 | arXiv | RQ1: Test Repair<br>RQ2: Other Techniques; Prompt Engineering | — | — | — |
+| [Interactive Robot Action Replanning using Multimodal LLM Trained from Human Demonstration Videos](https://www.merl.com/publications/TR2025-034) | 2025-04-06 | ICASSP 2025 | RQ1: Test Scenario Generation<br>RQ2: Fine-Tuning | LLM | [🌐 Project](https://www.merl.com/publications/TR2025-034) | 12 |
+| [RAIDER: Tool-Equipped Large Language Model Agent for Robotic Action Issue Detection, Explanation and Recovery](https://doi.org/10.48550/arXiv.2503.17703) | 2025-03-22 | arXiv | RQ1: Test Scenario Generation<br>RQ2: Other Techniques; Prompt Engineering<br>RQ3: Hallucination Handling | LLM | [🌐 Project](https://eurecat.github.io/raider-llmagent/) | 2 |
+| [RCareGen: An Interface for Scene and Task Generation in RCareWorld](https://par.nsf.gov/biblio/10632502) | 2025-03-04 | HRI 2025 | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | LLM | [🌐 Project](https://par.nsf.gov/biblio/10632502) | 5 |
+| [ReGen: Generative Robot Simulation via Inverse Design](https://arxiv.org/abs/2511.04769) | 2025-11-06 | ICLR | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | LLM | [🌐 Project](https://regen-sim.github.io/) | 9 |
+| [RoboTwin 2.0: A Scalable Data Generator and Benchmark with Strong Domain Randomization for Robust Bimanual Robotic Manipulation](https://doi.org/10.48550/arXiv.2506.18088) | 2025-06-22 | arXiv | RQ1: Test Scenario Generation<br>RQ2: Multi-Agent Collaboration; Prompt Engineering | — | [🔗 Code](https://github.com/robotwin-Platform/robotwin/.) · [🌐 Project](https://robotwin-platform.github.io/,) | 1144 |
+| [Video Perception Models for 3D Scene Synthesis](https://doi.org/10.48550/arXiv.2506.20601) | 2025-06-25 | arXiv | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | LLM, MLLM | — | 14 |
+| [WorldGym: World Model as An Environment for Policy Evaluation](https://doi.org/10.48550/arXiv.2506.00613) | 2025 | arXiv | RQ1: Test Execution<br>RQ2: Prompt Engineering | — | — | — |
+| ["Don't Forget to Put the Milk Back!" Dataset for Enabling Embodied Agents to Detect Anomalous Situations](https://doi.org/10.1109/LRA.2024.3430129) | 2024-04-12 | IEEE Robotics Autom. Lett. | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | GPT-4 | — | 15 |
+| [Creating and Repairing Robot Programs in Open-World Domains](https://doi.org/10.48550/arXiv.2410.18893) | 2024-10-24 | arXiv | RQ1: Test Repair<br>RQ2: Prompt Engineering | LLM | — | 6 |
+| [DoReMi: Grounding Language Model by Detecting and Recovering from Plan-Execution Misalignment](https://doi.org/10.1109/IROS58592.2024.10802284) | 2023-07-01 | IROS 2024 | RQ2: Fine-Tuning; Prompt Engineering | LLM, VLM | — | 157 |
+| [GenSim2: Scaling Robot Data Generation with Multi-modal and Reasoning LLMs](https://proceedings.mlr.press/v270/hua25a.html) | 2024-10-04 | CoRL 2024 | RQ1: Test Scenario Generation<br>RQ2: Other Techniques; Prompt Engineering | — | [🌐 Project](https://proceedings.mlr.press/v270/hua25a.html) | 109 |
+| [GenSim: Generating Robotic Simulation Tasks via Large Language Models](https://openreview.net/forum?id=OI3RoHoWAN) | 2023-10-02 | ICLR 2024 | RQ1: Test Scenario Generation<br>RQ2: Fine-Tuning; Other Techniques; Prompt Engineering; Retrieval-Augmented Generation<br>RQ3: Hallucination Handling | GPT-4, Llama | [🌐 Project](https://liruiw.github.io/gensim) | 246 |
+| [Indoor and Outdoor 3D Scene Graph Generation Via Language-Enabled Spatial Ontologies](https://doi.org/10.1109/LRA.2024.3384084) | 2023-12-18 | IEEE Robotics Autom. Lett. | RQ2: Other Techniques | LLM | — | 65 |
+| [Recover: A Neuro-Symbolic Framework for Failure Detection and Recovery](https://doi.org/10.1109/IROS58592.2024.10801853) | 2024-03-31 | IROS 2024 | RQ1: Test Repair<br>RQ2: Other Techniques<br>RQ3: Hallucination Handling | LLM | [🌐 Project](https://recover-ontothor.github.io.) | 29 |
+| [SocRATES: Towards Automated Scenario-based Testing of Social Navigation Algorithms](https://doi.org/10.48550/arXiv.2412.19595) | 2024-12-27 | arXiv | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | LLM | — | 1 |
+| [REFLECT: Summarizing Robot Experiences for Failure Explanation and Correction](https://proceedings.mlr.press/v229/liu23g.html) | 2023 | CoRL 2023 | RQ1: Fault Localization and Diagnosis; Test Repair<br>RQ2: Prompt Engineering | — | [🌐 Project](https://proceedings.mlr.press/v229/liu23g.html) | — |
 
-<p align="center">
-  <img src="assets/figures/model-families.svg" alt="Distribution of LLM, VLM, MLLM, diffusion, and world-model families across the curated catalog." width="100%">
-</p>
+</details>
 
-Figure sources and regeneration instructions live in [`scripts/make_figures.py`](scripts/make_figures.py) and [`scripts/compose_figures.py`](scripts/compose_figures.py). Conceptual diagrams compose generated isometric art with precise, accessible SVG labels.
+<details open>
+<summary><strong>🔀 Cross-domain (2)</strong></summary>
 
-## Search methodology
+| Paper | Date | Venue | RQ families | Models / family | Code / Hardware | Citations |
+|:---|:---:|:---|:---|:---|:---|---:|
+| [Exploring Critical Testing Scenarios for Decision-Making Policies: An LLM Approach](https://doi.org/10.48550/arXiv.2412.06684) | 2024-12-09 | arXiv | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | LLM | — | 0 |
+| [Test Suite Augmentation using Language Models -Applying RAG to Improve Robustness Verification](https://hal.science/hal-04615832) | 2024 | ERTS2024 | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering; Retrieval-Augmented Generation | — | [🌐 Project](https://hal.science/hal-04615832) | — |
 
-The corpus was assembled with a five-stage pipeline (database search, abstract screening, full-text analysis, backward/forward snowballing, data extraction) described in the manuscript. Title-level queries combined three keyword groups:
+</details>
 
-- **System domains:** autonomous driving / automated vehicle / self-driving / ADAS; unmanned aerial vehicle / UAV / drone; robot / robotics / manipulator / mobile robot.
-- **Testing & assurance:** test / testing / validation / verification / simulation / scenario generation / scenario-based testing / fault detection / fault diagnosis / fault localization / test repair / fuzzing / coverage / safety analysis.
-- **Large-model technologies:** large language model / foundation model / pre-trained model / generative model / multimodal model / vision-language model / VLM / LLM / MLLM / diffusion model / world model.
+<!-- END GENERATED CATALOG -->
 
-Inclusion requires the large model to actively participate in the testing pipeline; a model used only as a perception/planning/control component of the system under test is excluded. Full criteria and the 131/135 reconciliation are in [DATA.md](DATA.md).
+[⬆ back to top](#-table-of-contents)
 
-## Resources & platforms
+## 🧰 Resources & platforms
 
-The tables below are grounded in the curated catalog: usage counts are case-sensitive title/abstract mentions (lower bounds). Platforms with zero mentions are retained as community resources for the three domains.
+Usage counts are **case-sensitive title/abstract mentions** across the curated catalog (lower bounds). Zero-mention entries are retained as community resources for the three domains.
 
 <p align="center">
   <img src="assets/figures/simulator-usage.svg" alt="Simulation platforms mentioned by the curated studies." width="100%">
@@ -198,230 +337,81 @@ Usage counts are case-sensitive title/abstract mentions across the curated catal
 
 <!-- END GENERATED RESOURCES -->
 
-## Complete paper catalog
+[⬆ back to top](#-table-of-contents)
 
-Every curated study is listed below with its article link, publication date, venue, domain, RQ families, model information, code/project links, and citation count. The same records power the [interactive explorer](https://wanglevy9.github.io/Survey/), where you can search, filter, inspect classification paths, and export results.
+## 🏆 Benchmarks & challenges
 
-<!-- BEGIN GENERATED CATALOG -->
+Community resources relevant to testing and evaluation of large-model-driven autonomous systems. These are curated links, **not** claims that the curated corpus uses them; corpus-grounded usage is reported in [Resources](#-resources--platforms).
 
-Citation counts are Semantic Scholar snapshots checked on 2026-12-23. Model names are title/abstract mentions unless explicitly reviewed; model families may be inferred. Code/project links are included only when recorded or verified.
+| Benchmark / challenge | Domain | Focus | Link |
+|:---|:---:|:---|:---|
+| 🏁 CARLA AD Challenge | 🚗 | Closed-loop driving leaderboard | [leaderboard.carla.org](https://leaderboard.carla.org/) |
+| 🏁 Waymo Open Dataset Challenge | 🚗 | Perception / motion / interaction | [waymo.com/open/challenges](https://waymo.com/open/challenges/) |
+| 🏁 Argoverse 2 Scenario Mining | 🚗 | Safety-critical scenario mining | [eval.ai](https://eval.ai/web/challenges/challenge-page/1857/overview) |
+| 🏁 AVA Challenge | 🚗 | Vision-language autonomy | [research.google.com/ava](https://research.google.com/ava/challenge.html) |
+| 🏁 DRL4Real | 🚗 | Real-world robust driving | [drl4real-workshop.github.io](https://drl4real-workshop.github.io/) |
+| 🤖 Habitat Challenge | 🤖 | Embodied navigation | [aihabitat.org/challenge](https://aihabitat.org/challenge/) |
+| 🤖 RLBench | 🤖 | Manipulation task suite | [github.com/stepjam/RLBench](https://github.com/stepjam/RLBench) |
+| 🤖 CALVIN | 🤖 | Long-horizon language-conditioned manipulation | [github.com/mees/calvin](https://github.com/mees/calvin) |
+| 🤖 MetaWorld | 🤖 | Multi-task manipulation benchmark | [github.com/Farama-Foundation/Metaworld](https://github.com/Farama-Foundation/Metaworld) |
+| 🧠 MMBench / MMMU | 🧠 | Multimodal reasoning evaluation | [mmbench.github.io](https://mmbench.github.io/) · [mmmu-benchmark.github.io](https://mmmu-benchmark.github.io/) |
+| 🧠 HELM / BIG-bench | 🧠 | Holistic LLM evaluation | [crfm.stanford.edu/helm](https://crfm.stanford.edu/helm/latest/) · [github.com/google/BIG-bench](https://github.com/google/BIG-bench) |
 
-<details open>
-<summary><strong>Autonomous driving (90)</strong></summary>
+[⬆ back to top](#-table-of-contents)
 
-| Paper | Date | Venue | Domain | RQ families | Models / family | Code / Project | Hardware | Citations |
-|:---|:---|:---|:---|:---|:---|:---|:---|---:|
-| [AgentDrive: An Open Benchmark Dataset for Agentic AI Reasoning with LLM-Generated Scenarios in Autonomous Systems](https://arxiv.org/abs/2601.16964) | 2026-01-23 | arXiv.org | ADS | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | LLM | [Code](https://github.com/maferrag/AgentDrive) | - | 5 |
-| [An LLM-driven Scenario Generation Pipeline Using an Extended Scenic DSL for Autonomous Driving Safety Validation](https://arxiv.org/abs/2602.20644) | 2026-02-24 | arXiv.org | ADS | RQ1: Test Execution; Test Scenario Generation<br>RQ2: Prompt Engineering<br>RQ3: Hallucination Handling | GPT-4o-mini, GPT-4o | — | — | 3 |
-| [AnchorDrive: LLM Scenario Rollout with Anchor-Guided Diffusion Regeneration for Safety-Critical Scenario Generation](https://arxiv.org/abs/2603.02542) | 2026-03-03 | arXiv.org | ADS | RQ1: Test Scenario Generation<br>RQ2: Multi-Agent Collaboration; Prompt Engineering<br>RQ3: Hallucination Handling | Diffusion Model, LLM | — | - | 2 |
-| [BlindSpotFuzz: Testing Autonomous Driving Systems through Blind-Spot-Guided Fuzzing](https://link.springer.com/article/10.1007/s10515-026-00597-x) | 2026-02-07 | Automated Software Engineering | ADS | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering<br>RQ3: Hallucination Handling | — | — | — | 3 |
-| [CRASH: Cognitive Reasoning Agent for Safety Hazards in Autonomous Driving](https://arxiv.org/abs/2603.15364) | 2026-03-16 | arXiv.org | ADS | RQ1: Fault Localization and Diagnosis | LLM | — | — | 2 |
-| [Diverse human driving vehicle simulation in background traffic for autonomous driving tests](https://ojs.aaai.org/index.php/AAAI/article/view/40950) | 2026-03-14 | AAAI | ADS | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | LLM | [Project](https://ojs.aaai.org/index.php/AAAI/article/download/40950/44911) | — | 2 |
-| [EvoDrive: Pareto Evolution for Safety-Critical Autonomous Driving via Self-Improving LLM Agents](https://arxiv.org/abs/2606.03678) | 2026-06-02 | arXiv.org | ADS | RQ2: Prompt Engineering | LLM | — | — | 1 |
-| [Grammar-Constrained Refinement of Safety Operational Rules Using Language in the Loop: What Could Go Wrong](https://arxiv.org/abs/2604.23523) | 2026 | ICSE 2026 | ADS | RQ1: Test Repair<br>RQ2: Other Techniques; Prompt Engineering<br>RQ3: Hallucination Handling | — | — | — | — |
-| [Learning From Failures: LLM-Guided Safety-Critical Scenario Recommendation for Self-Evolving Autonomous Driving](https://ieeexplore.ieee.org/document/11359300) | 2026-03-01 | IEEE Vehicular Technology Magazine | ADS | RQ2: Prompt Engineering | LLM | — | — | 1 |
-| [LLM/VLM-Driven Integrated Testing Framework for Autonomous Driving Assistance Systems: From Requirements to Failure Attribution](https://ieeexplore.ieee.org/document/11525613) | 2026 | 2026 7th International Conference on Mechatroni… | ADS | RQ1: Test Scenario Generation | — | — | — | — |
-| [LLM4AV: Large Language Model-Driven Autonomous Vehicle Scenario Generation](https://link.springer.com/chapter/10.1007/978-981-95-6426-2_9) | 2026 | Web Information Systems and Applications | ADS | RQ1: Test Scenario Generation | LLM | — | — | 0 |
-| [PCASim: Promptable Closed-loop Adversarial Simulation for Urban Traffic Environment](https://arxiv.org/abs/2605.15654) | 2026 | arXiv | ADS | RQ1: Test Scenario Generation<br>RQ2: Other Techniques; Prompt Engineering; Retrieval-Augmented Generation<br>RQ3: Hallucination Handling | LLM | [Project](https://zhenhaooo.github.io/PCASim.github.io/) | - | — |
-| [PlannerForge: LLM Agents for Scenario-Based Testing of Motion Planners in Autonomous Driving](https://arxiv.org/abs/2609.08965) | 2026 | arXiv | ADS | RQ1: Test Execution | LLM | [Code](https://github.com/TUM-AVS/PlannerForge) | RTX5090 & API | — |
-| [ROMAN: Reward-Orchestrated Multi-Head Attention Network for Autonomous Driving System Testing](https://arxiv.org/abs/2602.05629) | 2026-02-05 | arXiv.org | ADS | RQ1: Test Scenario Generation<br>RQ3: Hallucination Handling | LLM | — | — | 0 |
-| [Scenario Generation for Testing of Autonomous Driving Systems Using Real-World Failure Records](https://arxiv.org/abs/2606.31131) | 2026-06-30 | arXiv preprint arXiv:2606.31131 | ADS | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | LLM | [Code](https://github.com/anjaliParashar/crash2scenario.) | API | 0 |
-| [SG-CADVLM: A Context-Aware Decoding Powered Vision-Language Model for Safety-Critical Scenario Generation in Autonomous Driving](https://doi.org/10.1080/23249935.2026.2666104) | 2026 | Transportmetrica A: Transport Science | ADS | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering; Retrieval-Augmented Generation<br>RQ3: Hallucination Handling | — | — | — | — |
-| [Towards Lawful Autonomous Driving: Deriving Scenario-Aware Driving Requirements from Traffic Laws and Regulations](https://arxiv.org/abs/2604.24562) | 2026-04-27 | Communications in Transportation Research | ADS | RQ1: Test Execution; Test Scenario Generation<br>RQ2: Fine-Tuning; Prompt Engineering<br>RQ3: Hallucination Handling | LLM | — | - | 0 |
-| [TRACE: Topology-aware Reconstruction of Accidents in CARLA for AV Evaluation](https://doi.org/10.1145/3803437.3806426) | 2026-04-23 | FSE | ADS | RQ1: Test Scenario Generation<br>RQ2: Other Techniques; Prompt Engineering<br>RQ3: Hallucination Handling | LLM | [Code](https://github.com/NahianSalsabil/carla-benchmark) | API | 2 |
-| [TrafficAlign: Aligning Large Language Models for Traffic Scenario Generation](https://arxiv.org/abs/2606.29097) | 2026-06-01 | CVPR | ADS | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | LLM | [Code](https://github.com/TrafficComposer/TrafficAlign) · [Project](https://openaccess.thecvf.com/content/CVPR2026/papers/Tu_TrafficAlign_Aligning_Large_Language_Models_for_Traffic_Scenario_Generation_CVPR_2026_paper.pdf) | - | 2 |
-| [A Comprehensive LLM-powered Framework for Driving Intelligence Evaluation](https://doi.org/10.48550/arXiv.2503.05164) | 2025 | arXiv | ADS | RQ1: Test Execution<br>RQ2: Prompt Engineering; Retrieval-Augmented Generation | LLM | [Code](https://github.com/AIR-DISCOVER/Driving-Intellenge-Evaluation-Framework) | API | — |
-| [A Tool for Benchmarking Large Language Models' Robustness in Assessing the Realism of Driving Scenarios](https://doi.org/10.48550/arXiv.2511.04267) | 2025 | arXiv | ADS | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | VLM | — | API | — |
-| [AccidentSim: Generating Vehicle Collision Videos with Physically Realistic Collision Trajectories from Real-World Accident Reports](https://doi.org/10.48550/arXiv.2503.20654) | 2025 | arXiv | ADS | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | — | — | — | 4 |
-| [AGENTS-LLM: Augmentative GENeration of Challenging Traffic Scenarios with an Agentic LLM Framework](https://arxiv.org/abs/2507.13729) | 2025-07-18 | IROS | ADS | RQ1: Test Scenario Generation<br>RQ2: Multi-Agent Collaboration; Other Techniques; Prompt Engineering | LLM | — | API | 12 |
-| [An LLM-Empowered Adaptive Evolutionary Algorithm for Multi-Component Deep Learning Systems](https://doi.org/10.1609/aaai.v39i19.34303) | 2025 | AAAI 2025 | ADS | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | — | — | — | — |
-| [Are Requirements Really All You Need? A Case Study of LLM-Driven Configuration Code Generation for Automotive Simulations](https://arxiv.org/abs/2505.13263) | 2025-05-19 | arXiv.org | ADS | RQ1: Test Execution | LLM | — | — | 2 |
-| [Automated generation of test scenarios for autonomous driving using LLMs](https://www.mdpi.com/2079-9292/14/16/3177) | 2025 | Electronics | ADS | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | — | [Project](https://www.mdpi.com/2079-9292/14/16/3177) | — | — |
-| [Automatically Generating Content for Testing Autonomous Vehicles from User Descriptions](https://ieeexplore.ieee.org/document/11023959) | 2025-04-27 | ICSE | ADS | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | ChatGPT | — | — | 4 |
-| [AutoMT: A Multi-Agent LLM Framework for Automated Metamorphic Testing of Autonomous Driving Systems](https://arxiv.org/abs/2510.19438) | 2025-10-22 | arXiv.org | ADS | RQ1: Test Scenario Generation<br>RQ2: Multi-Agent Collaboration; Other Techniques; Prompt Engineering | LLM | — | — | 3 |
-| [BEV-TSR: Text-Scene Retrieval in BEV Space for Autonomous Driving](https://doi.org/10.1609/aaai.v39i7.32782) | 2024-01-02 | AAAI 2025 | ADS | RQ2: Fine-Tuning | LLM | [Project](https://ojs.aaai.org/index.php/AAAI/article/download/32782/34937) | — | 27 |
-| [ChatBEV: Empowering Traffic Scene Understanding and Simulation via Vision-Language Model](https://doi.org/10.48550/arXiv.2503.13938) | 2025 | arXiv | ADS | RQ2: Fine-Tuning | VLM | — | - | — |
-| [Conversational Code Generation: a Case Study of Designing a Dialogue System for Generating Driving Scenarios for Testing Autonomous Vehicles](https://arxiv.org/abs/2410.09829) | 2024-10-13 | GeCoIn@ECAI | ADS | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering<br>RQ3: Hallucination Handling | LLM | — | A6000 | 5 |
-| [CrashAgent: Crash Scenario Generation via Multi-modal Reasoning](https://doi.org/10.48550/arXiv.2505.18341) | 2025-05-23 | arXiv | ADS | RQ1: Test Scenario Generation<br>RQ2: Multi-Agent Collaboration; Prompt Engineering | LLM, VLM | — | API | 11 |
-| [David vs. Goliath: A comparative study of different-sized LLMs for code generation in the domain of automotive scenario generation](https://doi.org/10.48550/arXiv.2510.14115) | 2025-10-15 | arXiv | ADS | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering; Retrieval-Augmented Generation | GPT-4o, GPT-5, Gemini 2.5, Gemini, CodeLlama | — | — | 4 |
-| [DriveGen: Towards Infinite Diverse Traffic Scenarios with Large Models](https://doi.org/10.48550/arXiv.2503.05808) | 2025 | arXiv | ADS | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | Diffusion Model | — | - | — |
-| [DriveSOTIF: Advancing Perception SOTIF Through Multimodal Large Language Models](https://doi.org/10.48550/arXiv.2505.07084) | 2025 | arXiv | ADS | RQ2: Fine-Tuning | LLM, MLLM | [Code](https://github.com/s95huang/DriveSOTIF) | - | 3 |
-| [Driving Through Uncertainty: Risk-Averse Control with LLM Commonsense for Autonomous Driving under Perception Deficits](https://doi.org/10.48550/arXiv.2503.07020) | 2025 | arXiv | ADS | RQ1: Test Repair | — | — | — | — |
-| [Driving-RAG: Driving Scenarios Embedding, Search, and RAG Applications](https://doi.org/10.48550/arXiv.2504.04419) | 2025 | arXiv | ADS | RQ3: Hallucination Handling | — | — | — | — |
-| [Fine-grained Testing for Autonomous Driving Software: a Study on Autoware with LLM-driven Unit Testing](https://doi.org/10.48550/arXiv.2501.09866) | 2025-01-16 | arXiv | ADS | RQ2: Prompt Engineering<br>RQ3: Hallucination Handling | LLM | — | — | 6 |
-| [FixDrive: Automatically Repairing Autonomous Vehicle Driving Behaviour for $0.08 per Violation](https://doi.org/10.48550/arXiv.2502.08260) | 2025 | arXiv | ADS | RQ1: Test Repair<br>RQ2: Prompt Engineering | — | — | — | — |
-| [From Failures to Fixes: LLM-Driven Scenario Repair for Self-Evolving Autonomous Driving](https://doi.org/10.48550/arXiv.2505.22067) | 2025 | arXiv | ADS | RQ1: Test Execution; Test Repair | LLM | — | RTX4090 | — |
-| [From Words to Collisions: LLM-Guided Evaluation and Adversarial Generation of Safety-Critical Driving Scenarios](https://arxiv.org/abs/2502.02145) | 2025-02-04 | IEEE ITSC 2025 | ADS | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | LLM | [Code](https://github.com/TUM-AVS/From-Words-to-Collisions.) | API | 14 |
-| [LD-Scene: LLM-Guided Diffusion for Controllable Generation of Adversarial Safety-Critical Driving Scenarios](https://doi.org/10.48550/arXiv.2505.11247) | 2025-05-16 | arXiv | ADS | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | Diffusion Model, LLM | — | RTX4090 | 29 |
-| [Learning from Risk: LLM-Guided Generation of Safety-Critical Scenarios with Prior Knowledge](https://arxiv.org/abs/2511.20726) | 2025-11-25 | Transportation Research Part E: Logistics and T… | ADS | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | LLM | [Code](https://github.com/echoleaeperw/LRF) | - | 3 |
-| [LinguaSim: Interactive Multi-Vehicle Testing Scenario Generation via Natural Language Instruction Based on Large Language Models](https://arxiv.org/abs/2510.08046) | 2025-10-09 | IEEE ITSC 2025 | ADS | RQ1: Test Scenario Generation<br>RQ2: Multi-Agent Collaboration; Other Techniques; Retrieval-Augmented Generation | LLM | — | - | 4 |
-| [LLM-Assisted Tool for Joint Generation of Formulas and Functions in Rule-Based Verification of Map Transformations](https://arxiv.org/abs/2511.01423) | 2025-11-03 | ASE 2025 | ADS | RQ2: Prompt Engineering | LLM | — | — | 2 |
-| [LLM-attacker: Enhancing Closed-loop Adversarial Scenario Generation for Autonomous Driving with Large Language Models](https://doi.org/10.48550/arXiv.2501.15850) | 2025 | arXiv | ADS | RQ1: Test Scenario Generation<br>RQ2: Multi-Agent Collaboration; Prompt Engineering | LLM | — | RTX 4000 | — |
-| [Llm-based autonomous automotive testing simulation with claude 3.5 sonnet](https://ieeexplore.ieee.org/document/11088758) | 2025 | 2025 11th International Conference on Communica… | ADS | RQ1: Test Scenario Generation | — | — | — | — |
-| [LLM-Based Semantic Modeling and Cooperative Evolutionary Fuzzing for Traffic Violation Scenario Generation](https://doi.org/10.1109/APSEC66846.2025.00060) | 2025-12-02 | 2025 32nd Asia-Pacific Software Engineering Con… | ADS | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering<br>RQ3: Hallucination Handling | LLM | — | — | 1 |
-| [LLM-Enhanced Traffic Editor for Accelerated Testing of Autonomous Vehicles under Various Pedestrian Behaviors](https://doi.org/10.1117/12.3062033) | 2025-04-28 | International Conference on Smart Transportatio… | ADS | RQ2: Prompt Engineering | LLM | [Project](https://aizierjiang.github.io/LLM4TrafficEditor) | — | 2 |
-| [LMM-enhanced Safety-Critical Scenario Generation for Autonomous Driving System Testing From Non-Accident Traffic Videos](https://arxiv.org/abs/2406.10857) | 2024-06-16 | arXiv | ADS | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | MLLM | [Project](https://anonymous.4open.science/r/CRISER/README.md) | RTX2080 | 12 |
-| [LOFT: An LLM-Enhanced Multi-Objective Search Framework for Fault Injection Testing of Autonomous Driving Systems](https://ieeexplore.ieee.org/document/11229755) | 2025-10-21 | 2025 IEEE 36th International Symposium on Softw… | ADS | RQ2: Prompt Engineering | LLM | — | — | 3 |
-| [Multi-modal Traffic Scenario Generation for Autonomous Driving System Testing](https://doi.org/10.48550/arXiv.2505.14881) | 2025 | arXiv | ADS | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | MLLM | — | API | — |
-| [On Simulation-Guided LLM-based Code Generation for Safe Autonomous Driving Software](https://doi.org/10.48550/arXiv.2504.02141) | 2025 | arXiv | ADS | RQ1: Test Repair<br>RQ2: Other Techniques; Prompt Engineering<br>RQ3: Hallucination Handling | — | — | — | — |
-| [SAFE: Harnessing LLM for Scenario-Driven ADS Testing from Multimodal Crash Data](https://arxiv.org/abs/2502.02025) | 2025-02-04 | ICSE | ADS | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering<br>RQ3: Hallucination Handling | LLM, VLM | — | API | 5 |
-| [Seeking to Collide: Online Safety-Critical Scenario Generation for Autonomous Driving with Retrieval Augmented Large Language Models](https://doi.org/10.48550/arXiv.2505.00972) | 2025 | arXiv | ADS | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering; Retrieval-Augmented Generation | LLM | — | API | — |
-| [Talk2Traffic: Interactive and Editable Traffic Scenario Generation for Autonomous Driving with Multimodal Large Language Model](https://openaccess.thecvf.com/content/CVPR2025W/WDFM-AD/html/Sheng_Talk2Traffic_Interactive_and_Editable_Traffic_Scenario_Generation_for_Autonomous_Driving_CVPRW_2025_paper.html) | 2025 | CVPR 2025 | ADS | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering<br>RQ3: Hallucination Handling | MLLM | [Project](https://zihaosheng.github.io/Talk2Traffic/) | - | — |
-| [TARGET: Traffic Rule-Based Test Generation for Autonomous Driving via Validated LLM-Guided Knowledge Extraction](https://doi.org/10.1109/TSE.2025.3569086) | 2023-05-10 | IEEE Trans. Software Eng. | ADS | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering<br>RQ3: Hallucination Handling | LLM | — | API&RTX4090 | 31 |
-| [Text2Scenario: Text-Driven Scenario Generation for Autonomous Driving Test](https://doi.org/10.48550/arXiv.2503.02911) | 2025-03-04 | arXiv | ADS | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | LLM | [Project](https://caixxuan.github.io/Text2Scenario.GitHub.io.) | - | 44 |
-| [Txt2Sce: Scenario Generation for Autonomous Driving System Testing Based on Textual Reports](https://arxiv.org/abs/2509.02150) | 2025-09-02 | arXiv.org | ADS | RQ1: Test Scenario Generation | LLM | — | RTX3070Ti | 7 |
-| [Chat2Scenario: Scenario Extraction From Dataset Through Utilization of Large Language Model](https://doi.org/10.1109/IV55156.2024.10588843) | 2024-04-24 | IEEE IV 2024 | ADS | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | LLM | [Code](https://github.com/ftgTUGraz/Chat2Scenario) | - | 31 |
-| [ChatDyn: Language-Driven Multi-Actor Dynamics Generation in Street Scenes](https://doi.org/10.48550/arXiv.2412.08685) | 2024-12-11 | arXiv | ADS | RQ1: Test Scenario Generation<br>RQ2: Multi-Agent Collaboration; Prompt Engineering | LLM | [Project](https://vfishc.github.io/chatdyn.) | — | 7 |
-| [ChatScene: Knowledge-Enabled Safety-Critical Scenario Generation for Autonomous Vehicles](https://openaccess.thecvf.com/content/CVPR2024/html/Zhang_ChatScene_Knowledge-Enabled_Safety-Critical_Scenario_Generation_for_Autonomous_Vehicles_CVPR_2024_paper.html) | 2024-05-22 | CVPR 2024 | ADS | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering; Retrieval-Augmented Generation<br>RQ3: Hallucination Handling | LLM | [Code](https://github.com/javyduck/ChatScene) · [Project](https://openaccess.thecvf.com/content/CVPR2024/html/Zhang_ChatScene_Knowledge-Enabled_Safety-Critical_Scenario_Generation_for_Autonomous_Vehicles_CVPR_2024_paper.html) | API | 223 |
-| [Controllable Traffic Simulation through LLM-Guided Hierarchical Reasoning and Refinement](https://doi.org/10.48550/arXiv.2409.15135) | 2024 | arXiv | ADS | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | Diffusion Model, LLM | — | - | 9 |
-| [DiaVio: LLM-Empowered Diagnosis of Safety Violations in ADS Simulation Testing](https://dl.acm.org/doi/10.1145/3650212.3652135) | 2024-09-11 | ISSTA 2024 | ADS | RQ1: Fault Localization and Diagnosis<br>RQ2: Fine-Tuning | LLM | — | — | 27 |
-| [DriveDreamer-2: LLM-Enhanced World Models for Diverse Driving Video Generation](https://doi.org/10.48550/arXiv.2403.06845) | 2024-03-11 | arXiv | ADS | RQ1: Test Scenario Generation<br>RQ2: Fine-Tuning | DriveDreamer | [Code](https://github.com/f1yfisher/DriveDreamer2) | A800 | 282 |
-| [Editable Scene Simulation for Autonomous Driving via Collaborative LLM-Agents](https://arxiv.org/abs/2402.05766) | 2024-02-08 | CVPR 2024 | ADS | RQ1: Test Scenario Generation<br>RQ2: Multi-Agent Collaboration | LLM | [Code](https://github.com/yifanlu0227/ChatSim) · [Project](https://openaccess.thecvf.com/content/CVPR2024/papers/Wei_Editable_Scene_Simulation_for_Autonomous_Driving_via_Collaborative_LLM-Agents_CVPR_2024_paper.pdf) | API | 175 |
-| [Enhancing Autonomous Vehicle Training with Language Model Integration and Critical Scenario Generation](https://arxiv.org/abs/2404.08570) | 2024-04-12 | arXiv.org | ADS | RQ1: Test Scenario Generation<br>RQ3: Hallucination Handling | LLM | [Code](https://github.com/zachtian/CRITICAL) | A6000 | 35 |
-| [Language-Driven Interactive Traffic Trajectory Generation](https://doi.org/10.48550/arXiv.2405.15388) | 2024-05-24 | arXiv | ADS | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | — | [Code](https://github.com/X1a-jk/InteractTraj.git) | — | 31 |
-| [LASER: Script Execution by Autonomous Agents for On-demand Traffic Simulation](https://doi.org/10.48550/arXiv.2410.16197) | 2024 | arXiv | ADS | RQ2: Multi-Agent Collaboration; Prompt Engineering | — | — | — | — |
-| [LeGEND: A Top-Down Approach to Scenario Generation of Autonomous Driving Systems Assisted by Large Language Models](https://doi.org/10.1145/3691620.3695520) | 2024-09-16 | ASE 2024 | ADS | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | LLM | [Code](https://github.com/MayDGT/LeGEND) · [Project](https://zenodo.org/records/13374264/files/ASE2024_AE.pdf) | RTX3090 | 64 |
-| [LLMScenario: Large Language Model Driven Scenario Generation](https://ieeexplore.ieee.org/document/10529537) | 2024-11-01 | IEEE Transactions on Systems Man and Cybernetic… | ADS | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | LLM | — | API | 112 |
-| [Multimodal Large Language Model Driven Scenario Testing for Autonomous Vehicles](https://doi.org/10.48550/arXiv.2409.06450) | 2024-09-10 | arXiv | ADS | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering; Retrieval-Augmented Generation | LLM, MLLM | — | - | 36 |
-| [ODD-diLLMma: Driving Automation System ODD Compliance Checking using LLMs](https://par.nsf.gov/biblio/10596349) | 2024-10-14 | IROS 2024 | ADS | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | LLM | [Project](https://par.nsf.gov/biblio/10596349) | — | 8 |
-| [Promptable Closed-loop Traffic Simulation](https://proceedings.mlr.press/v270/tan25a.html) | 2024-09-09 | CoRL 2024 | ADS | RQ1: Test Scenario Generation | LLM | [Project](https://ariostgx.github.io/ProSim.) | A100 | 44 |
-| [Realistic Corner Case Generation for Autonomous Vehicles with Multimodal Large Language Model](https://doi.org/10.48550/arXiv.2412.00243) | 2024-11-29 | arXiv | ADS | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | LLM, MLLM | — | API&RTX3090 | 21 |
-| [Reality Bites: Assessing the Realism of Driving Scenarios with Large Language Models](https://doi.org/10.1145/3650105.3652296) | 2024-03-14 | Proceedings of the 2024 IEEE/ACM First Internat… | ADS | RQ2: Prompt Engineering | GPT-3.5, Llama 2, Mistral | [Code](https://github.com/Simula-COMPLEX/RealityBites) | API | 23 |
-| [SceneDiffuser: Efficient and Controllable Driving Simulation Initialization and Rollout](https://doi.org/10.48550/arXiv.2412.12129) | 2024-12-05 | arXiv | ADS | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | Diffusion Model, LLM | — | - | 92 |
-| [ScenicNL: Generating Probabilistic Scenario Programs from Natural Language](https://doi.org/10.48550/arXiv.2405.03709) | 2024-05-03 | arXiv | ADS | RQ1: Test Scenario Generation<br>RQ2: Other Techniques; Prompt Engineering; Retrieval-Augmented Generation<br>RQ3: Hallucination Handling | LLM | — | — | 37 |
-| [SoVAR: Build Generalizable Scenarios from Accident Reports for Autonomous Driving Testing](https://doi.org/10.1145/3691620.3695037) | 2024-09-12 | ASE 2024 | ADS | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | LLM | — | RTX4070 | 54 |
-| [Testing Learning-Enabled Cyber-Physical Systems with Large-Language Models: A Formal Approach](https://doi.org/10.1145/3663529.3663779) | 2023-11-13 | FSE 2024 | ADS | RQ2: Prompt Engineering | — | — | — | 14 |
-| [Text-to-Drive: Diverse Driving Behavior Synthesis via Large Language Models](https://doi.org/10.1109/IROS58592.2024.10801754) | 2024-06-06 | IROS 2024 | ADS | RQ1: Test Scenario Generation<br>RQ2: Retrieval-Augmented Generation | LLM | — | — | 16 |
-| [Traffic Scene Generation from Natural Language Description for Autonomous Vehicles with Large Language Model](https://doi.org/10.48550/arXiv.2409.09575) | 2024-09-15 | arXiv | ADS | RQ1: Test Scenario Generation | LLM | [Code](https://github.com/basiclab/TTSG) | API | 28 |
-| [Traj-LLM: A New Exploration for Empowering Trajectory Prediction with Pre-trained Large Language Models](https://doi.org/10.48550/arXiv.2405.04909) | 2024-05-08 | arXiv | ADS | RQ2: Fine-Tuning | LLM | — | — | 0 |
-| [Dialogue-based generation of self-driving simulation scenarios using Large Language Models](https://doi.org/10.48550/arXiv.2310.17372) | 2023-10-26 | arXiv | ADS | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | LLM | — | — | 12 |
-| [Domain Knowledge Distillation from Large Language Model: An Empirical Study in the Autonomous Driving Domain](https://arxiv.org/abs/2307.11769) | 2023-07-17 | IEEE ITSC 2023 | ADS | RQ2: Other Techniques | ChatGPT | [Project](https://wrap.warwick.ac.uk/id/eprint/177623/1/WRAP-Domain-knowledge-distillation-large-language-model-driving-23.pdf) | — | 30 |
-| [Language Conditioned Traffic Generation](https://arxiv.org/abs/2307.07947) | 2023-07-16 | CoRL | ADS | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | LLM | [Code](https://github.com/Ariostgx/lctgen/) · [Project](https://ariostgx.github.io/lctgen.) | API | 133 |
-| [Language-Guided Traffic Simulation via Scene-Level Diffusion](https://doi.org/10.48550/arXiv.2306.06344) | 2023-06-10 | arXiv | ADS | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | Diffusion Model, LLM | — | RTX 3090 | 193 |
-| [Natural-language-driven Simulation Benchmark and Copilot for Efficient Production of Object Interactions in Virtual Road Scenes](https://doi.org/10.48550/arXiv.2312.04008) | 2023-12-07 | arXiv | ADS | RQ1: Test Scenario Generation | — | — | — | 4 |
-| [Semantic Anomaly Detection with Large Language Models](https://doi.org/10.48550/arXiv.2305.11307) | 2023 | arXiv | ADS | RQ2: Prompt Engineering | LLM | — | - | — |
-| [ADEPT: A Testing Platform for Simulated Autonomous Driving](https://doi.org/10.1145/3551349.3559528) | 2022-10-10 | ASE 2022 | ADS | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | — | — | — | 18 |
+## 🔍 Search methodology
 
-</details>
+Five-stage pipeline (database search → abstract screening → full-text analysis → backward/forward snowballing → data extraction). Title-level queries combined three keyword groups:
 
-<details open>
-<summary><strong>Uncrewed aerial vehicles (14)</strong></summary>
+- **System domains:** autonomous driving / automated vehicle / self-driving / ADAS; unmanned aerial vehicle / UAV / drone; robot / robotics / manipulator / mobile robot.
+- **Testing & assurance:** test / testing / validation / verification / simulation / scenario generation / scenario-based testing / fault detection / fault diagnosis / fault localization / test repair / fuzzing / coverage / safety analysis.
+- **Large-model technologies:** large language model / foundation model / pre-trained model / generative model / multimodal model / vision-language model / VLM / LLM / MLLM / diffusion model / world model.
 
-| Paper | Date | Venue | Domain | RQ families | Models / family | Code / Project | Hardware | Citations |
-|:---|:---|:---|:---|:---|:---|:---|:---|---:|
-| [Agentic LLM-Driven Simulation Testing and Automated Analysis for Small Uncrewed Aerial Systems](https://ssrn.com/abstract=6537456) | 2026 | Venue not recorded | UAV | RQ1: Fault Localization and Diagnosis; Test Execution; Test Scenario Generation<br>RQ2: Multi-Agent Collaboration; Other Techniques | — | [Project](https://ssrn.com/abstract=6537456) | — | — |
-| [Context-Aware Remote ID Anomaly Detection for UAS Activity Monitoring Using Multi-Agent LLM Reasoning](https://ieeexplore.ieee.org/document/11570603) | 2026-04-14 | 2026 Integrated Communications, Navigation and… | UAV | RQ2: Multi-Agent Collaboration | LLM | — | — | 0 |
-| [Detection of vulnerabilities in software for unmanned aerial vehicles by using large language models](https://journals.uran.ua/eejet/article/view/352029) | 2026-02-27 | Eastern-European Journal of Enterprise Technolo… | UAV | RQ1: Fault Localization and Diagnosis<br>RQ2: Other Techniques; Prompt Engineering | LLM | [Project](https://journals.uran.ua/eejet/article/view/352029) | — | 3 |
-| [DroneTest-Copilot: AGI-Powered Automated Detection and Repair of Flaws in Drone Autotest Suites](https://ieeexplore.ieee.org/document/11348971) | 2026 | IEEE TNSE | UAV | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering; Retrieval-Augmented Generation | LLM | — | — | 3 |
-| [MAVAudit-Graph: A Multi-Agent System for Autonomous UAV Security Testing](https://ieeexplore.ieee.org/document/11508891) | 2026-03-20 | 2026 9th International Conference on Advanced A… | UAV | RQ1: Test Execution | — | — | — | 1 |
-| [TrustPKBG: Trustworthy Protocol Knowledge Blueprints Generation via LLM for Low-Altitude AAV Networks](https://ieeexplore.ieee.org/document/11366924) | 2026 | IEEE Transactions on Cognitive Communications a… | UAV | RQ2: Multi-Agent Collaboration; Prompt Engineering | LLM | — | — | 2 |
-| [Boosting resilience design of cargo UAVs: a fault diagnosis method utilizing MRKG and LLM-FCT reasoning](https://doi.org/10.1080/09544828.2025.2508124) | 2025-05-26 | Journal of Engineering Design | UAV | RQ2: Retrieval-Augmented Generation | LLM | — | — | 12 |
-| [Extracting Formal Specifications from Documents Using LLMs for Automated Testing](https://arxiv.org/abs/2504.01294) | 2025-04-02 | arXiv.org | UAV | RQ1: Test Scenario Generation<br>RQ2: Multi-Agent Collaboration; Other Techniques; Prompt Engineering<br>RQ3: Hallucination Handling | GPT-4o, Llama | — | — | 11 |
-| [Large Language Model-Driven Closed-Loop UAV Operation with Semantic Observations](https://doi.org/10.48550/arXiv.2507.01930) | 2025 | arXiv | UAV | RQ1: Test Execution; Test Repair<br>RQ2: Prompt Engineering | — | — | — | — |
-| [LLM-Agents Driven Automated Simulation Testing and Analysis of small Uncrewed Aerial Systems](https://arxiv.org/abs/2501.11864) | 2025-01-21 | ICSE | UAV | RQ1: Fault Localization and Diagnosis; Test Execution; Test Scenario Generation<br>RQ2: Multi-Agent Collaboration; Other Techniques; Prompt Engineering; Retrieval-Augmented Generation<br>RQ3: Hallucination Handling | LLM | — | — | 17 |
-| [PAVE-MAVLink: Formal Verification of MAVLink 2 for Secure UAV Communications](https://ieeexplore.ieee.org/document/11310743) | 2025-10-06 | 2025 IEEE Military Communications Conference (M… | UAV | RQ1: Test Scenario Generation<br>RQ2: Other Techniques | LLM | — | — | 7 |
-| [RisConFix: LLM-based Automated Repair of Risk-Prone Drone Configurations](https://arxiv.org/abs/2512.07122) | 2025-12-08 | IEEE International Conference on Software Analy… | UAV | RQ1: Test Repair<br>RQ2: Prompt Engineering | LLM | — | — | 0 |
-| [Real-Time Anomaly Detection and Reactive Planning with Large Language Models](https://arxiv.org/abs/2407.08735) | 2024-07-11 | Robotics: Science and Systems Conference | UAV | RQ1: Test Repair<br>RQ2: Prompt Engineering | LLM | [Project](https://sites.google.com/view/aesop-llm.) | — | 141 |
-| [SAFLITE: Fuzzing Autonomous Systems via Large Language Models](https://doi.org/10.48550/arXiv.2412.18727) | 2024-12-25 | arXiv | UAV | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | GPT-3.5, Llama 2, Mistral | — | — | 4 |
+✅ **Inclusion:** the large model actively participates in the testing pipeline. ❌ **Exclusion:** a model used only as a perception/planning/control component of the system under test. Full criteria and the 131/135 reconciliation: [DATA.md](DATA.md).
 
-</details>
+## 📊 Figure gallery
 
-<details open>
-<summary><strong>Robotics (29)</strong></summary>
+All numerical figures are generated from the catalog (SVG + PDF + 300-dpi PNG). Conceptual diagrams compose generated isometric art with precise, accessible SVG labels.
 
-| Paper | Date | Venue | Domain | RQ families | Models / family | Code / Project | Hardware | Citations |
-|:---|:---|:---|:---|:---|:---|:---|:---|---:|
-| [Guardian: Detecting Robotic Manipulation Failures with Vision-Language Models](https://arxiv.org/abs/2512.01946) | 2026 | arXiv.org | Robotics | RQ1: Fault Localization and Diagnosis<br>RQ2: Fine-Tuning; Prompt Engineering | VLM | — | — | 22 |
-| [Pre-Execution Safety Gate & Task Safety Contracts for LLM-Controlled Robot Systems](https://arxiv.org/abs/2604.05427) | 2026-04-07 | arXiv.org | Robotics | RQ2: Other Techniques; Prompt Engineering | LLM | — | — | 7 |
-| [RoboFailRing: Retrieval-Augmented and Language Grounding Failure Detection for VLM-enabled Robotic Manipulation](https://aclanthology.org/2026.acl-long.602/) | 2026 | Proceedings of the 64th Annual Meeting of the A… | Robotics | RQ1: Fault Localization and Diagnosis<br>RQ2: Other Techniques; Retrieval-Augmented Generation | VLM | [Code](https://github.com/DynamicPoet/) · [Project](https://aclanthology.org/2026.acl-long.602/) | — | 4 |
-| [RoboLab: A High-Fidelity Simulation Benchmark for Analysis of Task Generalist Policies](https://arxiv.org/abs/2604.09860) | 2026-04-10 | Robotics | Robotics | RQ1: Test Scenario Generation<br>RQ2: Other Techniques; Prompt Engineering | LLM | [Project](https://research.nvidia.com/labs/srl/projects/robolab/.) | — | 125 |
-| [RoboPlayground: Democratizing Robotic Evaluation through Structured Physical Domains](https://arxiv.org/abs/2604.05226) | 2026-04-06 | arXiv.org | Robotics | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering; Retrieval-Augmented Generation | — | [Project](https://roboplayground.github.io) | — | 4 |
-| [Vision Language Model-based Testing of Industrial Autonomous Mobile Robots](https://arxiv.org/abs/2508.02338) | 2026 | arXiv | Robotics | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | VLM | — | - | — |
-| [VISOR: A Vision-Language Model-based Test Oracle for Testing Robots](https://arxiv.org/abs/2605.10408) | 2026 | arXiv | Robotics | RQ1: Test Execution<br>RQ2: Prompt Engineering | — | — | — | — |
-| [AHA: A Vision-Language-Model for Detecting and Reasoning Over Failures in Robotic Manipulation](https://openreview.net/forum?id=JVkdSi7Ekg) | 2024-10-01 | ICLR 2025 | Robotics | RQ1: Fault Localization and Diagnosis<br>RQ2: Fine-Tuning; Prompt Engineering | GPT-4o, GPT-4 | [Project](https://openreview.net/forum?id=JVkdSi7Ekg) | — | 300 |
-| [Code-as-Monitor: Constraint-aware Visual Programming for Reactive and Proactive Robotic Failure Detection](https://arxiv.org/abs/2412.04455) | 2025 | arXiv | Robotics | RQ1: Fault Localization and Diagnosis<br>RQ2: Other Techniques | — | — | — | — |
-| [FailSafe: Reasoning and Recovery from Failures in Vision-Language-Action Models](https://arxiv.org/abs/2510.01642) | 2025 | arXiv | Robotics | RQ1: Test Execution; Test Repair<br>RQ2: Fine-Tuning | — | — | — | — |
-| [GENMANIP: LLM-driven Simulation for Generalizable Instruction-Following Manipulation](https://openaccess.thecvf.com/content/CVPR2025/html/Gao_GENMANIP_LLM-driven_Simulation_for_Generalizable_Instruction-Following_Manipulation_CVPR_2025_paper.html) | 2025-06-10 | CVPR 2025 | Robotics | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | LLM | [Project](https://openaccess.thecvf.com/content/CVPR2025/papers/Gao_GENMANIP_LLM-driven_Simulation_for_Generalizable_Instruction-Following_Manipulation_CVPR_2025_paper.pdf) | — | 39 |
-| [GRS: Generating Robotic Simulation Tasks from Real-World Images](https://openaccess.thecvf.com/content/CVPR2025W/CV2/html/Zook_GRS_Generating_Robotic_Simulation_Tasks_from_Real-World_Images_CVPRW_2025_paper.html) | 2025 | CVPR 2025 | Robotics | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | — | [Project](https://openaccess.thecvf.com/content/CVPR2025W/CV2/html/Zook_GRS_Generating_Robotic_Simulation_Tasks_from_Real-World_Images_CVPRW_2025_paper.html) | — | — |
-| [INPROVF: Leveraging Large Language Models to Repair High-level Robot Controllers from Assumption Violations](https://doi.org/10.48550/arXiv.2503.13660) | 2025 | arXiv | Robotics | RQ1: Test Repair<br>RQ2: Other Techniques; Prompt Engineering | — | — | — | — |
-| [Interactive Robot Action Replanning using Multimodal LLM Trained from Human Demonstration Videos](https://www.merl.com/publications/TR2025-034) | 2025-04-06 | ICASSP 2025 | Robotics | RQ1: Test Scenario Generation<br>RQ2: Fine-Tuning | LLM | [Project](https://www.merl.com/publications/TR2025-034) | — | 12 |
-| [RAIDER: Tool-Equipped Large Language Model Agent for Robotic Action Issue Detection, Explanation and Recovery](https://doi.org/10.48550/arXiv.2503.17703) | 2025-03-22 | arXiv | Robotics | RQ1: Test Scenario Generation<br>RQ2: Other Techniques; Prompt Engineering<br>RQ3: Hallucination Handling | LLM | [Project](https://eurecat.github.io/raider-llmagent/) | — | 2 |
-| [RCareGen: An Interface for Scene and Task Generation in RCareWorld](https://par.nsf.gov/biblio/10632502) | 2025-03-04 | HRI 2025 | Robotics | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | LLM | [Project](https://par.nsf.gov/biblio/10632502) | — | 5 |
-| [ReGen: Generative Robot Simulation via Inverse Design](https://arxiv.org/abs/2511.04769) | 2025-11-06 | ICLR | Robotics | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | LLM | [Project](https://regen-sim.github.io/) | — | 9 |
-| [RoboTwin 2.0: A Scalable Data Generator and Benchmark with Strong Domain Randomization for Robust Bimanual Robotic Manipulation](https://doi.org/10.48550/arXiv.2506.18088) | 2025-06-22 | arXiv | Robotics | RQ1: Test Scenario Generation<br>RQ2: Multi-Agent Collaboration; Prompt Engineering | — | [Code](https://github.com/robotwin-Platform/robotwin/.) · [Project](https://robotwin-platform.github.io/,) | — | 1144 |
-| [Video Perception Models for 3D Scene Synthesis](https://doi.org/10.48550/arXiv.2506.20601) | 2025-06-25 | arXiv | Robotics | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | LLM, MLLM | — | — | 14 |
-| [WorldGym: World Model as An Environment for Policy Evaluation](https://doi.org/10.48550/arXiv.2506.00613) | 2025 | arXiv | Robotics | RQ1: Test Execution<br>RQ2: Prompt Engineering | — | — | — | — |
-| ["Don't Forget to Put the Milk Back!" Dataset for Enabling Embodied Agents to Detect Anomalous Situations](https://doi.org/10.1109/LRA.2024.3430129) | 2024-04-12 | IEEE Robotics Autom. Lett. | Robotics | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | GPT-4 | — | — | 15 |
-| [Creating and Repairing Robot Programs in Open-World Domains](https://doi.org/10.48550/arXiv.2410.18893) | 2024-10-24 | arXiv | Robotics | RQ1: Test Repair<br>RQ2: Prompt Engineering | LLM | — | — | 6 |
-| [DoReMi: Grounding Language Model by Detecting and Recovering from Plan-Execution Misalignment](https://doi.org/10.1109/IROS58592.2024.10802284) | 2023-07-01 | IROS 2024 | Robotics | RQ2: Fine-Tuning; Prompt Engineering | LLM, VLM | — | — | 157 |
-| [GenSim2: Scaling Robot Data Generation with Multi-modal and Reasoning LLMs](https://proceedings.mlr.press/v270/hua25a.html) | 2024-10-04 | CoRL 2024 | Robotics | RQ1: Test Scenario Generation<br>RQ2: Other Techniques; Prompt Engineering | — | [Project](https://proceedings.mlr.press/v270/hua25a.html) | — | 109 |
-| [GenSim: Generating Robotic Simulation Tasks via Large Language Models](https://openreview.net/forum?id=OI3RoHoWAN) | 2023-10-02 | ICLR 2024 | Robotics | RQ1: Test Scenario Generation<br>RQ2: Fine-Tuning; Other Techniques; Prompt Engineering; Retrieval-Augmented Generation<br>RQ3: Hallucination Handling | GPT-4, Llama | [Project](https://liruiw.github.io/gensim) | — | 246 |
-| [Indoor and Outdoor 3D Scene Graph Generation Via Language-Enabled Spatial Ontologies](https://doi.org/10.1109/LRA.2024.3384084) | 2023-12-18 | IEEE Robotics Autom. Lett. | Robotics | RQ2: Other Techniques | LLM | — | — | 65 |
-| [Recover: A Neuro-Symbolic Framework for Failure Detection and Recovery](https://doi.org/10.1109/IROS58592.2024.10801853) | 2024-03-31 | IROS 2024 | Robotics | RQ1: Test Repair<br>RQ2: Other Techniques<br>RQ3: Hallucination Handling | LLM | [Project](https://recover-ontothor.github.io.) | — | 29 |
-| [SocRATES: Towards Automated Scenario-based Testing of Social Navigation Algorithms](https://doi.org/10.48550/arXiv.2412.19595) | 2024-12-27 | arXiv | Robotics | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | LLM | — | — | 1 |
-| [REFLECT: Summarizing Robot Experiences for Failure Explanation and Correction](https://proceedings.mlr.press/v229/liu23g.html) | 2023 | CoRL 2023 | Robotics | RQ1: Fault Localization and Diagnosis; Test Repair<br>RQ2: Prompt Engineering | — | [Project](https://proceedings.mlr.press/v229/liu23g.html) | — | — |
+| Figure | What it shows | Formats |
+|:---|:---|:---|
+| [Survey overview](assets/figures/survey-overview.png) | Domains → testing loop → techniques → reliability | SVG · PNG |
+| [Taxonomy](assets/figures/taxonomy.png) | Three-lens RQ map with per-family counts | SVG · PNG |
+| [Publication timeline](assets/figures/publication-timeline.svg) | Annual output by domain + cumulative growth | SVG · PNG · PDF |
+| [Research landscape](assets/figures/research-landscape.svg) | Studies/assignments per testing activity & technique | SVG · PNG · PDF |
+| [Domain × RQ matrices](assets/figures/domain-rq-matrices.svg) | Multi-label coverage heatmaps | SVG · PNG · PDF |
+| [Citation landscape](assets/figures/citation-landscape.svg) | Top-cited studies (Semantic Scholar snapshot) | SVG · PNG · PDF |
+| [Model families](assets/figures/model-families.svg) | LLM / VLM / MLLM / DM / WM distribution | SVG · PNG · PDF |
+| [Simulator usage](assets/figures/simulator-usage.svg) | Platforms mentioned by the corpus | SVG · PNG · PDF |
+| [Dataset usage](assets/figures/dataset-usage.svg) | Datasets mentioned by the corpus | SVG · PNG · PDF |
+| [Research agenda](assets/figures/research-agenda.svg) | Challenges → directions → measurements | SVG · PNG |
 
-</details>
+Regenerate with [`scripts/make_figures.py`](scripts/make_figures.py) and [`scripts/compose_figures.py`](scripts/compose_figures.py).
 
-<details open>
-<summary><strong>Cross-domain (2)</strong></summary>
+## 🖥️ Interactive explorer
 
-| Paper | Date | Venue | Domain | RQ families | Models / family | Code / Project | Hardware | Citations |
-|:---|:---|:---|:---|:---|:---|:---|:---|---:|
-| [Exploring Critical Testing Scenarios for Decision-Making Policies: An LLM Approach](https://doi.org/10.48550/arXiv.2412.06684) | 2024-12-09 | arXiv | Cross-domain | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering | LLM | — | — | 0 |
-| [Test Suite Augmentation using Language Models -Applying RAG to Improve Robustness Verification](https://hal.science/hal-04615832) | 2024 | ERTS2024 | Cross-domain | RQ1: Test Scenario Generation<br>RQ2: Prompt Engineering; Retrieval-Augmented Generation | — | [Project](https://hal.science/hal-04615832) | — | — |
+**[wanglevy9.github.io/Survey](https://wanglevy9.github.io/Survey/)** — a framework-free, accessible web app over the same canonical data:
 
-</details>
+- 🔎 Full-text search (title, authors, venue, DOI, arXiv, models, abstract) with ⌘K / Ctrl+K.
+- 🎛️ Combined filters: domain, RQ, testing/technique family, **model family**, year; sort by date, title, or citations.
+- 📄 Per-paper detail drawer: abstract, classification paths, models, citation snapshot, code/project/hardware.
+- 📤 Export the filtered result set as CSV; download JSON/CSV/BibTeX.
+- 🌗 Light/dark themes, responsive mobile layout, keyboard navigation, reduced-motion support.
 
-<!-- END GENERATED CATALOG -->
+## 🗄️ Data & provenance
 
-## Continuous updates without unreviewed inclusion
+- 📦 Canonical: [`data/papers.json`](data/papers.json) · [`data/assignments.json`](data/assignments.json) · [`data/resources.json`](data/resources.json)
+- 📊 Exports: [`papers.csv`](data/papers.csv) · [`assignments.csv`](data/assignments.csv) · [`papers.bib`](data/papers.bib) · [`summary.json`](data/summary.json) · [`enrichment_report.json`](data/enrichment_report.json)
+- 🧾 Definitions, snapshot dates, match coverage, and the 131/135 reconciliation: [DATA.md](DATA.md)
+- 🔁 Automated: candidate-only discovery (`discover.yml`) + scheduled metadata refresh (`metadata.yml`); CI validates schema, counts, and generated-artifact freshness.
 
-The update pipeline deliberately separates **discovery** from **curation**:
+## 🤝 Contributing
 
-1. A scheduled workflow queries scholarly metadata for recent candidate works.
-2. Candidates are deduplicated against the catalog and written to `data/candidates.json`.
-3. Automated checks can update a pull request; they do **not** accept a paper into the evidence base.
-4. A maintainer reviews full text, scope, domain, RQ labels, and provenance before moving a record into `data/papers.json` and `data/assignments.json`.
-5. CI validates identifiers and counts, rebuilds every export and figure, rejects stale text exports, and checks figure content and file integrity.
-6. A scheduled metadata workflow refreshes citation counts, dates, abstracts, model mentions, and code/project links without changing curated classifications.
+Contributions welcome — new papers, corrections, resources, and figures. Please read [CONTRIBUTING.md](CONTRIBUTING.md) for the inclusion checklist, classification evidence requirements, and local validation commands. Open a [new-paper issue](https://github.com/WANGLEVY9/Survey/issues/new?template=new-paper.yml) or a pull request.
 
-This prevents a keyword match from being misrepresented as a reviewed inclusion decision.
+## ⭐ Citation
 
-## Reproduce the repository
-
-Python 3.11+ is recommended. The browser explorer itself has no framework or build-step dependency.
-
-```bash
-python -m pip install -r requirements.txt
-python scripts/compose_figures.py
-python scripts/build_resources.py
-python scripts/build.py
-python scripts/make_figures.py
-python -m unittest discover -s tests -v
-python -m http.server 8000 --directory docs
-```
-
-Then open `http://localhost:8000`. See [Contributing](CONTRIBUTING.md) for the paper schema and review checklist.
-
-## Repository layout
-
-```text
-assets/art/           Generated isometric illustration sources
-assets/figures/       Conceptual SVG/PNG and reproducible SVG/PNG/PDF graphics
-data/                 Canonical JSON, review queue, CSV, BibTeX, and summary
-docs/                 Framework-free GitHub Pages explorer and browser data
-scripts/              Import, enrichment, composition, build, visualization, discovery, and validation tools
-tests/                Data-contract and regression tests
-.github/              Issue forms, PR checklist, CI, and scheduled discovery
-CATALOG.md            Generated human-readable paper catalog
-DATA.md               Definitions, provenance, and reconciliation notes
-NEWS.md               Curated update history
-```
-
-## Citation and manuscript status
-
-The survey manuscript is currently in preparation; its canonical public citation and DOI will be added when available. Until then, cite the living atlas itself and the individual studies from their linked publisher/repository records.
+The survey manuscript is in preparation; its canonical citation/DOI will be added when available. Until then, cite the living atlas and the individual studies.
 
 ```bibtex
 @misc{UASTestingAtlas2026,
@@ -433,8 +423,16 @@ The survey manuscript is currently in preparation; its canonical public citation
 }
 ```
 
-Per-paper BibTeX is available in [`data/papers.bib`](data/papers.bib).
+Per-paper BibTeX: [`data/papers.bib`](data/papers.bib). If you find this useful, please ⭐ star the repo.
 
-## License
+## 📄 License
 
-Released under the [MIT License](LICENSE). Third-party papers, titles, identifiers, and linked materials remain subject to their respective terms.
+[MIT](LICENSE). Third-party papers, titles, identifiers, and linked materials remain subject to their respective terms.
+
+<div align="center">
+
+[![Star History Chart](https://api.star-history.com/svg?repos=WANGLEVY9/Survey&type=Date)](https://star-history.com/#WANGLEVY9/Survey&Date)
+
+[⬆ back to top](#-table-of-contents)
+
+</div>

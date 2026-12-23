@@ -3,6 +3,7 @@
 
   const PAGE_SIZE = 12;
   const DOMAIN_COLORS = { ADS: '#0072B2', UAV: '#E69F00', Robotics: '#009E73', 'Cross-domain': '#CC79A7' };
+  const DOMAIN_EMOJI = { ADS: '🚗', UAV: '🛸', Robotics: '🤖', 'Cross-domain': '🔀' };
   const RQ_COPY = {
     RQ1: { title: 'Testing workflow', text: 'Scenario generation, execution, fault localization and diagnosis, and repair across the testing lifecycle.' },
     RQ2: { title: 'Model techniques', text: 'Prompting, fine-tuning, retrieval, multi-agent collaboration, and other ways to adapt or support large models.' },
@@ -352,7 +353,7 @@
     const citationText = paper.citation_count != null ? ` · ${paper.citation_count} citations` : '';
     return `<article class="paper-row">
       <div><button class="paper-title-button" data-paper-id="${escapeAttr(paper.id)}" aria-label="Open details for ${escapeAttr(paper.title)}"><strong>${escapeHtml(paper.title)}</strong></button><span class="paper-byline">${escapeHtml(authorText)} · ${escapeHtml(paper.venue_short)} · ${paper.year}${citationText}</span></div>
-      <span class="paper-domain"><span class="domain-marker" style="--domain-color:${DOMAIN_COLORS[paper.domain] || '#73827f'}"></span>${escapeHtml(shortDomain(paper.domain))}</span>
+      <span class="paper-domain"><span class="domain-emoji" aria-hidden="true">${DOMAIN_EMOJI[paper.domain] || '🔀'}</span><span class="domain-marker" style="--domain-color:${DOMAIN_COLORS[paper.domain] || '#73827f'}"></span>${escapeHtml(shortDomain(paper.domain))}</span>
       <span class="paper-rqs">${paper.rqs.map(rq => `<span class="rq-tag">${rq}</span>`).join('')}</span>
       <button class="paper-open" data-paper-id="${escapeAttr(paper.id)}" aria-label="View ${escapeAttr(paper.id)} details"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
     </article>`;
