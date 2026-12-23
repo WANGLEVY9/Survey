@@ -178,6 +178,7 @@
       initializeData(data);
       renderAll();
       setupReveal();
+      setupParallax();
     } catch (error) {
       console.error(error);
       const offline = navigator.onLine === false;
@@ -228,6 +229,21 @@
     renderFigures();
     renderPapers();
     loadResources();
+  }
+
+  function setupParallax() {
+    const img = document.getElementById('showcase-img');
+    if (!img) return;
+    const update = () => {
+      if (reducedMotion()) { img.style.setProperty('--py', '0px'); return; }
+      const rect = img.getBoundingClientRect();
+      const center = window.innerHeight / 2;
+      const delta = (rect.top + rect.height / 2 - center) / window.innerHeight;
+      img.style.setProperty('--py', `${(-delta * 26).toFixed(2)}px`);
+    };
+    update();
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
   }
 
   function setupReveal() {

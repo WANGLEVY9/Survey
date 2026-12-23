@@ -12,7 +12,7 @@
 [![Pull Requests](https://img.shields.io/github/issues-pr/WANGLEVY9/Survey?style=flat&color=8B5CF6)](https://github.com/WANGLEVY9/Survey/pulls)
 [![License: MIT + NO CLAUDE](https://img.shields.io/badge/license-MIT%20%2B%20NO%20CLAUDE-647472)](LICENSE)
 
-<img src="assets/figures/survey-overview.png" alt="Overview of three autonomous-system domains, the four-stage testing loop, five model-technique families, and four reliability priorities." width="100%">
+<img src="assets/figures/repo-hero.png" alt="Branded survey hero: Large Models for Unmanned Autonomous Systems Testing with isometric testing-loop illustration and key statistics." width="100%">
 
 </div>
 
@@ -77,6 +77,10 @@ The catalog counts unique papers in the survey's ten RQ classification tables an
 
 **RQ3 — What makes the evidence trustworthy?**
 - 🧠 Five capabilities (memorization, reasoning, generalization, diversification, tool/environment interaction) mapped to 🎚️ system / module / function levels, plus validity, evidence-grounding, traceability, and reproducible comparison.
+
+<p align="center">
+  <img src="assets/figures/survey-overview.png" alt="Domains feeding the four-stage testing loop supported by five technique families and four reliability priorities." width="100%">
+</p>
 
 <p align="center">
   <img src="assets/figures/taxonomy.png" alt="Detailed three-question taxonomy with per-family study counts." width="100%">

@@ -328,6 +328,27 @@ h1 em { color: var(--accent); font-weight: 500; }
   .reveal { opacity: 1; transform: none; transition: none; }
 }
 
+/* Full-width illustrated showcase with parallax and CTAs */
+.showcase { position: relative; margin: 26px 0 10px; border-radius: 22px; overflow: hidden; border: 1px solid var(--border); box-shadow: var(--shadow-md); background: linear-gradient(120deg, var(--accent-soft), color-mix(in srgb, #0072B2 8%, var(--surface))); }
+.showcase img { display: block; width: 100%; transform: translateY(var(--py, 0px)) scale(1.03); transform-origin: center; transition: transform .12s linear; }
+.showcase-chips { position: absolute; right: 20px; bottom: 20px; display: flex; gap: 12px; flex-wrap: wrap; }
+.showcase-chip { display: inline-flex; align-items: center; gap: 8px; padding: 11px 16px; border-radius: 12px; font-size: 13px; font-weight: 700; text-decoration: none; backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,.5); box-shadow: 0 8px 24px rgba(12, 40, 34, .14); transition: transform 150ms ease, box-shadow 150ms ease; }
+.showcase-chip:hover { transform: translateY(-2px); }
+.chip-primary { color: #fff; background: linear-gradient(135deg, #0F766E, #0B5D57); }
+.chip-secondary { color: var(--accent-hover); background: rgba(255,255,255,.9); }
+@media (max-width: 700px) {
+  .showcase-chips { position: static; padding: 12px; background: var(--surface); }
+  .showcase-chip { flex: 1; justify-content: center; }
+}
+@media (prefers-reduced-motion: reduce) { .showcase img { transform: none; } }
+
+/* Section-specific gradient headers for hue shifts */
+.page-section .section-heading { padding: 14px 16px; border-radius: 14px; }
+.overview-section > .section-heading { background: linear-gradient(90deg, color-mix(in srgb, var(--accent) 8%, transparent), transparent 72%); }
+.papers-section > .section-heading { background: linear-gradient(90deg, rgba(0,114,178,.09), transparent 72%); }
+.figures-section > .section-heading { background: linear-gradient(90deg, rgba(139,92,246,.09), transparent 72%); }
+.data-section > .section-heading { background: linear-gradient(90deg, rgba(0,158,115,.09), transparent 72%); }
+
 /* Layered, subject-derived ambient background */
 .overview-section {
   background:
