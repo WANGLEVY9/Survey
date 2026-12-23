@@ -114,7 +114,20 @@
                 <div class="filter-note"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10v1"/></svg><p>A paper may appear under several families. Counts always deduplicate papers within the current result set.</p></div>
               </form>
               <div class="results-column">
-                <div class="results-toolbar"><p id="results-count" aria-live="polite">Loading studies…</p><span id="active-filter-note">Canonical catalog</span></div>
+                <div class="saved-views" id="saved-views" aria-label="Saved views"></div>
+                <div class="selection-bar" id="selection-bar" hidden>
+                  <span id="selection-count"></span>
+                  <button class="secondary-button" id="export-selected">Export selected</button>
+                  <button class="reset-button" id="clear-selection">Clear</button>
+                </div>
+                <div class="results-toolbar">
+                  <p id="results-count" aria-live="polite">Loading studies…</p>
+                  <div class="toolbar-actions">
+                    <label class="select-all" for="select-all"><input type="checkbox" id="select-all"><span>Select page</span></label>
+                    <button class="secondary-button" id="save-view">Save view</button>
+                    <span id="active-filter-note">Canonical catalog</span>
+                  </div>
+                </div>
                 <div class="paper-list" id="paper-list" aria-busy="true"></div>
                 <div class="empty-state" id="empty-state" hidden>
                   <svg viewBox="0 0 120 90" aria-hidden="true"><path d="M20 18h54l18 18v42H20Z"/><path d="M73 18v19h19M35 49h36M35 60h25"/><circle cx="83" cy="61" r="17"/><path d="m95 73 12 12m-22-29 13 13m0-13L85 69"/></svg>

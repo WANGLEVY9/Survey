@@ -17,6 +17,8 @@
     query: '', domain: 'all', rq: 'all', family: 'all', modelFamily: 'all', year: 'all', sort: 'year-desc',
     page: 1,
     filtered: [],
+    selected: new Set(),
+    savedViews: [],
     lastDialogTrigger: null,
     toastTimer: null,
   };
@@ -38,6 +40,7 @@
       'trend-chart', 'trend-total', 'domain-bars', 'rq-list', 'nav-paper-count', 'sidebar-snapshot',
       'domain-filter', 'rq-filter', 'family-filter', 'model-family-filter', 'year-filter', 'sort-filter', 'reset-filters',
       'results-count', 'active-filter-note', 'paper-list', 'empty-state', 'empty-reset', 'pagination',
+      'saved-views', 'selection-bar', 'selection-count', 'export-selected', 'clear-selection', 'select-all', 'save-view',
       'export-filtered', 'provenance-snapshot', 'provenance-commit', 'paper-dialog', 'dialog-close',
       'dialog-content', 'dialog-id', 'toast',
     ];
@@ -81,6 +84,29 @@
     });
     el['reset-filters'].addEventListener('click', resetFilters);
     el['empty-reset'].addEventListener('click', resetFilters);
+    el['save-view'].addEventListener('click', saveView);
+    el['export-selected'].addEventListener('click', exportSelected);
+    el['clear-selection'].addEventListener('click', () => { state.selected.clear(); updateSelectionUI(); showToast('Selection cleared'); });
+    el['select-all'].addEventListener('change', event => {
+      const pageIds = state.filtered.slice((state.page - 1) * PAGE_SIZE, state.page * PAGE_SIZE).map(paper => paper.id);
+      if (event.target.checked) pageIds.forEach(id => state.selected.add(id));
+      else pageIds.forEach(id => state.selected.delete(id));
+      updateSelectionUI();
+      renderPapers({ preservePage: true });
+    });
+    el['paper-list'].addEventListener('change', event => {
+      const box = event.target.closest('[data-select-id]');
+      if (!box) return;
+      if (box.checked) state.selected.add(box.dataset.selectId);
+      else state.selected.delete(box.dataset.selectId);
+      updateSelectionUI();
+    });
+    el['saved-views'].addEventListener('click', event => {
+      const del = event.target.closest('[data-delete-view]');
+      if (del) { deleteView(del.dataset.deleteView); return; }
+      const chip = event.target.closest('[data-apply-view]');
+      if (chip) applyView(chip.dataset.applyView);
+    });
     el['retry-button'].addEventListener('click', loadCatalog);
     el['export-filtered'].addEventListener('click', exportFilteredCsv);
     el['theme-toggle'].addEventListener('click', toggleTheme);
@@ -156,6 +182,7 @@
     });
     populateFilters();
     restoreFiltersFromUrl();
+    loadSavedViews();
   }
 
   function renderAll() {
@@ -314,6 +341,97 @@
     el['paper-list'].hidden = filtered.length === 0;
     el['export-filtered'].disabled = filtered.length === 0;
     renderPagination(totalPages);
+    updateSelectionUI();
+  }
+
+  function loadSavedViews() {
+    try { state.savedViews = JSON.parse(localStorage.getItem('uas-saved-views') || '[]'); }
+    catch (_) { state.savedViews = []; }
+    renderSavedViews();
+  }
+
+  function persistViews() {
+    try { localStorage.setItem('uas-saved-views', JSON.stringify(state.savedViews)); } catch (_) { /* views stay in memory */ }
+  }
+
+  function viewName() {
+    const parts = [];
+    if (state.query) parts.push(`“${state.query}”`);
+    if (state.domain !== 'all') parts.push(state.domain);
+    if (state.rq !== 'all') parts.push(state.rq);
+    if (state.family !== 'all') parts.push(state.family);
+    if (state.modelFamily !== 'all') parts.push(state.modelFamily);
+    if (state.year !== 'all') parts.push(state.year);
+    return parts.length ? parts.join(' · ') : 'All studies';
+  }
+
+  function renderSavedViews() {
+    const host = el['saved-views'];
+    if (!state.savedViews.length) {
+      host.innerHTML = '<span class="saved-hint">💾 Save the current filter combination as a reusable view.</span>';
+      return;
+    }
+    host.innerHTML = state.savedViews.map(view =>
+      `<span class="view-chip"><button class="view-apply" data-apply-view="${escapeAttr(view.id)}" title="Apply view">${escapeHtml(view.name)}</button><button class="view-delete" data-delete-view="${escapeAttr(view.id)}" aria-label="Delete view ${escapeAttr(view.name)}">×</button></span>`
+    ).join('');
+  }
+
+  function saveView() {
+    const view = {
+      id: 'v' + Date.now().toString(36),
+      name: `${viewName()} (${computeFiltered().length})`,
+      filters: { query: state.query, domain: state.domain, rq: state.rq, family: state.family, modelFamily: state.modelFamily, year: state.year, sort: state.sort },
+    };
+    state.savedViews.push(view);
+    persistViews();
+    renderSavedViews();
+    showToast('View saved');
+  }
+
+  function applyView(id) {
+    const view = state.savedViews.find(item => item.id === id);
+    if (!view) return;
+    Object.assign(state, view.filters, { page: 1 });
+    el['global-search'].value = state.query;
+    el['domain-filter'].value = state.domain;
+    el['rq-filter'].value = state.rq;
+    el['family-filter'].value = state.family;
+    el['model-family-filter'].value = state.modelFamily;
+    el['year-filter'].value = state.year;
+    el['sort-filter'].value = state.sort;
+    renderPapers();
+    syncUrl();
+    showToast(`Applied “${view.name}”`);
+  }
+
+  function deleteView(id) {
+    const index = state.savedViews.findIndex(item => item.id === id);
+    if (index < 0) return;
+    const [removed] = state.savedViews.splice(index, 1);
+    persistViews();
+    renderSavedViews();
+    showToast('View deleted', 'Undo', () => {
+      state.savedViews.splice(Math.min(index, state.savedViews.length), 0, removed);
+      persistViews();
+      renderSavedViews();
+    });
+  }
+
+  function updateSelectionUI() {
+    const count = state.selected.size;
+    el['selection-bar'].hidden = count === 0;
+    el['selection-count'].textContent = `${count} selected`;
+    const pageIds = state.filtered.slice((state.page - 1) * PAGE_SIZE, state.page * PAGE_SIZE).map(paper => paper.id);
+    el['select-all'].checked = pageIds.length > 0 && pageIds.every(id => state.selected.has(id));
+  }
+
+  function exportSelected() {
+    const rows = state.papers.filter(paper => state.selected.has(paper.id));
+    if (!rows.length) return;
+    const fields = ['id', 'title', 'year', 'domain', 'venue', 'authors', 'doi', 'arxiv', 'url', 'rqs', 'citation_count'];
+    const csv = [fields, ...rows.map(paper => fields.map(field => paper[field] ?? ''))].map(row => row.map(csvCell).join(',')).join('\r\n');
+    downloadBlob(new Blob(['﻿', csv], { type: 'text/csv;charset=utf-8' }), `uas-survey-selected-${rows.length}.csv`);
+    showToast(`Exported ${rows.length} selected studies`);
   }
 
   function computeFiltered() {
@@ -356,7 +474,9 @@
     if (modelText) metaBits.push(`🧠 ${modelText}`);
     if (paper.hardware) metaBits.push(`💻 ${paper.hardware}`);
     const metaLine = metaBits.length ? `<span class="paper-meta">${escapeHtml(metaBits.join('  ·  '))}</span>` : '';
+    const checked = state.selected.has(paper.id) ? 'checked' : '';
     return `<article class="paper-row">
+      <label class="row-select"><input type="checkbox" data-select-id="${escapeAttr(paper.id)}" ${checked} aria-label="Select ${escapeAttr(paper.title)}"><span aria-hidden="true"></span></label>
       <div><button class="paper-title-button" data-paper-id="${escapeAttr(paper.id)}" aria-label="Open details for ${escapeAttr(paper.title)}"><strong>${escapeHtml(paper.title)}</strong></button><span class="paper-byline">${escapeHtml(authorText)} · ${escapeHtml(paper.venue_short)} · ${paper.year}</span>${metaLine}</div>
       <span class="paper-domain"><span class="domain-emoji" aria-hidden="true">${DOMAIN_EMOJI[paper.domain] || '🔀'}</span><span class="domain-marker" style="--domain-color:${DOMAIN_COLORS[paper.domain] || '#73827f'}"></span>${escapeHtml(shortDomain(paper.domain))}</span>
       <span class="paper-rqs">${paper.rqs.map(rq => `<span class="rq-tag">${rq}</span>`).join('')}</span>
@@ -515,11 +635,21 @@
     }
   }
 
-  function showToast(message) {
+  function showToast(message, actionLabel, actionFn) {
     clearTimeout(state.toastTimer);
-    el.toast.textContent = message;
+    el.toast.textContent = '';
+    const span = document.createElement('span');
+    span.textContent = message;
+    el.toast.appendChild(span);
+    if (actionLabel && actionFn) {
+      const button = document.createElement('button');
+      button.className = 'toast-action';
+      button.textContent = actionLabel;
+      button.addEventListener('click', () => { actionFn(); el.toast.classList.remove('visible'); });
+      el.toast.appendChild(button);
+    }
     el.toast.classList.add('visible');
-    state.toastTimer = setTimeout(() => el.toast.classList.remove('visible'), 2600);
+    state.toastTimer = setTimeout(() => el.toast.classList.remove('visible'), actionLabel ? 6000 : 2600);
   }
 
   function shortDomain(domain) {

@@ -85,6 +85,21 @@ def run():
         assert page.locator("#paper-list .paper-row").count() > 0
         page.locator("#reset-filters").click()
         assert page.locator("#resources-panel").inner_text().find("Platforms & datasets") >= 0
+        page.locator("#paper-list .row-select span").first.click()
+        assert page.locator("#selection-bar").is_visible()
+        with page.expect_download() as selected_download:
+            page.locator("#export-selected").click()
+        selected_download.value.save_as(str(OUT / "survey-selected-export.csv"))
+        page.locator("#clear-selection").click()
+        assert not page.locator("#selection-bar").is_visible()
+        page.locator("#save-view").click()
+        assert page.locator(".view-chip").count() == 1
+        page.locator(".view-apply").first.click()
+        page.locator(".view-delete").first.click()
+        page.locator(".toast-action").click()
+        assert page.locator(".view-chip").count() == 1
+        page.locator(".view-delete").first.click()
+        assert page.locator(".view-chip").count() == 0
         page.locator("#sort-filter").select_option("citations")
         page.wait_for_timeout(150)
         assert page.locator("#paper-list .paper-row").count() == 12
