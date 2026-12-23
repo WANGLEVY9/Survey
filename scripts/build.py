@@ -331,7 +331,7 @@ def update_readme_catalog(paper_document, assignments, summary):
               "Citation counts are Semantic Scholar snapshots checked on {}. Model names are title/abstract mentions unless explicitly reviewed; model families may be inferred. Code/project links are included only when recorded or verified.".format(summary.get("metadata_enriched_at") or "an unrecorded date"), ""]
     for domain in ("ADS", "UAV", "Robotics", "Cross-domain"):
         group = [paper for paper in papers if paper["domain"] == domain]
-        blocks.extend(["<details open>", "<summary><strong>{} {} ({})</strong></summary>".format(DOMAIN_EMOJI[domain], DOMAIN_LABELS[domain], len(group)), ""])
+        blocks.extend(["<details>", "<summary><strong>{} {} ({})</strong></summary>".format(DOMAIN_EMOJI[domain], DOMAIN_LABELS[domain], len(group)), ""])
         blocks.extend(catalog_table(group, assignments))
         blocks.extend(["", "</details>", ""])
     blocks.append("<!-- END GENERATED CATALOG -->")
