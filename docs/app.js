@@ -5,7 +5,8 @@
   const DOMAIN_COLORS = { ADS: '#0072B2', UAV: '#E69F00', Robotics: '#009E73', 'Cross-domain': '#CC79A7' };
   const DOMAIN_EMOJI = { ADS: '🚗', UAV: '🛸', Robotics: '🤖', 'Cross-domain': '🔀' };
   const FIGURES = [
-    { name: 'survey-overview', title: 'Survey overview', desc: 'Three domains, four testing activities, five technique families, and a shared reliability layer.', preview: 'png', formats: ['svg', 'png'] },
+    { name: 'survey-overview', title: 'Survey overview', desc: 'Nested architecture: inputs → model families → testing evidence, on shared datasets & simulators.', preview: 'png', formats: ['svg', 'png'] },
+    { name: 'fm-timeline', title: 'FM development timeline', desc: 'Foundation-model milestones 2017–2025 by family.', preview: 'png', formats: ['svg', 'png'] },
     { name: 'publication-timeline', title: 'Publication timeline', desc: 'Year × primary domain with cumulative growth.', preview: 'svg', formats: ['svg', 'png', 'pdf'] },
     { name: 'research-landscape', title: 'Research landscape', desc: 'Distinct study and assignment counts per activity and technique.', preview: 'svg', formats: ['svg', 'png', 'pdf'] },
     { name: 'domain-rq-matrices', title: 'Domain × RQ matrices', desc: 'Multi-label coverage heatmaps.', preview: 'svg', formats: ['svg', 'png', 'pdf'] },

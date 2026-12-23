@@ -1,8 +1,6 @@
+# Large Models for Unmanned Autonomous Systems Testing: A Living Survey
+
 <div align="center">
-
-# 🧪 Large Models for Unmanned Autonomous Systems Testing
-
-**A living, evidence-grounded companion to the survey _Unmanned Autonomous Systems Testing in the Era of Large Models: State of the Art, Challenges, and Opportunities_.**
 
 [![Validate](https://github.com/WANGLEVY9/Survey/actions/workflows/validate.yml/badge.svg)](https://github.com/WANGLEVY9/Survey/actions/workflows/validate.yml)
 [![Explorer](https://img.shields.io/badge/🖥️_interactive-explorer-0F766E)](https://wanglevy9.github.io/Survey/)
@@ -12,39 +10,101 @@
 [![Pull Requests](https://img.shields.io/github/issues-pr/WANGLEVY9/Survey?style=flat&color=8B5CF6)](https://github.com/WANGLEVY9/Survey/pulls)
 [![License: MIT + NO CLAUDE](https://img.shields.io/badge/license-MIT%20%2B%20NO%20CLAUDE-647472)](LICENSE)
 
-<img src="assets/figures/repo-hero.png" alt="Branded survey hero: Large Models for Unmanned Autonomous Systems Testing with isometric testing-loop illustration and key statistics." width="100%">
-
 </div>
 
-> 🧭 **What this is.** A maintained research instrument — not a static reading list. Every figure, paper row, and export is regenerated from one structured catalog of **135 studies / 444 classification links** spanning 🚗 autonomous driving, 🛸 uncrewed aerial vehicles, and 🤖 robotic systems, with citation counts, model mentions, and code/project links refreshed from public metadata.
->
-> 📚 The **full per-paper table lives at the [bottom of this page](#-paper-catalog)** (and in [CATALOG.md](CATALOG.md)); use the [interactive explorer](https://wanglevy9.github.io/Survey/) to search, filter, and export it. Figures, resources, and methodology are above.
+This repository collects research, implementations, and resources related to **large-model-driven testing of unmanned autonomous systems** — test scenario generation, test execution, fault localization & diagnosis, and test repair across 🚗 autonomous driving, 🛸 uncrewed aerial vehicles, and 🤖 robotic systems. It is maintained by [WANGLEVY9](https://github.com/WANGLEVY9) and the UAS Testing Survey Contributors as the living companion to the survey _Unmanned Autonomous Systems Testing in the Era of Large Models: State of the Art, Challenges, and Opportunities_, and is continuously updated to track the latest work in the community.
+
+<p align="center">
+<img src="assets/figures/survey-overview.png" alt="Nested architecture: inputs feed multimodal, vision-language, language, diffusion and world model families that drive the testing workflow and produce testing evidence, on shared datasets and simulators." width="100%">
+</p>
 
 ## 📌 Table of contents
 
-- [🔥 What's new](#-whats-new)
+- [🔥 Updates](#-updates)
+- [🤝 Citation](#-citation)
+- [📖 Introduction](#-introduction)
+- [📈 Publication Timeline](#-publication-timeline)
+- [🔍 Search Methodology](#-search-methodology)
+- [🕒 Timeline of the Development of Foundation Models](#-timeline-of-the-development-of-foundation-models)
 - [🧭 The collection at a glance](#-the-collection-at-a-glance)
-- [🗺️ Research map](#-research-map)
+- [🗺️ Research agenda](#️-research-agenda)
+- [📊 Datasets Comparison](#-datasets-comparison)
+- [🎮 Simulators](#-simulators)
 - [🧰 Resources & platforms](#-resources--platforms)
-- [🏆 Benchmarks & challenges](#-benchmarks--challenges)
-- [🔍 Search methodology](#-search-methodology)
+- [🏆 Benchmark Challenges](#-benchmark-challenges-20222026)
 - [📊 Figure gallery](#-figure-gallery)
-- [🖥️ Interactive explorer](#-interactive-explorer)
-- [🗄️ Data & provenance](#-data--provenance)
+- [🖥️ Interactive explorer](#️-interactive-explorer)
+- [🗄️ Data & provenance](#️-data--provenance)
 - [🤝 Contributing](#-contributing)
-- [⭐ Citation](#-citation)
 - [📄 License](#-license)
 - [📚 Full paper catalog (bottom)](#-paper-catalog)
 
 ---
 
-## 🔥 What's new
+## 🔥 Updates
 
+- **2026-12-23** — Rebuilt the overview as a nested model-family architecture; added a foundation-model development timeline, datasets comparison, and reference-style section layout.
 - **2026-12-23** — Illustrated isometric figures; corpus-grounded simulator/dataset/model-family resources; hardware + citation + model columns; model-family filter and platforms panel in the explorer.
 - **2026-12-23** — Semantic Scholar metadata enrichment (citations, dates, abstracts, model mentions, code/project links).
 - **2026-12-22** — Initial living atlas: canonical catalog, interactive explorer, reproducible figures, CI, and candidate-only discovery.
 
 Full history in [NEWS.md](NEWS.md). · [⬆ back to top](#-table-of-contents)
+
+## 🤝 Citation
+
+The survey manuscript is in preparation; its canonical citation/DOI will be added when available. Until then, cite the living atlas and the individual studies. If you find this repository helpful, please consider citing it as follows:
+
+```bibtex
+@misc{UASTestingAtlas2026,
+  title        = {Large Models for Unmanned Autonomous Systems Testing: A Living Survey Atlas},
+  author       = {{UAS Testing Survey Contributors}},
+  year         = {2026},
+  howpublished = {\url{https://github.com/WANGLEVY9/Survey}},
+  note         = {Versioned catalog, interactive explorer, and reproducible figures. Accessed 2026-12-23}
+}
+```
+
+Per-paper BibTeX: [`data/papers.bib`](data/papers.bib). If you find this useful, please ⭐ star the repo. · [⬆ back to top](#-table-of-contents)
+
+## 📖 Introduction
+
+Large models — language, vision-language, multimodal, diffusion, and world models — are increasingly used not as components of the system under test but as instruments of the testing process itself. This repository organizes that evidence along three questions: **RQ1** where models enter the testing workflow (scenario generation, execution, fault diagnosis, repair); **RQ2** how models are adapted and supported (prompt engineering, fine-tuning, retrieval-augmented generation, multi-agent collaboration, other techniques); and **RQ3** what makes the resulting evidence trustworthy (capabilities, testing granularity, and hallucination handling). The taxonomy below maps every curated study to these lenses with multi-label assignments.
+
+<p align="center">
+<img src="assets/figures/taxonomy.png" alt="Three-lens taxonomy: RQ1 testing workflow, RQ2 model techniques, RQ3 reliability, with per-family study counts." width="100%">
+</p>
+
+[⬆ back to top](#-table-of-contents)
+
+## 📈 Publication Timeline
+
+The figure shows the evolution of large-model testing research across the three system domains, with annual output and cumulative growth:
+
+<p align="center">
+<img src="assets/figures/publication-timeline.svg" alt="Annual publication output by system domain with cumulative growth, 2022 to 2026." width="100%">
+</p>
+
+[⬆ back to top](#-table-of-contents)
+
+## 🔍 Search Methodology
+
+Five-stage pipeline (database search → abstract screening → full-text analysis → backward/forward snowballing → data extraction). Title-level queries combined three keyword groups:
+
+- **System domains:** autonomous driving / automated vehicle / self-driving / ADAS; unmanned aerial vehicle / UAV / drone; robot / robotics / manipulator / mobile robot.
+- **Testing & assurance:** test / testing / validation / verification / simulation / scenario generation / scenario-based testing / fault detection / fault diagnosis / fault localization / test repair / fuzzing / coverage / safety analysis.
+- **Large-model technologies:** large language model / foundation model / pre-trained model / generative model / multimodal model / vision-language model / VLM / LLM / MLLM / diffusion model / world model.
+
+✅ **Inclusion:** the large model actively participates in the testing pipeline. ❌ **Exclusion:** a model used only as a perception/planning/control component of the system under test. Full criteria and the 131/135 reconciliation: [DATA.md](DATA.md). · [⬆ back to top](#-table-of-contents)
+
+## 🕒 Timeline of the Development of Foundation Models
+
+The figure illustrates the evolution of the model families this survey draws on. **LLMs** (Transformer, BERT/GPT, GPT-3, ChatGPT) appear at the bottom, followed by **VLMs** built on visual foundations (CLIP, Flamingo) and instruction-tuned VLMs (LLaVA, GPT-4V), then **MLLMs** (GPT-4V, Gemini, GPT-4o). In parallel, generative visual foundations progress through **Diffusion Models** (DDPM, Stable Diffusion, Sora) and **World Models** (World Models, GAIA-1, DriveDreamer-2, Cosmos). Highlighted entries mark key conceptual milestones.
+
+<p align="center">
+<img src="assets/figures/fm-timeline.svg" alt="Swimlane timeline of foundation-model milestones from 2017 to 2025 across language, vision-language, multimodal, diffusion and world models." width="100%">
+</p>
+
+[⬆ back to top](#-table-of-contents)
 
 ## 🧭 The collection at a glance
 
@@ -62,45 +122,67 @@ Full history in [NEWS.md](NEWS.md). · [⬆ back to top](#-table-of-contents)
 | Metadata checked | **2026-12-23** |
 <!-- END GENERATED SUMMARY -->
 
-The catalog counts unique papers in the survey's ten RQ classification tables and preserves multi-label assignments. The manuscript's §3.2 reports **131** studies while the table-level source contains **135**; this editorial difference is documented, not silently normalized. See [DATA.md](DATA.md).
+The catalog counts unique papers in the survey's ten RQ classification tables and preserves multi-label assignments. The manuscript's §3.2 reports **131** studies while the table-level source contains **135**; this editorial difference is documented, not silently normalized. See [DATA.md](DATA.md). · [⬆ back to top](#-table-of-contents)
 
-## 🗺️ Research map
+## 🗺️ Research agenda
 
-**RQ1 — Where do large models enter the testing process?**
-- 🧩 **Test scenario generation** — descriptions, programs, evaluation, optimization, oracles.
-- ▶️ **Test execution** — configuration/orchestration, then evaluation of logs, trajectories, rollout videos.
-- 🔍 **Fault localization & diagnosis** — implicated components/steps, fault types, root causes.
-- 🛠️ **Test repair** — online intervention and offline revision of code/plans/rules/training artifacts.
-
-**RQ2 — How are models adapted and supported?**
-- 💬 Prompt engineering · 🎚️ Fine-tuning · 📚 Retrieval-augmented generation · 🕸️ Multi-agent collaboration · 🧰 Other techniques (distillation, tool augmentation, formal methods). Hallucination prevention/mitigation is tracked cross-cutting.
-
-**RQ3 — What makes the evidence trustworthy?**
-- 🧠 Five capabilities (memorization, reasoning, generalization, diversification, tool/environment interaction) mapped to 🎚️ system / module / function levels, plus validity, evidence-grounding, traceability, and reproducible comparison.
+Four open challenges pair an evidence problem with a research direction and a measurement that reveals whether a method helps:
 
 <p align="center">
-  <img src="assets/figures/survey-overview.png" alt="Domains feeding the four-stage testing loop supported by five technique families and four reliability priorities." width="100%">
-</p>
-
-<p align="center">
-  <img src="assets/figures/taxonomy.png" alt="Detailed three-question taxonomy with per-family study counts." width="100%">
+<img src="assets/figures/research-agenda.svg" alt="Four testing challenges paired with research directions and measurements." width="100%">
 </p>
 
 [⬆ back to top](#-table-of-contents)
 
+## 📊 Datasets Comparison
 
+Usage of datasets by the curated corpus (case-sensitive title/abstract mentions, lower bounds):
+
+<p align="center">
+<img src="assets/figures/dataset-usage.svg" alt="Datasets mentioned by the curated studies." width="100%">
+</p>
+
+<details open>
+<summary><strong>Dataset attributes (community reference)</strong></summary>
+
+| Dataset | Year | Img | View | Real | Lidar | Radar | Traj | 3D | 2D | Lane | Weather | Region |
+|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|
+| [KITTI](https://www.cvlibs.net/datasets/kitti/) | 2013 | RGB/S | FPV | ✔ | ✔ | ✖️ | ✔ | ✔ | ✔ | ✔ | ✔ | U/R/H |
+| [Cityscapes](https://www.cityscapes-dataset.com/) | 2016 | RGB/S | FPV | ✔ | ✖️ | ✖️ | ✖️ | ✔ | ✔ | ✔ | ✖️ | U |
+| [BDD100K](https://bdd-data.berkeley.edu/) | 2018 | RGB | FPV | ✔ | ✖️ | ✖️ | ✖️ | ✔ | ✔ | ✔ | ✔ | U/H |
+| [highD](https://levelxdata.com/highd-dataset/) | 2018 | RGB | BEV | ✔ | ✖️ | ✖️ | ✔ | ✖️ | ✔ | ✔ | ✖️ | H |
+| [Argoverse](https://www.argoverse.org/) | 2019 | RGB/S | FPV | ✔ | ✔ | ✖️ | ✔ | ✔ | ✔ | ✔ | ✔ | U |
+| [ApolloScape](http://apolloscape.auto/) | 2019 | RGB/S | FPV | ✔ | ✖️ | ✖️ | ✖️ | ✔ | ✔ | ✔ | ✔ | U |
+| [INTERACTION](https://interaction-dataset.com/) | 2019 | RGB | BEV | ✔ | ✖️ | ✖️ | ✔ | ✖️ | ✔ | ✔ | ✖️ | I/RA |
+| [comma2k19](https://github.com/commaai/comma2k19) | 2019 | RGB | FPV | ✔ | ✖️ | ✖️ | ✔ | ✔ | ✖️ | ✖️ | ✖️ | U/S/R/H |
+| [nuScenes](https://www.nuscenes.org/) | 2020 | RGB | FPV | ✔ | ✔ | ✔ | ✖️ | ✔ | ✔ | ✔ | ✔ | U |
+| [Waymo Open](https://waymo.com/open/) | 2020 | RGB | FPV | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | U |
+| [A2D2](https://www.a2d2.audi/) | 2020 | RGB | FPV | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✖️ | ✔ | U/H/S/R |
+| [RLBench](https://github.com/stepjam/RLBench) | 2020 | RGB-D | FPV | ✖️ | ✖️ | ✖️ | ✔ | ✔ | ✔ | ✖️ | ✖️ | sim |
+| [MetaWorld](https://github.com/Farama-Foundation/Metaworld) | 2020 | RGB | FPV | ✖️ | ✖️ | ✖️ | ✔ | ✔ | ✔ | ✖️ | ✖️ | sim |
+| [Argoverse 2](https://www.argoverse.org/av2.html) | 2021 | RGB/S | FPV | ✔ | ✔ | ✖️ | ✔ | ✔ | ✔ | ✔ | ✔ | U |
+| [PandaSet](https://scale.com/open-datasets/pandaset) | 2021 | RGB | FPV | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | U |
+| [ONCE](https://once-for-auto-driving.com/) | 2021 | RGB | FPV | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | U |
+| [CALVIN](https://github.com/mees/calvin) | 2022 | RGB-D | FPV | ✖️ | ✖️ | ✖️ | ✔ | ✔ | ✔ | ✖️ | ✖️ | sim |
+| [ZOD](https://zod.zenseact.com/) | 2022 | RGB | FPV | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | U/R/S/H |
+
+*Notes: View FPV=first-person, BEV=bird's-eye; Region U=urban, R=rural, H=highway, S=suburban, I=intersection, RA=road area, sim=simulation; Img RGB/S=RGB+stereo, RGB-D=RGB+depth. Attributes are community reference metadata, not claims about the curated corpus.*
+
+</details>
+
+[⬆ back to top](#-table-of-contents)
+
+## 🎮 Simulators
+
+Usage of simulation platforms by the curated corpus (case-sensitive title/abstract mentions, lower bounds):
+
+<p align="center">
+<img src="assets/figures/simulator-usage.svg" alt="Simulation platforms mentioned by the curated studies." width="100%">
+</p>
+
+[⬆ back to top](#-table-of-contents)
 
 ## 🧰 Resources & platforms
-
-Usage counts are **case-sensitive title/abstract mentions** across the curated catalog (lower bounds). Zero-mention entries are retained as community resources for the three domains.
-
-<p align="center">
-  <img src="assets/figures/simulator-usage.svg" alt="Simulation platforms mentioned by the curated studies." width="100%">
-</p>
-
-<p align="center">
-  <img src="assets/figures/dataset-usage.svg" alt="Datasets mentioned by the curated studies." width="100%">
-</p>
 
 <!-- BEGIN GENERATED RESOURCES -->
 
@@ -168,7 +250,7 @@ Usage counts are case-sensitive title/abstract mentions across the curated catal
 
 [⬆ back to top](#-table-of-contents)
 
-## 🏆 Benchmarks & challenges
+## 🏆 Benchmark Challenges (2022–2026)
 
 Community resources relevant to testing and evaluation of large-model-driven autonomous systems. These are curated links, **not** claims that the curated corpus uses them; corpus-grounded usage is reported in [Resources](#-resources--platforms).
 
@@ -188,24 +270,15 @@ Community resources relevant to testing and evaluation of large-model-driven aut
 
 [⬆ back to top](#-table-of-contents)
 
-## 🔍 Search methodology
-
-Five-stage pipeline (database search → abstract screening → full-text analysis → backward/forward snowballing → data extraction). Title-level queries combined three keyword groups:
-
-- **System domains:** autonomous driving / automated vehicle / self-driving / ADAS; unmanned aerial vehicle / UAV / drone; robot / robotics / manipulator / mobile robot.
-- **Testing & assurance:** test / testing / validation / verification / simulation / scenario generation / scenario-based testing / fault detection / fault diagnosis / fault localization / test repair / fuzzing / coverage / safety analysis.
-- **Large-model technologies:** large language model / foundation model / pre-trained model / generative model / multimodal model / vision-language model / VLM / LLM / MLLM / diffusion model / world model.
-
-✅ **Inclusion:** the large model actively participates in the testing pipeline. ❌ **Exclusion:** a model used only as a perception/planning/control component of the system under test. Full criteria and the 131/135 reconciliation: [DATA.md](DATA.md).
-
 ## 📊 Figure gallery
 
 All numerical figures are generated from the catalog (SVG + PDF + 300-dpi PNG). Conceptual diagrams compose generated isometric art with precise, accessible SVG labels.
 
 | Figure | What it shows | Formats |
 |:---|:---|:---|
-| [Survey overview](assets/figures/survey-overview.png) | Domains → testing loop → techniques → reliability | SVG · PNG |
+| [Survey overview](assets/figures/survey-overview.png) | Nested model-family architecture: inputs → models → evidence | SVG · PNG |
 | [Taxonomy](assets/figures/taxonomy.png) | Three-lens RQ map with per-family counts | SVG · PNG |
+| [FM development timeline](assets/figures/fm-timeline.png) | Foundation-model milestones 2017–2025 by family | SVG · PNG |
 | [Publication timeline](assets/figures/publication-timeline.svg) | Annual output by domain + cumulative growth | SVG · PNG · PDF |
 | [Research landscape](assets/figures/research-landscape.svg) | Studies/assignments per testing activity & technique | SVG · PNG · PDF |
 | [Domain × RQ matrices](assets/figures/domain-rq-matrices.svg) | Multi-label coverage heatmaps | SVG · PNG · PDF |
@@ -215,7 +288,7 @@ All numerical figures are generated from the catalog (SVG + PDF + 300-dpi PNG). 
 | [Dataset usage](assets/figures/dataset-usage.svg) | Datasets mentioned by the corpus | SVG · PNG · PDF |
 | [Research agenda](assets/figures/research-agenda.svg) | Challenges → directions → measurements | SVG · PNG |
 
-Regenerate with [`scripts/make_figures.py`](scripts/make_figures.py) and [`scripts/compose_figures.py`](scripts/compose_figures.py).
+Regenerate with [`scripts/make_figures.py`](scripts/make_figures.py), [`scripts/compose_figures.py`](scripts/compose_figures.py), and [`scripts/render_composed.py`](scripts/render_composed.py). · [⬆ back to top](#-table-of-contents)
 
 ## 🖥️ Interactive explorer
 
@@ -237,22 +310,6 @@ Regenerate with [`scripts/make_figures.py`](scripts/make_figures.py) and [`scrip
 ## 🤝 Contributing
 
 Contributions welcome — new papers, corrections, resources, and figures. Please read [CONTRIBUTING.md](CONTRIBUTING.md) for the inclusion checklist, classification evidence requirements, and local validation commands. Open a [new-paper issue](https://github.com/WANGLEVY9/Survey/issues/new?template=new-paper.yml) or a pull request.
-
-## ⭐ Citation
-
-The survey manuscript is in preparation; its canonical citation/DOI will be added when available. Until then, cite the living atlas and the individual studies.
-
-```bibtex
-@misc{UASTestingAtlas2026,
-  title        = {Large Models for Unmanned Autonomous Systems Testing: A Living Survey Atlas},
-  author       = {{UAS Testing Survey Contributors}},
-  year         = {2026},
-  howpublished = {\url{https://github.com/WANGLEVY9/Survey}},
-  note         = {Versioned catalog, interactive explorer, and reproducible figures. Accessed 2026-12-23}
-}
-```
-
-Per-paper BibTeX: [`data/papers.bib`](data/papers.bib). If you find this useful, please ⭐ star the repo.
 
 ## 📄 License
 

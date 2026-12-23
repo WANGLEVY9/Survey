@@ -26,6 +26,10 @@ GREEN_H, GREEN_B = "#5aa87c", "#ddeee2"
 TEAL_H, TEAL_B = "#0f766e", "#dcefe9"
 VIOLET_H, VIOLET_B = "#7c5cbf", "#e9e2f6"
 ARROW = "#e8705f"
+GRAY_B = "#eceff1"
+CREAM = "#fdf6ec"
+MLLM_B, VLM_B, LLM_B = "#f8d9b8", "#fbe8d2", "#fdf3e3"
+WM_B = "#eaf3fa"
 
 
 def webp_data(name, size):
@@ -36,8 +40,14 @@ def webp_data(name, size):
     return "data:image/webp;base64," + base64.b64encode(buffer.getvalue()).decode("ascii")
 
 
-def img(data, x, y, w, h):
-    return f'<image x="{x}" y="{y}" width="{w}" height="{h}" preserveAspectRatio="xMidYMid meet" href="{data}"/>'
+def img(data, x, y, w, h, fit="meet"):
+    return f'<image x="{x}" y="{y}" width="{w}" height="{h}" preserveAspectRatio="xMidYMid {fit}" href="{data}"/>'
+
+
+def photo(data, x, y, w, h, r, cid):
+    return (f'<clipPath id="{cid}"><rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{r}"/></clipPath>'
+            f'<g clip-path="url(#{cid})">{img(data, x, y, w, h, fit="slice")}</g>'
+            f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{r}" fill="none" stroke="#ffffff" stroke-width="3"/>')
 
 
 def icon(name, cx, cy, s, color):
@@ -73,6 +83,24 @@ def icon(name, cx, cy, s, color):
         return P(f"M{cx} {cy-h} V{cy+h*0.6} M{cx-h*0.8} {cy-h*0.5} H{cx+h*0.8} M{cx-h*0.8} {cy-h*0.5} l{h*0.3} {h*0.6} h{h*0.6} Z M{cx+h*0.8} {cy-h*0.5} l{h*0.3} {h*0.6} h{h*0.6} Z M{cx-h*0.4} {cy+h*0.6} H{cx+h*0.4}")
     if name == "car":
         return P(f"M{cx-h} {cy+h*0.3} l{h*0.25} {h*0.6} c{h*0.1} {h*0.3} {h*0.3} {h*0.4} {h*0.5} {h*0.4} h{h*1.0} c{h*0.2} 0 {h*0.4} {h*0.1} {h*0.5} {h*0.4} l{h*0.25} {h*0.6} M{cx-h} {cy+h*0.3} h{2*h} v{h*0.5} h{2*h} Z M{cx-h*0.6} {cy+h*0.8} v{h*0.3} M{cx+h*0.6} {cy+h*0.8} v{h*0.3}")
+    if name == "doc":
+        return P(f"M{cx-h*0.7} {cy-h} H{cx+h*0.3} L{cx+h*0.7} {cy-h*0.6} V{cy+h} H{cx-h*0.7} Z M{cx-h*0.4} {cy-h*0.3} H{cx+h*0.4} M{cx-h*0.4} {cy} H{cx+h*0.4} M{cx-h*0.4} {cy+h*0.3} H{cx+h*0.2}")
+    if name == "list":
+        return P(f"M{cx-h*0.6} {cy-h*0.6} H{cx+h*0.8} M{cx-h*0.6} {cy} H{cx+h*0.8} M{cx-h*0.6} {cy+h*0.6} H{cx+h*0.8}") + f'<circle cx="{cx-h*0.85}" cy="{cy-h*0.6}" r="{h*0.14}" fill="{color}"/><circle cx="{cx-h*0.85}" cy="{cy}" r="{h*0.14}" fill="{color}"/><circle cx="{cx-h*0.85}" cy="{cy+h*0.6}" r="{h*0.14}" fill="{color}"/>'
+    if name == "sensor":
+        return P(f"M{cx-h} {cy-h*0.5} H{cx+h} V{cy+h*0.2} H{cx-h} Z M{cx-h*0.3} {cy+h*0.2} V{cy+h*0.7} M{cx+h*0.3} {cy+h*0.2} V{cy+h*0.7} M{cx-h*0.5} {cy+h*0.7} H{cx+h*0.5}") + f'<circle cx="{cx}" cy="{cy-h*0.15}" r="{h*0.28}" fill="none" stroke="{color}" stroke-width="{sw}"/>'
+    if name == "video":
+        return P(f"M{cx-h} {cy-h*0.6} H{cx+h*0.4} V{cy+h*0.6} H{cx-h} Z M{cx+h*0.4} {cy-h*0.2} L{cx+h} {cy-h*0.5} V{cy+h*0.5} L{cx+h*0.4} {cy+h*0.2}") + f'<circle cx="{cx-h*0.3}" cy="{cy}" r="{h*0.22}" fill="{color}"/>'
+    if name == "map":
+        return P(f"M{cx-h} {cy-h*0.7} L{cx-h*0.3} {cy-h} L{cx+h*0.3} {cy-h*0.7} L{cx+h} {cy-h} V{cy+h*0.7} L{cx+h*0.3} {cy+h} L{cx-h*0.3} {cy+h*0.7} L{cx-h} {cy+h} Z M{cx-h*0.3} {cy-h} V{cy+h*0.7} M{cx+h*0.3} {cy-h*0.7} V{cy+h}") + f'<circle cx="{cx}" cy="{cy}" r="{h*0.18}" fill="{color}"/>'
+    if name == "code":
+        return P(f"M{cx-h*0.4} {cy-h*0.6} L{cx-h} {cy} L{cx-h*0.4} {cy+h*0.6} M{cx+h*0.4} {cy-h*0.6} L{cx+h} {cy} L{cx+h*0.4} {cy+h*0.6} M{cx+h*0.15} {cy-h*0.8} L{cx-h*0.15} {cy+h*0.8}")
+    if name == "check":
+        return P(f"M{cx-h*0.8} {cy-h*0.8} H{cx+h*0.8} V{cy+h*0.8} H{cx-h*0.8} Z M{cx-h*0.45} {cy} L{cx-h*0.1} {cy+h*0.4} L{cx+h*0.5} {cy-h*0.4}")
+    if name == "globe":
+        return f'<circle cx="{cx}" cy="{cy}" r="{h}" fill="none" stroke="{color}" stroke-width="{sw}"/>' + P(f"M{cx-h} {cy} H{cx+h} M{cx} {cy-h} V{cy+h} M{cx-h*0.5} {cy-h*0.8} Q{cx} {cy} {cx-h*0.5} {cy+h*0.8} M{cx+h*0.5} {cy-h*0.8} Q{cx} {cy} {cx+h*0.5} {cy+h*0.8}")
+    if name == "cube":
+        return P(f"M{cx} {cy-h} L{cx+h} {cy-h*0.5} V{cy+h*0.5} L{cx} {cy+h} L{cx-h} {cy+h*0.5} V{cy-h*0.5} Z M{cx-h} {cy-h*0.5} L{cx} {cy} L{cx+h} {cy-h*0.5} M{cx} {cy} V{cy+h}")
     return ""
 
 
@@ -117,80 +145,118 @@ def big_arrow(x, y):
     return f'<path d="M{x} {y-14} h34 v-12 l30 26 l-30 26 v-12 h-34 Z" fill="{ARROW}"/>'
 
 
+def small_arrow(x, y):
+    return f'<path d="M{x} {y-10} h16 v-9 l24 19 l-24 19 v-9 h-16 Z" fill="{ARROW}"/>'
+
+
+def side_row(x, y, ic, label, color=INK, fs=15):
+    return (f'{icon(ic, x+16, y+10, 24, color)}'
+            f'<text x="{x+40}" y="{y+16}" class="serif ink" font-size="{fs}" font-weight="700">{label}</text>')
+
+
 def survey_overview():
-    c = counts()
-    ads = webp_data("domain-ads.png", (300, 300))
-    uav = webp_data("domain-uav.png", (300, 300))
-    rob = webp_data("domain-robotics.png", (300, 300))
-    parts = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1010" role="img" aria-labelledby="t d"><title id="t">Large-model testing research map</title><desc id="d">System domains feed a four-stage testing workflow supported by five model-technique families, with reliability priorities.</desc>{DEFS}',
-             '<rect width="1600" height="1010" fill="#f6f8fa"/>',
-             f'<text x="40" y="58" class="serif ink" font-size="34" font-weight="700">Large Models for Unmanned Autonomous Systems Testing</text>',
-             f'<text x="40" y="92" class="sans" font-size="16" fill="{INK}" opacity="0.65">Domains → testing workflow → model techniques, with cross-cutting reliability</text>']
-    parts.append(panel(40, 120, 430, 660, BLUE_H, BLUE_B, "SYSTEM DOMAINS"))
-    parts.append(panel(545, 120, 510, 660, ORANGE_H, ORANGE_B, "TESTING WORKFLOW"))
-    parts.append(panel(1130, 120, 430, 660, GREEN_H, GREEN_B, "MODEL TECHNIQUES"))
-    parts.append(big_arrow(478, 450))
-    parts.append(big_arrow(1063, 450))
-    domains = [(ads, "#eaf3fa", BLUE_H, "Autonomous driving", ["Vehicles", "Traffic", "Simulation"]),
-               (uav, "#fcf3df", "#c07f22", "Uncrewed aerial", ["Flight", "Missions", "Telemetry"]),
-               (rob, "#e7f4ee", GREEN_H, "Robotic systems", ["Manipulation", "Navigation", "Control"])]
-    y = 210
-    for art, tint, color, name, subs in domains:
-        parts.append(f'<g><rect x="60" y="{y}" width="390" height="170" rx="14" fill="{tint}"/>{img(art, 72, y+25, 120, 120)}')
-        parts.append(f'<text x="206" y="{y+52}" class="serif ink" font-size="21" font-weight="700">{name}</text>')
-        cx, cy = 206, y + 70
-        for s in subs:
-            w = len(s) * 12 * 0.62 + 24
-            if cx + w > 434:
-                cx, cy = 206, cy + 32
-            ch, _ = chip(cx, cy, s, "#ffffff", color, w=w, fs=12)
-            parts.append(ch)
-            cx += w + 8
-        parts.append("</g>")
-        y += 186
-    stages = [("generate", "Generate", ["Scenarios", "Programs", "Oracles"]),
-              ("execute", "Execute", ["Configure", "Orchestrate", "Monitor"]),
-              ("diagnose", "Diagnose", ["Localize", "Root cause", "Explain"]),
-              ("repair", "Repair", ["Online fix", "Offline fix", "Retest"])]
-    pos = [(565, 210), (825, 210), (565, 480), (825, 480)]
-    for (ic, name, subs), (px, py) in zip(stages, pos):
-        parts.append(f'<g><rect x="{px}" y="{py}" width="230" height="250" rx="14" fill="#ffffff"/>{icon(ic, px+34, py+40, 30, ORANGE_H)}')
-        parts.append(f'<text x="{px+62}" y="{py+48}" class="serif ink" font-size="21" font-weight="700">{name}</text>')
-        cy = py + 76
-        for s in subs:
-            ch, w = chip(px+18, cy, s, ORANGE_B, "#a05f14", fs=12)
-            parts.append(ch)
-            cy += 34
-        parts.append("</g>")
-    parts.append(f'<path d="M1040 745 C1040 775 580 775 580 745" fill="none" stroke="{ARROW}" stroke-width="2.4" stroke-dasharray="6 5" marker-end="url(#ar)"/>')
-    parts.append(f'<text x="810" y="792" text-anchor="middle" class="sans" font-size="13" fill="{INK}" opacity="0.7">feedback loop</text>')
-    tech = [("prompt", "Prompt engineering", c.get("Prompt Engineering", 0), ["Zero-shot", "CoT", "ICL"]),
-            ("ft", "Fine-tuning", c.get("Fine-Tuning", 0), ["Full", "LoRA", "Adapters"]),
-            ("rag", "Retrieval (RAG)", c.get("Retrieval-Augmented Generation", 0), ["Static", "Memory", "Dynamic"]),
-            ("ma", "Multi-agent", c.get("Multi-Agent Collaboration", 0), ["Central", "Decentral", "Hierarch."]),
-            ("other", "Other techniques", c.get("Other Techniques", 0), ["Distill", "Tools", "Formal"])]
-    y = 210
-    for ic, name, n, subs in tech:
-        parts.append(f'<g><rect x="1150" y="{y}" width="390" height="100" rx="14" fill="#ffffff"/>{icon(ic, 1180, y+34, 26, GREEN_H)}')
-        parts.append(f'<text x="1206" y="{y+40}" class="serif ink" font-size="19" font-weight="700">{name}</text>')
-        parts.append(f'<rect x="1480" y="{y+18}" width="44" height="26" rx="13" fill="{GREEN_B}"/><text x="1502" y="{y+36}" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="{GREEN_H}">{n}</text>')
-        cx = 1168
-        for s in subs:
-            ch, w = chip(cx, y+58, s, GREEN_B, "#2c6b4f", fs=12)
-            parts.append(ch)
-            cx += w + 8
-        parts.append("</g>")
-        y += 112
-    parts.append(f'<g><rect x="40" y="810" width="1520" height="150" rx="18" fill="{TEAL_H}"/>')
-    parts.append(f'<text x="70" y="850" class="serif" font-size="24" font-weight="700" fill="#ffffff">Reliability across every stage</text>')
-    rel = [("shield", "Valid & effective scenarios"), ("eye", "Evidence-grounded assessment"), ("link", "Traceable tests across levels"), ("scale", "Reproducible comparison")]
-    x = 70
-    for ic, label in rel:
-        parts.append(f'{icon(ic, x+16, 905, 26, "#a9d8cb")}')
-        parts.append(f'<text x="{x+42}" y="912" class="sans" font-size="16" font-weight="600" fill="#e4f0ec">{label}</text>')
-        x += 380
-    parts.append("</g>")
-    parts.append(f'<text x="40" y="992" class="sans" font-size="12" fill="{INK}" opacity="0.55">Counts are distinct studies per family from the curated classification tables.</text>')
+    ads = webp_data("domain-ads.png", (320, 640))
+    rob = webp_data("domain-robotics.png", (320, 640))
+    parts = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="t d"><title id="t">Large-model testing architecture</title><desc id="d">Inputs feed nested large-model families (multimodal, vision-language, language, diffusion, world) that drive the testing workflow and produce testing evidence, supported by shared datasets and simulators.</desc>{DEFS}',
+             '<rect width="1600" height="1000" fill="#f7f9fb"/>',
+             f'<text x="40" y="52" class="serif ink" font-size="32" font-weight="700">Large-Model Testing of Unmanned Autonomous Systems</text>',
+             f'<text x="40" y="86" class="sans" font-size="15" fill="{INK}" opacity="0.65">Inputs → nested model families → testing evidence, on shared datasets &amp; simulators.</text>']
+
+    # Left gray column: inputs + outputs
+    parts.append(f'<g filter="url(#sh)"><rect x="40" y="120" width="180" height="430" rx="16" fill="{GRAY_B}"/></g>')
+    parts.append(f'<text x="60" y="158" class="serif ink" font-size="22" font-weight="700">Inputs</text>')
+    y = 186
+    for ic, label in [("doc", "Requirements"), ("list", "Logs"), ("sensor", "Sensor"), ("video", "Video"), ("map", "Map"), ("code", "Code / action")]:
+        parts.append(side_row(60, y, ic, label, fs=14))
+        y += 58
+    parts.append(f'<g filter="url(#sh)"><rect x="40" y="570" width="180" height="310" rx="16" fill="{GRAY_B}"/></g>')
+    parts.append(f'<text x="60" y="608" class="serif ink" font-size="22" font-weight="700">Outputs</text>')
+    y = 636
+    for ic, label in [("generate", "Scenario programs"), ("check", "Test oracles"), ("diagnose", "Fault reports"), ("repair", "Repairs"), ("scale", "Evaluation")]:
+        parts.append(side_row(60, y, ic, label, fs=13))
+        y += 48
+
+    # Center cream panel: nested model families
+    parts.append(f'<g filter="url(#sh)"><rect x="260" y="120" width="820" height="760" rx="18" fill="{CREAM}"/></g>')
+    parts.append(f'<text x="670" y="164" text-anchor="middle" class="serif ink" font-size="26" font-weight="700">Large Models for Testing</text>')
+    parts.append(f'<rect x="280" y="190" width="780" height="86" rx="12" fill="#eceae4"/>')
+    parts.append(f'<text x="670" y="216" text-anchor="middle" class="serif ink" font-size="18" font-weight="700">Testing Workflow</text>')
+    tx = 300
+    for ic, label in [("generate", "Generation"), ("execute", "Execution"), ("diagnose", "Diagnosis"), ("repair", "Repair"), ("check", "Oracle")]:
+        parts.append(f'{icon(ic, tx+12, 250, 22, "#a05f14")}')
+        parts.append(f'<text x="{tx+30}" y="256" class="serif ink" font-size="15" font-weight="700">{label}</text>')
+        tx += 152
+
+    # Multimodal -> Vision-Language -> Language nesting
+    parts.append(f'<rect x="280" y="300" width="380" height="560" rx="14" fill="{MLLM_B}"/>')
+    parts.append(f'<text x="470" y="336" text-anchor="middle" class="serif ink" font-size="20" font-weight="700">Multimodal LLMs</text>')
+    for i, ic in enumerate(["doc", "sensor", "video", "map", "code"]):
+        parts.append(icon(ic, 320 + i * 70, 372, 22, "#b06a1f"))
+    parts.append(f'<rect x="300" y="400" width="340" height="200" rx="12" fill="{VLM_B}"/>')
+    parts.append(f'<text x="470" y="432" text-anchor="middle" class="serif ink" font-size="18" font-weight="700">Vision-Language Models</text>')
+    for i, ic in enumerate(["doc", "sensor"]):
+        parts.append(icon(ic, 430 + i * 80, 468, 22, "#b06a1f"))
+    parts.append(f'<rect x="320" y="490" width="300" height="92" rx="10" fill="{LLM_B}"/>')
+    parts.append(f'<text x="470" y="516" text-anchor="middle" class="serif ink" font-size="16" font-weight="700">Large Language Models</text>')
+    parts.append(icon("doc", 470, 540, 20, "#b06a1f"))
+    parts.append(f'<rect x="410" y="552" width="120" height="26" rx="8" fill="#ffffff"/><text x="470" y="570" text-anchor="middle" class="serif ink" font-size="14" font-weight="700">Transformer</text>')
+    parts.append(f'<rect x="300" y="620" width="340" height="220" rx="12" fill="#ffffff"/>')
+    parts.append(f'<text x="470" y="650" text-anchor="middle" class="serif ink" font-size="16" font-weight="700">Adaptation &amp; support</text>')
+    ay = 672
+    for ic, label in [("prompt", "Prompt engineering"), ("rag", "Retrieval (RAG)"), ("ma", "Multi-agent collaboration")]:
+        parts.append(f'{icon(ic, 330, ay+10, 22, "#b06a1f")}')
+        parts.append(f'<text x="356" y="{ay+16}" class="serif ink" font-size="14" font-weight="700">{label}</text>')
+        ay += 52
+
+    # Diffusion models
+    parts.append(f'<rect x="680" y="300" width="190" height="560" rx="14" fill="{BLUE_B}"/>')
+    parts.append(f'<text x="775" y="336" text-anchor="middle" class="serif ink" font-size="18" font-weight="700">Diffusion Models</text>')
+    for i, ic in enumerate(["doc", "sensor", "video", "map"]):
+        parts.append(icon(ic, 705 + i * 47, 372, 18, BLUE_H))
+    parts.append(photo(ads, 695, 400, 160, 300, 12, "clip-dm"))
+    parts.append(f'<rect x="695" y="720" width="160" height="120" rx="12" fill="#ffffff"/>')
+    for i, label in enumerate(["Text → scene", "Video rollout"]):
+        ch, w = chip(775 - (len(label) * 12 * 0.62 + 24) / 2, 740 + i * 44, label, BLUE_B, "#1f5f8b", fs=12)
+        parts.append(ch)
+
+    # World models
+    parts.append(f'<rect x="890" y="300" width="170" height="560" rx="14" fill="{WM_B}"/>')
+    parts.append(f'<text x="975" y="336" text-anchor="middle" class="serif ink" font-size="18" font-weight="700">World Models</text>')
+    for i, ic in enumerate(["doc", "sensor", "video", "globe"]):
+        parts.append(icon(ic, 915 + i * 40, 372, 16, BLUE_H))
+    parts.append(f'<rect x="905" y="400" width="140" height="70" rx="10" fill="none" stroke="{BLUE_H}" stroke-width="2" stroke-dasharray="6 5"/>')
+    parts.append(f'<text x="975" y="428" text-anchor="middle" class="serif ink" font-size="14" font-weight="700">Diffusion OR</text>')
+    parts.append(f'<text x="975" y="452" text-anchor="middle" class="serif ink" font-size="14" font-weight="700">Transformer</text>')
+    parts.append(photo(rob, 905, 490, 140, 210, 12, "clip-wm"))
+    parts.append(f'<rect x="905" y="720" width="140" height="120" rx="12" fill="#ffffff"/>')
+    for i, label in enumerate(["Prediction", "Rollout"]):
+        ch, w = chip(975 - (len(label) * 12 * 0.62 + 24) / 2, 740 + i * 44, label, WM_B, "#1f5f8b", fs=12)
+        parts.append(ch)
+
+    # Right column: datasets & simulators + reliability
+    parts.append(f'<g filter="url(#sh)"><rect x="1120" y="120" width="440" height="300" rx="16" fill="{GRAY_B}"/></g>')
+    parts.append(f'<text x="1140" y="158" class="serif ink" font-size="22" font-weight="700">Datasets &amp; Simulators</text>')
+    marks = [("CARLA", "#1f6feb"), ("SUMO", "#2da44e"), ("AirSim", "#0969da"), ("Gazebo", "#e8923a"),
+             ("nuScenes", "#0f766e"), ("Waymo", "#3d8fc4"), ("highD", "#57606a"), ("MetaDrive", "#7c5cbf")]
+    for i, (name, color) in enumerate(marks):
+        mx = 1150 + (i % 2) * 200
+        my = 200 + (i // 2) * 52
+        parts.append(f'<text x="{mx}" y="{my}" class="sans" font-size="17" font-weight="800" fill="{color}">{name}</text>')
+    parts.append(f'<g filter="url(#sh)"><rect x="1120" y="440" width="440" height="440" rx="16" fill="{GREEN_B}"/></g>')
+    parts.append(f'<text x="1140" y="478" class="serif ink" font-size="22" font-weight="700">Evidence &amp; Reliability</text>')
+    y = 510
+    for ic, label, sub in [("shield", "Valid scenarios", "programs & constraints checked"),
+                           ("eye", "Grounded assessment", "judgments linked to evidence"),
+                           ("link", "Traceable tests", "requirement-to-check links"),
+                           ("scale", "Reproducible comparison", "matched scenarios & budgets")]:
+        parts.append(f'{icon(ic, 1156, y+16, 26, GREEN_H)}')
+        parts.append(f'<text x="1186" y="{y+12}" class="serif ink" font-size="17" font-weight="700">{label}</text>')
+        parts.append(f'<text x="1186" y="{y+36}" class="sans" font-size="13" fill="{INK}" opacity="0.7">{sub}</text>')
+        y += 92
+
+    parts.append(small_arrow(222, 500))
+    parts.append(small_arrow(1082, 500))
+    parts.append(f'<text x="40" y="960" class="sans" font-size="12" fill="{INK}" opacity="0.55">Family nesting follows the survey model taxonomy; per-family study counts appear in the taxonomy figure. Platforms are community resources.</text>')
     parts.append("</svg>")
     return "".join(parts)
 
@@ -294,10 +360,55 @@ def research_agenda():
     return "".join(parts)
 
 
+def fm_timeline():
+    lanes = [
+        ("World Models", WM_B, BLUE_H, 80, [
+            (2018, "World Models", True), (2023, "GAIA-1", False), (2024, "DriveDreamer-2", False), (2025, "Cosmos", False)]),
+        ("Diffusion Models", BLUE_B, BLUE_H, 200, [
+            (2020, "DDPM", False), (2022, "Stable Diffusion", False), (2023, "DALL-E 3", False), (2024, "Sora", False), (2025, "Video WMs", False)]),
+        ("Multimodal LLMs", MLLM_B, "#b06a1f", 320, [
+            (2023, "GPT-4V", False), (2024, "Gemini 1.5", False), (2025, "GPT-4o / omni", False)]),
+        ("Vision-Language Models", VLM_B, "#b06a1f", 440, [
+            (2021, "CLIP", False), (2022, "Flamingo", False), (2023, "LLaVA", False), (2024, "GPT-4V", False), (2025, "Qwen2.5-VL", False)]),
+        ("Large Language Models", LLM_B, "#b06a1f", 560, [
+            (2017, "Transformer", True), (2018, "BERT / GPT", False), (2020, "GPT-3", False), (2022, "ChatGPT", False), (2023, "GPT-4", False), (2024, "o1", False), (2025, "DeepSeek-R1", False)]),
+    ]
+    def xpos(year):
+        return 140 + (year - 2017) * (1380 / 8.0)
+    parts = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 780" role="img" aria-labelledby="t d"><title id="t">Timeline of the development of foundation models</title><desc id="d">Swimlane timeline from 2017 to 2025 for language, vision-language, multimodal, diffusion and world models, with conceptual milestones highlighted.</desc>{DEFS}',
+             '<rect width="1600" height="780" fill="#f7f9fb"/>',
+             f'<text x="80" y="44" class="serif ink" font-size="30" font-weight="700">Timeline of the Development of Foundation Models</text>',
+             f'<text x="80" y="70" class="sans" font-size="14" fill="{INK}" opacity="0.65">Highlighted entries mark key conceptual milestones; lanes stack language → vision-language → multimodal, with diffusion and world models in parallel.</text>']
+    for label, body, color, y, entries in lanes:
+        parts.append(f'<rect x="80" y="{y}" width="1480" height="112" rx="12" fill="{body}"/>')
+        parts.append(f'<text x="96" y="{y+26}" class="serif ink" font-size="15" font-weight="700">{label}</text>')
+        for year, name, origin in entries:
+            x = xpos(year)
+            cy = y + 56
+            anchor = "end" if year >= 2024 else "start"
+            tx = x + 8 if anchor == "end" else x - 8
+            if origin:
+                w = len(name) * 7.6 + 16
+                rx = tx - w if anchor == "end" else tx
+                parts.append(f'<rect x="{rx}" y="{cy+10}" width="{w}" height="24" rx="6" fill="#ffe45c"/>')
+            parts.append(f'<circle cx="{x}" cy="{cy-14}" r="6" fill="{color}"/>')
+            parts.append(f'<text x="{tx}" y="{cy+27}" text-anchor="{anchor}" class="serif ink" font-size="13" font-weight="700">{name}</text>')
+            parts.append(f'<text x="{tx}" y="{cy+45}" text-anchor="{anchor}" class="sans" font-size="11" fill="{INK}" opacity="0.6">{year}</text>')
+    parts.append(f'<path d="M120 720 H1520" stroke="#9aa4ad" stroke-width="6"/>')
+    parts.append(f'<path d="M1520 708 l26 12 l-26 12 Z" fill="#9aa4ad"/>')
+    for year in range(2017, 2026):
+        x = xpos(year)
+        parts.append(f'<path d="M{x} 706 l-12 20 h24 Z" fill="#9aa4ad"/>')
+        parts.append(f'<text x="{x}" y="756" text-anchor="middle" class="serif ink" font-size="18" font-weight="700">{year}</text>')
+    parts.append("</svg>")
+    return "".join(parts)
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     PUBLIC.mkdir(parents=True, exist_ok=True)
-    for name, content in (("survey-overview.svg", survey_overview()), ("taxonomy.svg", taxonomy()), ("research-agenda.svg", research_agenda())):
+    for name, content in (("survey-overview.svg", survey_overview()), ("taxonomy.svg", taxonomy()),
+                          ("research-agenda.svg", research_agenda()), ("fm-timeline.svg", fm_timeline())):
         content = re.sub(r"&(?!amp;|lt;|gt;|quot;|apos;|#)", "&amp;", content)
         path = OUT / name
         path.write_text(content, encoding="utf-8")
