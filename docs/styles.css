@@ -187,6 +187,7 @@ h1 em { color: var(--accent); font-weight: 500; }
 .paper-title-button strong { display: block; color: var(--ink); font-size: 15px; line-height: 1.42; letter-spacing: -.008em; }
 .paper-title-button:hover strong { color: var(--accent); }
 .paper-byline { display: block; margin-top: 7px; color: var(--ink-3); font-size: 11px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.paper-meta { display: block; margin-top: 4px; color: var(--ink-2); font-size: 11px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .paper-domain { display: inline-flex; align-items: center; gap: 7px; color: var(--ink-2); font-size: 12px; }
 .domain-marker { width: 7px; height: 7px; flex: 0 0 auto; border-radius: 2px; background: var(--domain-color, var(--ink-3)); }
 .paper-rqs { display: flex; flex-wrap: wrap; gap: 5px; }

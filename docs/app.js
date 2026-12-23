@@ -350,9 +350,14 @@
   function paperRow(paper) {
     const authors = paper.authors || [];
     const authorText = authors.length > 2 ? `${authors[0]} et al.` : authors.join(' & ') || 'Authors not recorded';
-    const citationText = paper.citation_count != null ? ` · ${paper.citation_count} citations` : '';
+    const metaBits = [];
+    if (paper.citation_count != null) metaBits.push(`📈 ${paper.citation_count} citations`);
+    const modelText = (paper.models || []).map(m => m.name).join(', ') || (paper.model_families || []).join(', ');
+    if (modelText) metaBits.push(`🧠 ${modelText}`);
+    if (paper.hardware) metaBits.push(`💻 ${paper.hardware}`);
+    const metaLine = metaBits.length ? `<span class="paper-meta">${escapeHtml(metaBits.join('  ·  '))}</span>` : '';
     return `<article class="paper-row">
-      <div><button class="paper-title-button" data-paper-id="${escapeAttr(paper.id)}" aria-label="Open details for ${escapeAttr(paper.title)}"><strong>${escapeHtml(paper.title)}</strong></button><span class="paper-byline">${escapeHtml(authorText)} · ${escapeHtml(paper.venue_short)} · ${paper.year}${citationText}</span></div>
+      <div><button class="paper-title-button" data-paper-id="${escapeAttr(paper.id)}" aria-label="Open details for ${escapeAttr(paper.title)}"><strong>${escapeHtml(paper.title)}</strong></button><span class="paper-byline">${escapeHtml(authorText)} · ${escapeHtml(paper.venue_short)} · ${paper.year}</span>${metaLine}</div>
       <span class="paper-domain"><span class="domain-emoji" aria-hidden="true">${DOMAIN_EMOJI[paper.domain] || '🔀'}</span><span class="domain-marker" style="--domain-color:${DOMAIN_COLORS[paper.domain] || '#73827f'}"></span>${escapeHtml(shortDomain(paper.domain))}</span>
       <span class="paper-rqs">${paper.rqs.map(rq => `<span class="rq-tag">${rq}</span>`).join('')}</span>
       <button class="paper-open" data-paper-id="${escapeAttr(paper.id)}" aria-label="View ${escapeAttr(paper.id)} details"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
