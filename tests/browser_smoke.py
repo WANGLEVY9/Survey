@@ -52,6 +52,7 @@ def run():
         assert page.locator("#paper-dialog").evaluate("dialog => dialog.open")
         assert_text(page.locator("#dialog-title"), "ChatScene")
         assert_text(page.locator("#dialog-content"), "Curated classification paths")
+        assert_text(page.locator("#dialog-content"), "Models & citation impact")
         page.screenshot(path=str(OUT / "survey-paper-dialog.png"), full_page=False)
         page.locator("#dialog-close").click()
         assert not page.locator("#paper-dialog").evaluate("dialog => dialog.open")
@@ -79,6 +80,10 @@ def run():
         report["filtered_export_rows"] = len(exported_lines) - 1
 
         page.locator("#reset-filters").click()
+        page.locator("#sort-filter").select_option("citations")
+        page.wait_for_timeout(150)
+        assert page.locator("#paper-list .paper-row").count() == 12
+        page.locator("#sort-filter").select_option("year-desc")
         page.locator("#pagination [data-page='2']").first.click()
         assert_text(page.locator("#results-count"), "page 2")
         page.locator("#theme-toggle").click()

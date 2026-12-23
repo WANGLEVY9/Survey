@@ -66,6 +66,12 @@ def main():
             require(bool(paper.get("arxiv")), f"{label}: arXiv URL is missing its normalized identifier", errors)
         require(isinstance(paper.get("authors"), list), f"{label}: authors must be a list", errors)
         require(paper.get("record_status") == "classified", f"{label}: invalid record status", errors)
+        if paper.get("citation_count") is not None:
+            require(isinstance(paper["citation_count"], int) and paper["citation_count"] >= 0, f"{label}: invalid citation count", errors)
+        require(isinstance(paper.get("models", []), list), f"{label}: models must be a list", errors)
+        require(isinstance(paper.get("model_families", []), list), f"{label}: model_families must be a list", errors)
+        require(valid_url(paper.get("code_url", "")), f"{label}: invalid code URL", errors)
+        require(valid_url(paper.get("project_url", "")), f"{label}: invalid project URL", errors)
 
     assignment_ids = [item.get("id") for item in assignments]
     require(len(assignment_ids) == len(set(assignment_ids)), "Duplicate assignment IDs", errors)

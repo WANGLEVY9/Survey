@@ -193,7 +193,7 @@
       rq: new Set(['all', 'RQ1', 'RQ2', 'RQ3']),
       year: new Set(['all', ...[...el['year-filter'].options].map(option => option.value)]),
       family: new Set(['all', ...[...el['family-filter'].options].map(option => option.value)]),
-      sort: new Set(['year-desc', 'year-asc', 'title', 'citation']),
+      sort: new Set(['year-desc', 'year-asc', 'title', 'citation', 'citations']),
     };
     ['domain', 'rq', 'year', 'family', 'sort'].forEach(key => {
       const value = params.get(key);
@@ -301,6 +301,7 @@
       if (tokens.length) {
         const haystack = normalize([
           paper.title, paper.venue, paper.venue_short, paper.doi, paper.arxiv, paper.citation_key,
+          paper.abstract || '', ...(paper.model_families || []), ...(paper.models || []).map(model => model.name),
           ...(paper.authors || []), ...assignments.map(item => `${item.table_title} ${item.category}`),
         ].join(' '));
         if (!tokens.every(token => haystack.includes(token))) return false;
@@ -310,6 +311,7 @@
     return result.sort((a, b) => {
       if (state.sort === 'title') return a.title.localeCompare(b.title);
       if (state.sort === 'citation') return (a.citation_number ?? Infinity) - (b.citation_number ?? Infinity) || a.title.localeCompare(b.title);
+      if (state.sort === 'citations') return (b.citation_count ?? -1) - (a.citation_count ?? -1) || a.title.localeCompare(b.title);
       const direction = state.sort === 'year-asc' ? 1 : -1;
       return direction * (a.year - b.year) || a.title.localeCompare(b.title);
     });
@@ -318,8 +320,9 @@
   function paperRow(paper) {
     const authors = paper.authors || [];
     const authorText = authors.length > 2 ? `${authors[0]} et al.` : authors.join(' & ') || 'Authors not recorded';
+    const citationText = paper.citation_count != null ? ` · ${paper.citation_count} citations` : '';
     return `<article class="paper-row">
-      <div><button class="paper-title-button" data-paper-id="${escapeAttr(paper.id)}" aria-label="Open details for ${escapeAttr(paper.title)}"><strong>${escapeHtml(paper.title)}</strong></button><span class="paper-byline">${escapeHtml(authorText)} · ${escapeHtml(paper.venue_short)} · ${paper.year}</span></div>
+      <div><button class="paper-title-button" data-paper-id="${escapeAttr(paper.id)}" aria-label="Open details for ${escapeAttr(paper.title)}"><strong>${escapeHtml(paper.title)}</strong></button><span class="paper-byline">${escapeHtml(authorText)} · ${escapeHtml(paper.venue_short)} · ${paper.year}${citationText}</span></div>
       <span class="paper-domain"><span class="domain-marker" style="--domain-color:${DOMAIN_COLORS[paper.domain] || '#73827f'}"></span>${escapeHtml(shortDomain(paper.domain))}</span>
       <span class="paper-rqs">${paper.rqs.map(rq => `<span class="rq-tag">${rq}</span>`).join('')}</span>
       <button class="paper-open" data-paper-id="${escapeAttr(paper.id)}" aria-label="View ${escapeAttr(paper.id)} details"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
@@ -366,10 +369,18 @@
       return `<div class="assignment-group"><strong>${escapeHtml(group.rq)} · ${escapeHtml(group.title)}</strong><ul>${items.map(item => `<li><span class="assignment-domain">${escapeHtml(item.domain)}</span> · ${escapeHtml(item.category_path.join(' → '))}</li>`).join('')}</ul></div>`;
     }).join('');
     const doiLink = paper.doi ? `<a href="${safeUrl(`https://doi.org/${paper.doi}`)}" target="_blank" rel="noopener noreferrer">${escapeHtml(paper.doi)}</a>` : 'Not recorded';
+    const modelNames = (paper.models || []).map(model => model.name);
+    const modelFamilies = paper.model_families || [];
+    const modelText = modelNames.length ? modelNames.join(', ') : (modelFamilies.length ? modelFamilies.join(', ') : 'Not recorded');
+    const modelNote = modelNames.length ? 'Model names are title/abstract mentions, not a verified list of used models.' : (modelFamilies.length ? 'Model families are inferred from title/abstract or reference mapping.' : '');
+    const abstractHtml = paper.abstract ? `<section class="dialog-section"><h3>Abstract</h3><p class="dialog-abstract">${escapeHtml(paper.abstract)}</p><p class="source-note">Source: ${escapeHtml(paper.abstract_source || 'public metadata')}.</p></section>` : '';
+    const citationText = paper.citation_count != null ? `${paper.citation_count} (${escapeHtml(paper.citation_source || 'public metadata')}, checked ${escapeHtml(paper.citation_checked_at || 'unrecorded')})` : 'Not recorded';
     el['dialog-content'].innerHTML = `<h2 class="dialog-title" id="dialog-title">${escapeHtml(paper.title)}</h2>
       <p class="dialog-authors">${escapeHtml((paper.authors || []).join(', ') || 'Authors not recorded')}</p>
-      <div class="dialog-meta"><span>${paper.year}</span><span>${escapeHtml(paper.venue_short)}</span><span>${escapeHtml(shortDomain(paper.domain))}</span>${paper.rqs.map(rq => `<span>${rq}</span>`).join('')}</div>
-      <div class="dialog-actions"><a class="primary-button" href="${safeUrl(paper.url)}" target="_blank" rel="noopener noreferrer">Open article</a>${paper.pdf_url ? `<a class="secondary-button" href="${safeUrl(paper.pdf_url)}" target="_blank" rel="noopener noreferrer">Open PDF</a>` : ''}<button class="secondary-button" data-copy-key="${escapeAttr(paper.citation_key)}">Copy citation key</button></div>
+      <div class="dialog-meta"><span>${escapeHtml(paper.publication_date || paper.year)}</span><span>${escapeHtml(paper.venue_short)}</span><span>${escapeHtml(shortDomain(paper.domain))}</span>${paper.rqs.map(rq => `<span>${rq}</span>`).join('')}</div>
+      <div class="dialog-actions"><a class="primary-button" href="${safeUrl(paper.url)}" target="_blank" rel="noopener noreferrer">Open article</a>${paper.pdf_url ? `<a class="secondary-button" href="${safeUrl(paper.pdf_url)}" target="_blank" rel="noopener noreferrer">Open PDF</a>` : ''}${paper.code_url ? `<a class="secondary-button" href="${safeUrl(paper.code_url)}" target="_blank" rel="noopener noreferrer">Code</a>` : ''}${paper.project_url ? `<a class="secondary-button" href="${safeUrl(paper.project_url)}" target="_blank" rel="noopener noreferrer">Project</a>` : ''}<button class="secondary-button" data-copy-key="${escapeAttr(paper.citation_key)}">Copy citation key</button></div>
+      ${abstractHtml}
+      <section class="dialog-section"><h3>Models & citation impact</h3><dl class="identifier-list"><div><dt>Models / family</dt><dd>${escapeHtml(modelText)}</dd></div><div><dt>Citations</dt><dd>${citationText}</dd></div>${paper.hardware ? `<div><dt>Hardware</dt><dd>${escapeHtml(paper.hardware)}</dd></div>` : ''}</dl>${modelNote ? `<p class="source-note">${escapeHtml(modelNote)}</p>` : ''}</section>
       <section class="dialog-section"><h3>Curated classification paths</h3>${groupHtml || '<p class="source-note">No classification assignments recorded.</p>'}</section>
       <section class="dialog-section"><h3>Identifiers & provenance</h3><dl class="identifier-list"><div><dt>DOI</dt><dd>${doiLink}</dd></div><div><dt>arXiv</dt><dd>${paper.arxiv ? `<a href="${safeUrl(`https://arxiv.org/abs/${paper.arxiv}`)}" target="_blank" rel="noopener noreferrer">${escapeHtml(paper.arxiv)}</a>` : 'Not recorded'}</dd></div><div><dt>Citation number</dt><dd>${paper.citation_number ?? 'Not recorded'}</dd></div><div><dt>Source lines</dt><dd>${(paper.source_lines || []).join(', ') || 'Not recorded'}</dd></div><div><dt>Access audit</dt><dd>${escapeHtml(paper.access_status || 'Not recorded')}</dd></div>${paper.note ? `<div><dt>Record note</dt><dd>${escapeHtml(paper.note)}</dd></div>` : ''}</dl><p class="source-note">Classification is multi-label. Empty identifiers are intentionally left unrecorded rather than inferred.</p></section>`;
     el['paper-dialog'].showModal();

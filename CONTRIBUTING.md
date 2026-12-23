@@ -30,6 +30,7 @@ Surveys, unrelated security exploits, model-architecture-only papers, and genera
 ```bash
 python -m pip install -r requirements.txt
 python scripts/validate_data.py
+python scripts/compose_figures.py
 python scripts/build.py
 python scripts/make_figures.py
 python -m unittest discover -s tests -v
@@ -47,6 +48,19 @@ For every new or changed assignment, record which part of the paper supports it.
 - distinguish static retrieval from dynamically accumulated memory;
 - distinguish system-, module-, and function-level claims by the actual system under test;
 - report hallucination prevention separately from post-generation detection and mitigation.
+
+## Metadata refresh
+
+To refresh citation counts, dates, abstracts, model mentions, and code/project links:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/TUM-AVS/FM-AD-Survey/main/README.md -o /tmp/FM-AD-Survey-README.md
+python scripts/enrich_metadata.py
+python scripts/build.py
+python scripts/make_figures.py
+```
+
+Review `data/enrichment_report.json`. Enrichment must not alter curated classifications. If a model name or code link is wrong, correct the canonical record and explain the evidence in the pull request.
 
 ## Automated discovery
 

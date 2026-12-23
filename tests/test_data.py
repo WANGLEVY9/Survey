@@ -63,6 +63,13 @@ class CatalogRegressionTests(unittest.TestCase):
         self.assertEqual(len(browser["assignments"]), len(self.assignments))
         self.assertEqual(browser["summary"], make_summary(self.paper_document, self.assignments))
 
+    def test_catalog_and_readme_contain_every_paper_row(self):
+        catalog = (ROOT / "CATALOG.md").read_text(encoding="utf-8")
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        self.assertEqual(sum(line.startswith("| [") for line in catalog.splitlines()), len(self.papers))
+        generated = readme.split("<!-- BEGIN GENERATED CATALOG -->", 1)[1].split("<!-- END GENERATED CATALOG -->", 1)[0]
+        self.assertEqual(sum(line.startswith("| [") for line in generated.splitlines()), len(self.papers))
+
     def test_candidates_cannot_be_auto_accepted(self):
         document = json.loads((DATA / "candidates.json").read_text(encoding="utf-8"))
         for candidate in document["candidates"]:

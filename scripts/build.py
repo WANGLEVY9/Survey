@@ -50,7 +50,7 @@ VENUE_PATTERNS = [
 
 
 def short_venue(paper):
-    venue = paper["venue"]
+    venue = paper["venue"] or paper.get("s2_venue", "")
     if not venue or venue == "CoRR":
         return "arXiv" if paper["arxiv"] or venue == "CoRR" else "Venue not recorded"
     for pattern, label in VENUE_PATTERNS:
@@ -97,6 +97,11 @@ def make_summary(paper_document, assignments):
         "with_doi": sum(bool(paper["doi"]) for paper in papers),
         "with_arxiv": sum(bool(paper["arxiv"]) for paper in papers),
         "verified_pdf": sum(paper["access_status"] == "已验证 PDF" for paper in papers),
+        "with_citation_count": sum(paper.get("citation_count") is not None for paper in papers),
+        "with_abstract": sum(bool(paper.get("abstract")) for paper in papers),
+        "with_models": sum(bool(paper.get("models") or paper.get("model_families")) for paper in papers),
+        "with_code_or_project": sum(bool(paper.get("code_url") or paper.get("project_url")) for paper in papers),
+        "metadata_enriched_at": provenance.get("metadata_enriched_at", ""),
         "manuscript_reported_total": provenance["manuscript_reported_total"],
         "snapshot": provenance["manuscript_snapshot"],
         "source_commit": provenance["manuscript_commit"],
@@ -106,7 +111,7 @@ def make_summary(paper_document, assignments):
 
 def write_csv(papers, assignments):
     with (DATA / "papers.csv").open("w", encoding="utf-8-sig", newline="") as handle:
-        fields = ["id", "title", "year", "domain", "domains", "venue", "authors", "doi", "arxiv", "url", "pdf_url", "rqs", "citation_key", "citation_number", "access_status"]
+        fields = ["id", "title", "year", "publication_date", "domain", "domains", "venue", "authors", "doi", "arxiv", "url", "pdf_url", "code_url", "project_url", "hardware", "model_families", "models", "citation_count", "citation_source", "citation_checked_at", "rqs", "citation_key", "citation_number", "access_status", "s2_paper_id", "s2_match_status"]
         writer = csv.DictWriter(handle, fieldnames=fields, lineterminator="\n")
         writer.writeheader()
         for paper in papers:
@@ -114,6 +119,7 @@ def write_csv(papers, assignments):
                 "id": paper["id"],
                 "title": paper["title"],
                 "year": paper["year"],
+                "publication_date": paper.get("publication_date", ""),
                 "domain": paper["domain"],
                 "domains": "; ".join(paper["domains"]),
                 "venue": paper["venue"],
@@ -122,10 +128,20 @@ def write_csv(papers, assignments):
                 "arxiv": paper["arxiv"],
                 "url": paper["url"],
                 "pdf_url": paper["pdf_url"],
+                "code_url": paper.get("code_url", ""),
+                "project_url": paper.get("project_url", ""),
+                "hardware": paper.get("hardware", ""),
+                "model_families": "; ".join(paper.get("model_families", [])),
+                "models": "; ".join(model["name"] for model in paper.get("models", [])),
+                "citation_count": paper.get("citation_count"),
+                "citation_source": paper.get("citation_source", ""),
+                "citation_checked_at": paper.get("citation_checked_at", ""),
                 "rqs": "; ".join(paper["rqs"]),
                 "citation_key": paper["citation_key"],
                 "citation_number": paper["citation_number"],
                 "access_status": paper["access_status"],
+                "s2_paper_id": paper.get("s2_paper_id", ""),
+                "s2_match_status": paper.get("s2_match_status", ""),
             })
     with (DATA / "assignments.csv").open("w", encoding="utf-8-sig", newline="") as handle:
         fields = ["id", "paper_id", "rq", "table", "table_title", "category", "domain", "description", "citation_key", "source_line"]
@@ -176,6 +192,48 @@ def paper_families(paper_id, assignments):
     }
 
 
+def date_display(paper):
+    return paper.get("publication_date") or str(paper["year"])
+
+
+def model_display(paper):
+    names = [model["name"] for model in paper.get("models", [])]
+    if names:
+        return ", ".join(names)
+    families = paper.get("model_families", [])
+    return ", ".join(families) if families else "—"
+
+
+def code_display(paper):
+    links = []
+    if paper.get("code_url"):
+        links.append("[Code]({})".format(paper["code_url"]))
+    if paper.get("project_url"):
+        links.append("[Project]({})".format(paper["project_url"]))
+    return " · ".join(links) if links else "—"
+
+
+def rq_display(paper, assignments):
+    families = paper_families(paper["id"], assignments)
+    parts = []
+    for rq in ("RQ1", "RQ2", "RQ3"):
+        if families[rq]:
+            parts.append("{}: {}".format(rq, "; ".join(families[rq])))
+    return "<br>".join(parts) if parts else "—"
+
+
+def catalog_table(group, assignments):
+    lines = ["| Paper | Date | Venue | Domain | RQ families | Models / family | Code / Project | Citations |", "|:---|:---|:---|:---|:---|:---|:---|---:|"]
+    for paper in group:
+        title = "[{}]({})".format(md(paper["title"]), paper["url"])
+        citations = paper.get("citation_count")
+        citations = str(citations) if citations is not None else "—"
+        lines.append("| {} | {} | {} | {} | {} | {} | {} | {} |".format(
+            title, date_display(paper), md(short_venue(paper)), md(paper["domain"]),
+            md(rq_display(paper, assignments)), md(model_display(paper)), md(code_display(paper)), citations))
+    return lines
+
+
 def write_catalog(paper_document, assignments, summary):
     papers = sorted(paper_document["papers"], key=lambda paper: (paper["domain"], -paper["year"], paper["title"].lower()))
     lines = [
@@ -185,6 +243,8 @@ def write_catalog(paper_document, assignments, summary):
         "",
         "**{} studies · {} classification assignments · snapshot {}**".format(summary["studies"], summary["assignments"], summary["snapshot"]),
         "",
+        "Citation counts are Semantic Scholar snapshots checked on {}. Model names are title/abstract mentions unless explicitly reviewed; model families may be inferred. Code/project links are included only when recorded or verified.".format(summary.get("metadata_enriched_at") or "an unrecorded date"),
+        "",
         "The catalog follows the ten RQ classification tables. A paper may have multiple labels. The current manuscript reports 131 included studies in §3.2, while the table-level source contains 135 unique studies; see [Data provenance](DATA.md).",
         "",
         "Use the [interactive explorer](https://wanglevy9.github.io/Survey/) for metadata search, combined filters, detailed category paths, and source links.",
@@ -192,14 +252,8 @@ def write_catalog(paper_document, assignments, summary):
     ]
     for domain in ("ADS", "UAV", "Robotics", "Cross-domain"):
         group = [paper for paper in papers if paper["domain"] == domain]
-        lines.extend(["## {} ({})".format(DOMAIN_LABELS[domain], len(group)), "", "| Paper | Year | Venue | RQ1 | RQ2 | Reliability |", "|:---|---:|:---|:---|:---|:---|"])
-        for paper in group:
-            families = paper_families(paper["id"], assignments)
-            title = "[{}]({})".format(md(paper["title"]), paper["url"])
-            rq1 = "<br>".join(families["RQ1"]) or "—"
-            rq2 = "<br>".join(families["RQ2"]) or "—"
-            rq3 = "<br>".join(families["RQ3"]) or "—"
-            lines.append("| {} | {} | {} | {} | {} | {} |".format(title, paper["year"], md(short_venue(paper)), md(rq1), md(rq2), md(rq3)))
+        lines.extend(["## {} ({})".format(DOMAIN_LABELS[domain], len(group)), ""])
+        lines.extend(catalog_table(group, assignments))
         lines.append("")
     (ROOT / "CATALOG.md").write_text("\n".join(lines), encoding="utf-8")
 
@@ -231,6 +285,8 @@ def sync_public_assets():
             shutil.copy2(source, public_figures / source.name)
     for filename in ("papers.json", "papers.csv", "assignments.csv", "papers.bib", "summary.json"):
         shutil.copy2(DATA / filename, DOCS_DATA / filename)
+    if (DATA / "enrichment_report.json").exists():
+        shutil.copy2(DATA / "enrichment_report.json", DOCS_DATA / "enrichment_report.json")
 
 
 def update_readme(papers, summary):
@@ -249,11 +305,32 @@ def update_readme(papers, summary):
             domains.get("ADS", 0), domains.get("UAV", 0), domains.get("Robotics", 0), domains.get("Cross-domain", 0)),
         "| Publication span | **{}–{}** |".format(min(years), max(years)),
         "| Records with DOI / arXiv identifier | **{} / {}** |".format(summary["with_doi"], summary["with_arxiv"]),
-        "| Snapshot | **{}** |".format(summary["snapshot"]),
+        "| Records with citation count / abstract | **{} / {}** |".format(summary["with_citation_count"], summary["with_abstract"]),
+        "| Records with model info / code or project link | **{} / {}** |".format(summary["with_models"], summary["with_code_or_project"]),
+        "| Manuscript snapshot | **{}** |".format(summary["snapshot"]),
+        "| Metadata checked | **{}** |".format(summary.get("metadata_enriched_at") or "—"),
         "<!-- END GENERATED SUMMARY -->",
     ])
     content = readme_path.read_text(encoding="utf-8")
     updated = re.sub(r"<!-- BEGIN GENERATED SUMMARY -->.*?<!-- END GENERATED SUMMARY -->", block, content, flags=re.S)
+    readme_path.write_text(updated, encoding="utf-8")
+
+
+def update_readme_catalog(paper_document, assignments, summary):
+    readme_path = ROOT / "README.md"
+    if not readme_path.exists():
+        return
+    papers = sorted(paper_document["papers"], key=lambda paper: (paper["domain"], -paper["year"], paper["title"].lower()))
+    blocks = ["<!-- BEGIN GENERATED CATALOG -->", "",
+              "Citation counts are Semantic Scholar snapshots checked on {}. Model names are title/abstract mentions unless explicitly reviewed; model families may be inferred. Code/project links are included only when recorded or verified.".format(summary.get("metadata_enriched_at") or "an unrecorded date"), ""]
+    for domain in ("ADS", "UAV", "Robotics", "Cross-domain"):
+        group = [paper for paper in papers if paper["domain"] == domain]
+        blocks.extend(["<details open>", "<summary><strong>{} ({})</strong></summary>".format(DOMAIN_LABELS[domain], len(group)), ""])
+        blocks.extend(catalog_table(group, assignments))
+        blocks.extend(["", "</details>", ""])
+    blocks.append("<!-- END GENERATED CATALOG -->")
+    content = readme_path.read_text(encoding="utf-8")
+    updated = re.sub(r"<!-- BEGIN GENERATED CATALOG -->.*?<!-- END GENERATED CATALOG -->", "\n".join(blocks), content, flags=re.S)
     readme_path.write_text(updated, encoding="utf-8")
 
 
@@ -269,6 +346,7 @@ def main():
     write_browser_data(paper_document, assignment_document, summary)
     sync_public_assets()
     update_readme(papers, summary)
+    update_readme_catalog(paper_document, assignments, summary)
     print("Built exports for {} studies and {} assignments.".format(summary["studies"], summary["assignments"]))
 
 

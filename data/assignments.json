@@ -8,7 +8,8 @@
     "manuscript_reported_total": 131,
     "catalog_total": 135,
     "assignment_total": 444,
-    "reconciliation_note": "Manuscript §3.2 reports 131 studies; the ten classification tables contain 135 unique studies. The repository follows the table-level data and preserves this discrepancy for editorial reconciliation."
+    "reconciliation_note": "Manuscript §3.2 reports 131 studies; the ten classification tables contain 135 unique studies. The repository follows the table-level data and preserves this discrepancy for editorial reconciliation.",
+    "metadata_enriched_at": "2026-12-23"
   },
   "assignments": [
     {

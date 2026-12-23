@@ -92,7 +92,7 @@ def publication_timeline(papers):
     bottom = np.zeros(len(years))
     for domain in DOMAIN_ORDER:
         values = np.array(counts[domain])
-        ax.bar(x, values, 0.62, bottom=bottom, color=DOMAIN_COLORS[domain],
+        ax.bar(x, values, 0.34, bottom=bottom, color=DOMAIN_COLORS[domain],
                label=DOMAIN_LABELS[domain], edgecolor="white", linewidth=0.8, zorder=3)
         bottom += values
     for index, total in enumerate(bottom):
@@ -104,7 +104,7 @@ def publication_timeline(papers):
     ax.set_xlim(-0.65, len(years) - 0.35)
     ax.grid(axis="y", color=GRID, linewidth=0.8, zorder=0)
     ax.set_axisbelow(True)
-    ax.set_title("Research output has expanded rapidly since 2023", loc="left", pad=18)
+    ax.set_title("Research output has expanded rapidly since 2023", loc="left", pad=18, fontfamily="DejaVu Serif", fontsize=20)
     ax.text(0, 1.015, "Annual output by system domain, with cumulative catalog size",
             transform=ax.transAxes, fontsize=11, color=MUTED, va="bottom")
 
@@ -169,11 +169,11 @@ def research_landscape(papers, assignments):
         ax.set_xlabel("Distinct studies (multi-label classification)")
         ax.grid(axis="x", color=GRID, linewidth=0.8, zorder=0)
         ax.set_axisbelow(True)
-        ax.set_title(heading, loc="left", pad=24)
+        ax.set_title(heading, loc="left", pad=24, fontfamily="DejaVu Serif", fontsize=18)
         ax.text(0, 1.015, subtitle, transform=ax.transAxes, fontsize=10.5, color=MUTED, va="bottom")
         ax.tick_params(axis="y", length=0, labelsize=11)
     fig.suptitle("The research landscape at a glance", x=0.065, y=1.02,
-                 ha="left", fontsize=20, fontweight="bold")
+                 ha="left", fontsize=22, fontweight="bold", fontfamily="DejaVu Serif")
     fig.subplots_adjust(wspace=0.55, top=0.80, bottom=0.16)
     source_note(fig, "Bars count distinct studies per family. Annotations also report category assignments; a study may occur in multiple families and subcategories.")
     save(fig, "research-landscape")
@@ -212,7 +212,7 @@ def domain_matrices(assignments):
             for title in titles
         ])
         ax.set_yticks(np.arange(len(domains)), [DOMAIN_LABELS[d] for d in domains])
-        ax.set_title(heading, loc="left", pad=12, fontsize=15)
+        ax.set_title(heading, loc="left", pad=12, fontsize=16, fontfamily="DejaVu Serif")
         ax.tick_params(length=0, labelsize=10.5)
         for spine in ax.spines.values():
             spine.set_visible(False)
@@ -226,12 +226,46 @@ def domain_matrices(assignments):
     save(fig, "domain-rq-matrices")
 
 
+def citation_landscape(papers):
+    ranked = sorted([paper for paper in papers if paper.get("citation_count") is not None],
+                    key=lambda paper: paper["citation_count"], reverse=True)[:15]
+    if not ranked:
+        return
+    fig, ax = plt.subplots(figsize=(13.6, 7.2))
+    labels = []
+    for paper in ranked:
+        title = paper["title"]
+        labels.append(title if len(title) <= 72 else title[:71].rstrip() + "…")
+    values = [paper["citation_count"] for paper in ranked]
+    y = np.arange(len(ranked))[::-1]
+    colors = [DOMAIN_COLORS[paper["domain"]] for paper in ranked]
+    ax.barh(y, values, color=colors, height=0.58, alpha=0.92, zorder=3)
+    for yi, value, paper in zip(y, values, ranked):
+        ax.text(value + max(values) * 0.012, yi, f"{value}  ·  {paper['year']}",
+                va="center", fontsize=10.5, color=INK)
+    ax.set_yticks(y, labels)
+    ax.set_xlim(0, max(values) * 1.22)
+    ax.set_xlabel("Citations (Semantic Scholar snapshot)")
+    ax.grid(axis="x", color=GRID, linewidth=0.8, zorder=0)
+    ax.set_axisbelow(True)
+    ax.tick_params(axis="y", length=0, labelsize=10.5)
+    ax.set_title("The most-cited studies in the curated catalog", loc="left", pad=20,
+                 fontfamily="DejaVu Serif", fontsize=20, fontweight="bold")
+    handles = [plt.Rectangle((0, 0), 1, 1, color=DOMAIN_COLORS[domain]) for domain in DOMAIN_ORDER]
+    ax.legend(handles, [DOMAIN_LABELS[domain] for domain in DOMAIN_ORDER],
+              loc="upper left", bbox_to_anchor=(0, -0.08), ncol=4, fontsize=10, columnspacing=1.4)
+    fig.subplots_adjust(bottom=0.18, left=0.42)
+    source_note(fig, "Citation counts are Semantic Scholar snapshots and change over time. Bars show the top 15 studies with a recorded count; colors indicate primary domain.")
+    save(fig, "citation-landscape")
+
+
 def main():
     papers, assignments = load_data()
     publication_timeline(papers)
     research_landscape(papers, assignments)
     domain_matrices(assignments)
-    print("Generated publication timeline, research landscape, and domain matrices in SVG, PNG, and PDF.")
+    citation_landscape(papers)
+    print("Generated publication timeline, research landscape, domain matrices, and citation landscape in SVG, PNG, and PDF.")
 
 
 if __name__ == "__main__":

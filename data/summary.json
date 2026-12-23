@@ -91,9 +91,14 @@
       "assignments": 30
     }
   ],
-  "with_doi": 104,
-  "with_arxiv": 104,
+  "with_doi": 127,
+  "with_arxiv": 106,
   "verified_pdf": 115,
+  "with_citation_count": 101,
+  "with_abstract": 94,
+  "with_models": 104,
+  "with_code_or_project": 50,
+  "metadata_enriched_at": "2026-12-23",
   "manuscript_reported_total": 131,
   "snapshot": "2026-12-11",
   "source_commit": "7d6159d4ee",

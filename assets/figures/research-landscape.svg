@@ -235,7 +235,7 @@ z
     <text style="fill: #647472; font: 10.5px 'DejaVu Sans', sans-serif; text-anchor: start" x="176.183437" y="109.243528" transform="rotate(-0 176.183437 109.243528)">Where large models enter the testing process</text>
    </g>
    <g id="text_18">
-    <text style="fill: #172726; font: 700 18px 'DejaVu Sans', sans-serif; text-anchor: start" x="176.183437" y="91.92" transform="rotate(-0 176.183437 91.92)">RQ1 · Testing workflow</text>
+    <text style="fill: #172726; font: 700 18px 'DejaVu Serif'; text-anchor: start" x="176.183437" y="91.92" transform="rotate(-0 176.183437 91.92)">RQ1 · Testing workflow</text>
    </g>
   </g>
   <g id="axes_2">
@@ -473,11 +473,11 @@ z
     <text style="fill: #647472; font: 10.5px 'DejaVu Sans', sans-serif; text-anchor: start" x="645.822496" y="109.243528" transform="rotate(-0 645.822496 109.243528)">How models are adapted, grounded, and coordinated</text>
    </g>
    <g id="text_39">
-    <text style="fill: #172726; font: 700 18px 'DejaVu Sans', sans-serif; text-anchor: start" x="645.822496" y="91.92" transform="rotate(-0 645.822496 91.92)">RQ2 · Model techniques</text>
+    <text style="fill: #172726; font: 700 18px 'DejaVu Serif'; text-anchor: start" x="645.822496" y="91.92" transform="rotate(-0 645.822496 91.92)">RQ2 · Model techniques</text>
    </g>
   </g>
   <g id="text_40">
-   <text style="fill: #172726; font: 700 20px 'DejaVu Sans', sans-serif; text-anchor: start" x="113.111437" y="28.156875" transform="rotate(-0 113.111437 28.156875)">The research landscape at a glance</text>
+   <text style="fill: #172726; font: 700 22px 'DejaVu Serif'; text-anchor: start" x="113.111437" y="29.676562" transform="rotate(-0 113.111437 29.676562)">The research landscape at a glance</text>
   </g>
   <g id="text_41">
    <text style="fill: #647472; font: 8.5px 'DejaVu Sans', sans-serif; text-anchor: start" x="55.295437" y="486.212266" transform="rotate(-0 55.295437 486.212266)">Bars count distinct studies per family. Annotations also report category assignments; a study may occur in multiple families and subcategories.</text>

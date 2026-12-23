@@ -3,13 +3,13 @@
   <desc id="desc">Four challenges in large-model-based autonomous-system testing are paired with concrete research directions and measurements.</desc>
   <defs>
     <style>
-      .sans{font-family:Arial,Helvetica,sans-serif}.ink{fill:#172726}.muted{fill:#647472}.h1{font-size:38px;font-weight:700;letter-spacing:-1px}.h2{font-size:22px;font-weight:700}.body{font-size:18px}.small{font-size:15px}.label{font-size:14px;font-weight:700;letter-spacing:1.4px}
+      .sans{font-family:Arial,Helvetica,sans-serif}.serif{font-family:Georgia,'Times New Roman',serif}.ink{fill:#172726}.muted{fill:#647472}.h1{font-size:40px;font-weight:700;letter-spacing:-1px}.h2{font-size:22px;font-weight:700}.body{font-size:18px}.small{font-size:15px}.label{font-size:14px;font-weight:700;letter-spacing:1.4px}
     </style>
     <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#0F766E"/></marker>
   </defs>
   <rect width="1600" height="860" rx="28" fill="#F7FAF8"/>
   <g class="sans">
-    <text x="64" y="72" class="h1 ink">From open challenges to testable research agendas</text>
+    <text x="64" y="72" class="serif h1 ink">From open challenges to testable research agendas</text>
     <text x="66" y="108" class="body muted">Each direction is framed around an evidence problem and a comparison that can reveal whether a method actually helps.</text>
     <text x="76" y="158" class="label muted">OBSERVED CHALLENGE</text>
     <text x="805" y="158" class="label" fill="#0F766E">RESEARCH DIRECTION + MEASUREMENT</text>

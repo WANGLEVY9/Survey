@@ -31,6 +31,12 @@ One record per unique study. Required public fields:
 - `venue`: source-recorded venue; an empty value means “not recorded,” not “arXiv”;
 - `rqs`: research questions evidenced by at least one curated assignment;
 - `citation_key`, `citation_number`, `source_lines`, `access_status`, `note`: manuscript traceability.
+- `publication_date`, `citation_count`, `influential_citation_count`, `citation_source`, `citation_checked_at`: public metadata snapshot, currently Semantic Scholar.
+- `abstract`, `abstract_source`: public abstract when available.
+- `models`, `models_reviewed`: model names mentioned in title/abstract, with evidence snippets; not a verified list of used models unless `models_reviewed` is true.
+- `model_families`, `inferred_model_families`: LLM/VLM/MLLM/Diffusion/World families from reference mapping or conservative title/abstract inference.
+- `code_url`, `project_url`, `hardware`: recorded or reference-verified links and hardware; empty means unrecorded, not absent.
+- `s2_paper_id`, `s2_title`, `s2_match_status`, `s2_venue`, `reference_match`: enrichment provenance.
 
 ### `data/assignments.json`
 
@@ -65,12 +71,18 @@ The repository uses “uncrewed” in newly written prose while preserving sourc
 
 `access_status` is inherited from the source inventory. “已验证 PDF” records that the source audit observed a PDF signature; it does not claim that the linked full text will remain openly accessible forever. Publisher access controls and later title changes are preserved in `note` where known.
 
+## Metadata enrichment
+
+`scripts/enrich_metadata.py` refreshes public metadata without changing curated titles, years, domains, or RQ assignments. It matches records by DOI/arXiv through the Semantic Scholar batch API. Citation counts are snapshots and will change over time. Model extraction is intentionally conservative and labeled as mention/family evidence; it must not be read as a confirmed experimental configuration.
+
+The FM-AD-Survey README is used only as a secondary source for overlapping records, primarily to map already-published code/project links, hardware, and model-family context. Those mappings are marked with `reference_match`.
+
 ## Derived files
 
 The following are generated and must not be edited manually:
 
 - `CATALOG.md`;
-- `data/papers.csv`, `data/assignments.csv`, `data/papers.bib`, `data/summary.json`;
+- `data/papers.csv`, `data/assignments.csv`, `data/papers.bib`, `data/summary.json`, `data/enrichment_report.json`;
 - `docs/data/catalog.json`;
 - numerical figures under `assets/figures/` (the three conceptual SVG diagrams are hand-authored).
 

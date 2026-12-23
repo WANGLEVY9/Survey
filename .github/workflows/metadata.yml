@@ -1,0 +1,53 @@
+name: Refresh paper metadata
+
+on:
+  schedule:
+    - cron: '23 4 1 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  enrich:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Install build dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Download reference README for verified code/hardware mapping
+        run: curl -fsSL https://raw.githubusercontent.com/TUM-AVS/FM-AD-Survey/main/README.md -o /tmp/FM-AD-Survey-README.md
+      - name: Refresh citation, model, and link metadata
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: python scripts/enrich_metadata.py
+      - name: Regenerate exports and figures
+        run: |
+          python scripts/validate_data.py
+          python scripts/compose_figures.py
+          python scripts/build.py
+          python scripts/make_figures.py
+          python -m unittest discover -s tests -v
+      - name: Open a metadata refresh pull request when records change
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- data/papers.json data/enrichment_report.json; then
+            echo "No metadata changes"
+            exit 0
+          fi
+          branch="metadata/refresh-$(date -u +%Y%m%d)-${GITHUB_RUN_ATTEMPT}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branch"
+          git add data/papers.json data/enrichment_report.json data/papers.csv data/papers.bib data/summary.json docs/data CATALOG.md README.md assets/figures docs/assets/figures
+          git commit -m "Refresh paper metadata and generated artifacts"
+          git push --set-upstream origin "$branch"
+          gh pr create --base main --head "$branch" \
+            --title "Refresh paper metadata ($(date -u +%Y-%m-%d))" \
+            --body "## Metadata refresh"$'\n\n'"Updates citation counts, publication dates, abstracts, model mentions, and code/project links from public metadata. Curated classifications are unchanged."$'\n\n'"Review data/enrichment_report.json for match coverage and warnings. Model names are title/abstract mentions unless explicitly reviewed."

@@ -24,6 +24,7 @@ jobs:
         run: python scripts/validate_data.py
       - name: Regenerate exports and figures
         run: |
+          python scripts/compose_figures.py
           python scripts/build.py
           python scripts/make_figures.py
       - name: Run regression tests

@@ -1,0 +1,16 @@
+{
+  "checked_at": "2026-12-23",
+  "source": "Semantic Scholar",
+  "papers": 135,
+  "identifier_matched": 101,
+  "unmatched": 34,
+  "with_citation_count": 101,
+  "with_abstract": 94,
+  "with_models": 104,
+  "with_code_or_project": 50,
+  "reference_matches": 49,
+  "errors": [
+    "s2 batch 2: HTTP 429",
+    "s2 arxiv fallback 1: HTTP 429"
+  ]
+}

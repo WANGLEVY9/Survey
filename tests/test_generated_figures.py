@@ -10,7 +10,7 @@ PUBLIC_FIGURES = ROOT / "docs" / "assets" / "figures"
 
 class GeneratedFigureTests(unittest.TestCase):
     def test_all_three_formats_are_nonempty_and_have_valid_signatures(self):
-        for stem in ("publication-timeline", "research-landscape", "domain-rq-matrices"):
+        for stem in ("publication-timeline", "research-landscape", "domain-rq-matrices", "citation-landscape"):
             png = FIGURES / f"{stem}.png"
             pdf = FIGURES / f"{stem}.pdf"
             svg = FIGURES / f"{stem}.svg"
@@ -48,6 +48,14 @@ class GeneratedFigureTests(unittest.TestCase):
         for count in pair_counts.values():
             self.assertIn(f">{count}<", matrix)
         self.assertIn("Distinct studies", matrix)
+
+    def test_citation_svg_contains_top_counts(self):
+        papers = json.loads((ROOT / "data" / "papers.json").read_text(encoding="utf-8"))["papers"]
+        ranked = sorted([paper for paper in papers if paper.get("citation_count") is not None],
+                        key=lambda paper: paper["citation_count"], reverse=True)[:15]
+        content = (FIGURES / "citation-landscape.svg").read_text(encoding="utf-8")
+        for paper in ranked:
+            self.assertIn(f">{paper['citation_count']}  ·  {paper['year']}<", content)
 
     def test_public_assets_match_master_assets(self):
         for source in FIGURES.glob("*"):

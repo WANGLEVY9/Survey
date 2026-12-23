@@ -264,6 +264,7 @@ h1 em { color: var(--accent); font-weight: 500; }
 .identifier-list dt { color: var(--ink-3); }
 .identifier-list dd { margin: 0; overflow-wrap: anywhere; font-size: 12px; }
 .source-note { color: var(--ink-3); font-size: 12px; }
+.dialog-abstract { color: var(--ink-2); font-size: 13px; line-height: 1.65; }
 .toast { position: fixed; z-index: 70; left: 50%; bottom: 24px; transform: translate(-50%, 20px); padding: 11px 16px; color: var(--on-accent); background: var(--inverse); border-radius: 7px; box-shadow: var(--shadow-md); opacity: 0; pointer-events: none; transition: opacity 150ms ease, transform 150ms ease; }
 .toast.visible { opacity: 1; transform: translate(-50%, 0); }
 .skeleton-text { position: relative; }
