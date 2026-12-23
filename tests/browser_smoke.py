@@ -80,6 +80,11 @@ def run():
         report["filtered_export_rows"] = len(exported_lines) - 1
 
         page.locator("#reset-filters").click()
+        page.locator("#model-family-filter").select_option("LLM")
+        page.wait_for_timeout(150)
+        assert page.locator("#paper-list .paper-row").count() > 0
+        page.locator("#reset-filters").click()
+        assert page.locator("#resources-panel").inner_text().find("Platforms & datasets") >= 0
         page.locator("#sort-filter").select_option("citations")
         page.wait_for_timeout(150)
         assert page.locator("#paper-list .paper-row").count() == 12

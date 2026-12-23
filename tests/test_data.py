@@ -70,6 +70,17 @@ class CatalogRegressionTests(unittest.TestCase):
         generated = readme.split("<!-- BEGIN GENERATED CATALOG -->", 1)[1].split("<!-- END GENERATED CATALOG -->", 1)[0]
         self.assertEqual(sum(line.startswith("| [") for line in generated.splitlines()), len(self.papers))
 
+    def test_catalog_includes_hardware_column(self):
+        catalog = (ROOT / "CATALOG.md").read_text(encoding="utf-8")
+        self.assertIn("| Hardware |", catalog)
+
+    def test_readme_resources_section_is_generated(self):
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        generated = readme.split("<!-- BEGIN GENERATED RESOURCES -->", 1)[1].split("<!-- END GENERATED RESOURCES -->", 1)[0]
+        self.assertIn("Simulation platforms", generated)
+        self.assertIn("Datasets", generated)
+        self.assertIn("Model families", generated)
+
     def test_candidates_cannot_be_auto_accepted(self):
         document = json.loads((DATA / "candidates.json").read_text(encoding="utf-8"))
         for candidate in document["candidates"]:

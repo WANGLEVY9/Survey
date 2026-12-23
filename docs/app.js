@@ -13,7 +13,7 @@
     data: null,
     papers: [],
     assignmentsByPaper: new Map(),
-    query: '', domain: 'all', rq: 'all', family: 'all', year: 'all', sort: 'year-desc',
+    query: '', domain: 'all', rq: 'all', family: 'all', modelFamily: 'all', year: 'all', sort: 'year-desc',
     page: 1,
     filtered: [],
     lastDialogTrigger: null,
@@ -35,7 +35,7 @@
       'suggest-button', 'loading-bar', 'error-panel', 'error-message', 'retry-button', 'app-content',
       'metric-studies', 'metric-assignments', 'metric-years', 'metric-snapshot', 'metric-sparkline',
       'trend-chart', 'trend-total', 'domain-bars', 'rq-list', 'nav-paper-count', 'sidebar-snapshot',
-      'domain-filter', 'rq-filter', 'family-filter', 'year-filter', 'sort-filter', 'reset-filters',
+      'domain-filter', 'rq-filter', 'family-filter', 'model-family-filter', 'year-filter', 'sort-filter', 'reset-filters',
       'results-count', 'active-filter-note', 'paper-list', 'empty-state', 'empty-reset', 'pagination',
       'export-filtered', 'provenance-snapshot', 'provenance-commit', 'paper-dialog', 'dialog-close',
       'dialog-content', 'dialog-id', 'toast',
@@ -69,7 +69,7 @@
       }
     });
 
-    const filterMap = { 'domain-filter': 'domain', 'rq-filter': 'rq', 'family-filter': 'family', 'year-filter': 'year', 'sort-filter': 'sort' };
+    const filterMap = { 'domain-filter': 'domain', 'rq-filter': 'rq', 'family-filter': 'family', 'model-family-filter': 'modelFamily', 'year-filter': 'year', 'sort-filter': 'sort' };
     Object.entries(filterMap).forEach(([id, key]) => {
       el[id].addEventListener('change', event => {
         state[key] = event.target.value;
@@ -174,6 +174,30 @@
     renderDomainBars();
     renderRqList();
     renderPapers();
+    loadResources();
+  }
+
+  async function loadResources() {
+    const panel = document.getElementById('resources-panel');
+    if (!panel) return;
+    try {
+      const response = await fetch('data/resources.json', { cache: 'no-store' });
+      if (!response.ok) throw new Error('resources request failed');
+      renderResources(await response.json(), panel);
+    } catch (_) {
+      panel.innerHTML = '<h3>Platforms & datasets</h3><p class="source-note">Resource usage data is unavailable in this view. Download resources.json from the data section.</p>';
+    }
+  }
+
+  function renderResources(resources, panel) {
+    const sim = resources.simulators.filter(row => row.usage > 0).slice(0, 6);
+    const data = resources.datasets.filter(row => row.usage > 0).slice(0, 6);
+    const max = Math.max(1, ...sim.map(row => row.usage), ...data.map(row => row.usage));
+    const bar = row => `<div class="domain-row"><div class="domain-row-heading"><strong>${escapeHtml(row.name)}</strong><span>${row.usage}</span></div><div class="domain-track"><div class="domain-fill" style="width:${row.usage / max * 100}%;background:var(--accent)"></div></div></div>`;
+    panel.innerHTML = `<div class="panel-heading"><div><span class="panel-eyebrow">Corpus-grounded</span><h2>Platforms & datasets</h2></div></div>
+      <p class="source-note">Title/abstract mentions (lower bounds).</p>
+      <h3 class="resources-subhead">Simulators</h3><div class="domain-bars">${sim.map(bar).join('') || '<p class="source-note">No mentions recorded.</p>'}</div>
+      <h3 class="resources-subhead">Datasets</h3><div class="domain-bars">${data.map(bar).join('') || '<p class="source-note">No mentions recorded.</p>'}</div>`;
   }
 
   function populateFilters() {
@@ -184,6 +208,8 @@
       return `<optgroup label="${escapeAttr(rq)}">${options}</optgroup>`;
     }).join('');
     el['family-filter'].innerHTML = '<option value="all">All families</option>' + groups;
+    const modelFamilies = [...new Set(state.papers.flatMap(paper => paper.model_families || []))].sort();
+    el['model-family-filter'].innerHTML = '<option value="all">All model families</option>' + modelFamilies.map(family => `<option value="${escapeAttr(family)}">${escapeHtml(family)}</option>`).join('');
   }
 
   function restoreFiltersFromUrl() {
@@ -193,9 +219,10 @@
       rq: new Set(['all', 'RQ1', 'RQ2', 'RQ3']),
       year: new Set(['all', ...[...el['year-filter'].options].map(option => option.value)]),
       family: new Set(['all', ...[...el['family-filter'].options].map(option => option.value)]),
+      modelFamily: new Set(['all', ...[...el['model-family-filter'].options].map(option => option.value)]),
       sort: new Set(['year-desc', 'year-asc', 'title', 'citation', 'citations']),
     };
-    ['domain', 'rq', 'year', 'family', 'sort'].forEach(key => {
+    ['domain', 'rq', 'year', 'family', 'modelFamily', 'sort'].forEach(key => {
       const value = params.get(key);
       if (value && allowed[key].has(value)) state[key] = value;
     });
@@ -205,6 +232,7 @@
     el['domain-filter'].value = state.domain;
     el['rq-filter'].value = state.rq;
     el['family-filter'].value = state.family;
+    el['model-family-filter'].value = state.modelFamily;
     el['year-filter'].value = state.year;
     el['sort-filter'].value = state.sort;
   }
@@ -278,7 +306,7 @@
     const start = (state.page - 1) * PAGE_SIZE;
     const visible = filtered.slice(start, start + PAGE_SIZE);
     el['results-count'].textContent = `${filtered.length.toLocaleString()} ${filtered.length === 1 ? 'study' : 'studies'} · page ${state.page} of ${totalPages}`;
-    const activeCount = [state.domain, state.rq, state.family, state.year].filter(value => value !== 'all').length + (state.query ? 1 : 0);
+    const activeCount = [state.domain, state.rq, state.family, state.modelFamily, state.year].filter(value => value !== 'all').length + (state.query ? 1 : 0);
     el['active-filter-note'].textContent = activeCount ? `${activeCount} active ${activeCount === 1 ? 'filter' : 'filters'}` : 'Canonical catalog';
     el['paper-list'].innerHTML = visible.map(paperRow).join('');
     el['empty-state'].hidden = filtered.length !== 0;
@@ -298,6 +326,7 @@
       if (state.year !== 'all' && String(paper.year) !== state.year) return false;
       const assignments = state.assignmentsByPaper.get(paper.id) || [];
       if (state.family !== 'all' && !assignments.some(item => item.table_title === state.family)) return false;
+      if (state.modelFamily !== 'all' && !(paper.model_families || []).includes(state.modelFamily)) return false;
       if (tokens.length) {
         const haystack = normalize([
           paper.title, paper.venue, paper.venue_short, paper.doi, paper.arxiv, paper.citation_key,
@@ -400,11 +429,12 @@
   }
 
   function resetFilters() {
-    Object.assign(state, { query: '', domain: 'all', rq: 'all', family: 'all', year: 'all', sort: 'year-desc', page: 1 });
+    Object.assign(state, { query: '', domain: 'all', rq: 'all', family: 'all', modelFamily: 'all', year: 'all', sort: 'year-desc', page: 1 });
     el['global-search'].value = '';
     el['domain-filter'].value = 'all';
     el['rq-filter'].value = 'all';
     el['family-filter'].value = 'all';
+    el['model-family-filter'].value = 'all';
     el['year-filter'].value = 'all';
     el['sort-filter'].value = 'year-desc';
     renderPapers();
@@ -416,7 +446,7 @@
     if (!state.data) return;
     const params = new URLSearchParams();
     if (state.query) params.set('q', state.query);
-    ['domain', 'rq', 'family', 'year', 'sort'].forEach(key => {
+    ['domain', 'rq', 'family', 'modelFamily', 'year', 'sort'].forEach(key => {
       const defaultValue = key === 'sort' ? 'year-desc' : 'all';
       if (state[key] !== defaultValue) params.set(key, state[key]);
     });

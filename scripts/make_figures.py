@@ -259,13 +259,69 @@ def citation_landscape(papers):
     save(fig, "citation-landscape")
 
 
+def usage_bar(rows, title, xlabel, filename, color):
+    rows = [row for row in rows if row["usage"] > 0]
+    if not rows:
+        return
+    fig, ax = plt.subplots(figsize=(11.5, max(3.2, 0.42 * len(rows) + 1.6)))
+    labels = [row["name"] for row in rows]
+    values = [row["usage"] for row in rows]
+    y = np.arange(len(rows))[::-1]
+    ax.barh(y, values, color=color, height=0.56, alpha=0.92, zorder=3)
+    for yi, value in zip(y, values):
+        ax.text(value + max(values) * 0.015, yi, str(value), va="center", fontsize=11, color=INK)
+    ax.set_yticks(y, labels)
+    ax.set_xlim(0, max(values) * 1.18)
+    ax.set_xlabel(xlabel)
+    ax.grid(axis="x", color=GRID, linewidth=0.8, zorder=0)
+    ax.set_axisbelow(True)
+    ax.tick_params(axis="y", length=0, labelsize=11)
+    ax.set_title(title, loc="left", pad=16, fontfamily="DejaVu Serif", fontsize=18, fontweight="bold")
+    fig.subplots_adjust(left=0.24, bottom=0.16)
+    source_note(fig, "Counts are case-sensitive title/abstract mentions across the curated catalog (lower bounds).")
+    save(fig, filename)
+
+
+def resource_figures():
+    path = DATA / "resources.json"
+    if not path.exists():
+        return
+    resources = json.loads(path.read_text(encoding="utf-8"))
+    usage_bar(resources["simulators"], "Simulation platforms used by the curated studies",
+              "Studies mentioning the platform", "simulator-usage", TEAL)
+    usage_bar(resources["datasets"], "Datasets used by the curated studies",
+              "Studies mentioning the dataset", "dataset-usage", "#0072B2")
+    families = resources["model_families"]
+    if families:
+        fig, ax = plt.subplots(figsize=(10.5, 4.6))
+        labels = [row["name"] for row in families]
+        values = [row["usage"] for row in families]
+        palette = ["#0072B2", "#009E73", "#E69F00", "#CC79A7", "#647472"]
+        y = np.arange(len(families))[::-1]
+        ax.barh(y, values, color=palette[:len(families)], height=0.56, alpha=0.92, zorder=3)
+        for yi, value in zip(y, values):
+            ax.text(value + max(values) * 0.012, yi, str(value), va="center", fontsize=11, color=INK)
+        ax.set_yticks(y, labels)
+        ax.set_xlim(0, max(values) * 1.16)
+        ax.set_xlabel("Studies tagged with the model family")
+        ax.grid(axis="x", color=GRID, linewidth=0.8, zorder=0)
+        ax.set_axisbelow(True)
+        ax.tick_params(axis="y", length=0, labelsize=11)
+        ax.set_title("Model families across the curated catalog", loc="left", pad=16,
+                     fontfamily="DejaVu Serif", fontsize=18, fontweight="bold")
+        fig.subplots_adjust(left=0.24, bottom=0.18)
+        source_note(fig, "Families are inferred from title/abstract or reference mapping; a study may carry several families.")
+        save(fig, "model-families")
+
+
 def main():
     papers, assignments = load_data()
     publication_timeline(papers)
     research_landscape(papers, assignments)
     domain_matrices(assignments)
     citation_landscape(papers)
-    print("Generated publication timeline, research landscape, domain matrices, and citation landscape in SVG, PNG, and PDF.")
+    resource_figures()
+    print("Generated publication timeline, research landscape, domain matrices, citation landscape, and resource figures in SVG, PNG, and PDF.")
 
 
 if __name__ == "__main__":

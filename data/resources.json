@@ -1,0 +1,339 @@
+{
+  "method": "Case-sensitive proper-noun matching over paper titles and abstracts; counts are lower bounds because full texts are not parsed.",
+  "simulators": [
+    {
+      "name": "CARLA",
+      "scope": "driving",
+      "url": "https://carla.org/",
+      "usage": 12,
+      "examples": [
+        "P004",
+        "P009",
+        "P020",
+        "P068",
+        "P074",
+        "P084",
+        "P104",
+        "P121",
+        "P123",
+        "P153",
+        "P157",
+        "P188"
+      ]
+    },
+    {
+      "name": "Apollo",
+      "scope": "driving",
+      "url": "https://apollo.auto/",
+      "usage": 5,
+      "examples": [
+        "P020",
+        "P042",
+        "P081",
+        "P140",
+        "P145"
+      ]
+    },
+    {
+      "name": "Scenic",
+      "scope": "driving",
+      "url": "https://scenic-lang.org/",
+      "usage": 3,
+      "examples": [
+        "P009",
+        "P029",
+        "P121"
+      ]
+    },
+    {
+      "name": "BeamNG.tech",
+      "scope": "driving",
+      "url": "https://beamng.tech/",
+      "usage": 2,
+      "examples": [
+        "P087",
+        "P133"
+      ]
+    },
+    {
+      "name": "MetaDrive",
+      "scope": "driving",
+      "url": "https://metadriverse.github.io/metadrive/",
+      "usage": 2,
+      "examples": [
+        "P087",
+        "P104"
+      ]
+    },
+    {
+      "name": "LGSVL",
+      "scope": "driving",
+      "url": "https://www.lgsvlsimulator.com/",
+      "usage": 1,
+      "examples": [
+        "P081"
+      ]
+    },
+    {
+      "name": "SMARTS",
+      "scope": "driving",
+      "url": "https://smarts.readthedocs.io/",
+      "usage": 1,
+      "examples": [
+        "P157"
+      ]
+    },
+    {
+      "name": "SUMO",
+      "scope": "driving",
+      "url": "https://www.eclipse.org/sumo/",
+      "usage": 1,
+      "examples": [
+        "P084"
+      ]
+    },
+    {
+      "name": "AWSIM",
+      "scope": "driving",
+      "url": "https://autowarefoundation.github.io/AWSIM-Labs/",
+      "usage": 0,
+      "examples": []
+    },
+    {
+      "name": "AirSim",
+      "scope": "uav",
+      "url": "https://microsoft.github.io/AirSim/",
+      "usage": 0,
+      "examples": []
+    },
+    {
+      "name": "Gazebo",
+      "scope": "robotics",
+      "url": "https://gazebosim.org/",
+      "usage": 0,
+      "examples": []
+    },
+    {
+      "name": "Habitat",
+      "scope": "robotics",
+      "url": "https://aihabitat.org/",
+      "usage": 0,
+      "examples": []
+    },
+    {
+      "name": "Isaac Sim",
+      "scope": "robotics",
+      "url": "https://developer.nvidia.com/isaac/sim",
+      "usage": 0,
+      "examples": []
+    },
+    {
+      "name": "MuJoCo",
+      "scope": "robotics",
+      "url": "https://mujoco.org/",
+      "usage": 0,
+      "examples": []
+    },
+    {
+      "name": "PyBullet",
+      "scope": "robotics",
+      "url": "https://pybullet.org/",
+      "usage": 0,
+      "examples": []
+    },
+    {
+      "name": "VISTA",
+      "scope": "driving",
+      "url": "https://vista.csail.mit.edu/",
+      "usage": 0,
+      "examples": []
+    },
+    {
+      "name": "Waymax",
+      "scope": "driving",
+      "url": "https://github.com/waymo-research/waymax",
+      "usage": 0,
+      "examples": []
+    },
+    {
+      "name": "Webots",
+      "scope": "robotics",
+      "url": "https://cyberbotics.com/",
+      "usage": 0,
+      "examples": []
+    },
+    {
+      "name": "esmini",
+      "scope": "driving",
+      "url": "https://github.com/esmini/esmini",
+      "usage": 0,
+      "examples": []
+    },
+    {
+      "name": "highway-env",
+      "scope": "driving",
+      "url": "https://github.com/eleurent/highway-env",
+      "usage": 0,
+      "examples": []
+    },
+    {
+      "name": "nuPlan",
+      "scope": "driving",
+      "url": "https://www.nuplan.org/",
+      "usage": 0,
+      "examples": []
+    }
+  ],
+  "datasets": [
+    {
+      "name": "Waymo Open",
+      "scope": "driving",
+      "url": "https://waymo.com/open/",
+      "usage": 3,
+      "examples": [
+        "P061",
+        "P136",
+        "P161"
+      ]
+    },
+    {
+      "name": "nuScenes",
+      "scope": "driving",
+      "url": "https://www.nuscenes.org/",
+      "usage": 2,
+      "examples": [
+        "P112",
+        "P141"
+      ]
+    },
+    {
+      "name": "highD",
+      "scope": "driving",
+      "url": "https://levelxdata.com/highd-dataset/",
+      "usage": 1,
+      "examples": [
+        "P062"
+      ]
+    },
+    {
+      "name": "A2D2",
+      "scope": "driving",
+      "url": "https://www.a2d2.audi/",
+      "usage": 0,
+      "examples": []
+    },
+    {
+      "name": "ApolloScape",
+      "scope": "driving",
+      "url": "http://apolloscape.auto/",
+      "usage": 0,
+      "examples": []
+    },
+    {
+      "name": "Argoverse",
+      "scope": "driving",
+      "url": "https://www.argoverse.org/",
+      "usage": 0,
+      "examples": []
+    },
+    {
+      "name": "BDD100K",
+      "scope": "driving",
+      "url": "https://bdd-data.berkeley.edu/",
+      "usage": 0,
+      "examples": []
+    },
+    {
+      "name": "CALVIN",
+      "scope": "robotics",
+      "url": "https://github.com/mees/calvin",
+      "usage": 0,
+      "examples": []
+    },
+    {
+      "name": "Cityscapes",
+      "scope": "driving",
+      "url": "https://www.cityscapes-dataset.com/",
+      "usage": 0,
+      "examples": []
+    },
+    {
+      "name": "INTERACTION",
+      "scope": "driving",
+      "url": "https://interaction-dataset.com/",
+      "usage": 0,
+      "examples": []
+    },
+    {
+      "name": "KITTI",
+      "scope": "driving",
+      "url": "https://www.cvlibs.net/datasets/kitti/",
+      "usage": 0,
+      "examples": []
+    },
+    {
+      "name": "MetaWorld",
+      "scope": "robotics",
+      "url": "https://github.com/Farama-Foundation/Metaworld",
+      "usage": 0,
+      "examples": []
+    },
+    {
+      "name": "ONCE",
+      "scope": "driving",
+      "url": "https://once-for-auto-driving.com/",
+      "usage": 0,
+      "examples": []
+    },
+    {
+      "name": "PandaSet",
+      "scope": "driving",
+      "url": "https://scale.com/open-datasets/pandaset",
+      "usage": 0,
+      "examples": []
+    },
+    {
+      "name": "RLBench",
+      "scope": "robotics",
+      "url": "https://github.com/stepjam/RLBench",
+      "usage": 0,
+      "examples": []
+    },
+    {
+      "name": "ZOD",
+      "scope": "driving",
+      "url": "https://zod.zenseact.com/",
+      "usage": 0,
+      "examples": []
+    },
+    {
+      "name": "comma2k19",
+      "scope": "driving",
+      "url": "https://github.com/commaai/comma2k19",
+      "usage": 0,
+      "examples": []
+    }
+  ],
+  "model_families": [
+    {
+      "name": "LLM",
+      "usage": 95
+    },
+    {
+      "name": "VLM",
+      "usage": 9
+    },
+    {
+      "name": "MLLM",
+      "usage": 7
+    },
+    {
+      "name": "Diffusion Model",
+      "usage": 6
+    },
+    {
+      "name": "World Model",
+      "usage": 1
+    }
+  ]
+}

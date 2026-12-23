@@ -31,6 +31,7 @@ Surveys, unrelated security exploits, model-architecture-only papers, and genera
 python -m pip install -r requirements.txt
 python scripts/validate_data.py
 python scripts/compose_figures.py
+python scripts/build_resources.py
 python scripts/build.py
 python scripts/make_figures.py
 python -m unittest discover -s tests -v

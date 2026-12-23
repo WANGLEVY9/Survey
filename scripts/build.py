@@ -223,14 +223,15 @@ def rq_display(paper, assignments):
 
 
 def catalog_table(group, assignments):
-    lines = ["| Paper | Date | Venue | Domain | RQ families | Models / family | Code / Project | Citations |", "|:---|:---|:---|:---|:---|:---|:---|---:|"]
+    lines = ["| Paper | Date | Venue | Domain | RQ families | Models / family | Code / Project | Hardware | Citations |", "|:---|:---|:---|:---|:---|:---|:---|:---|---:|"]
     for paper in group:
         title = "[{}]({})".format(md(paper["title"]), paper["url"])
         citations = paper.get("citation_count")
         citations = str(citations) if citations is not None else "—"
-        lines.append("| {} | {} | {} | {} | {} | {} | {} | {} |".format(
+        lines.append("| {} | {} | {} | {} | {} | {} | {} | {} | {} |".format(
             title, date_display(paper), md(short_venue(paper)), md(paper["domain"]),
-            md(rq_display(paper, assignments)), md(model_display(paper)), md(code_display(paper)), citations))
+            md(rq_display(paper, assignments)), md(model_display(paper)), md(code_display(paper)),
+            md(paper.get("hardware") or "—"), citations))
     return lines
 
 
@@ -283,8 +284,9 @@ def sync_public_assets():
     for source in (ROOT / "assets" / "figures").glob("*"):
         if source.suffix.lower() in (".svg", ".png"):
             shutil.copy2(source, public_figures / source.name)
-    for filename in ("papers.json", "papers.csv", "assignments.csv", "papers.bib", "summary.json"):
-        shutil.copy2(DATA / filename, DOCS_DATA / filename)
+    for filename in ("papers.json", "papers.csv", "assignments.csv", "papers.bib", "summary.json", "resources.json"):
+        if (DATA / filename).exists():
+            shutil.copy2(DATA / filename, DOCS_DATA / filename)
     if (DATA / "enrichment_report.json").exists():
         shutil.copy2(DATA / "enrichment_report.json", DOCS_DATA / "enrichment_report.json")
 
@@ -334,6 +336,36 @@ def update_readme_catalog(paper_document, assignments, summary):
     readme_path.write_text(updated, encoding="utf-8")
 
 
+def resource_table(rows, label):
+    lines = ["| {} | Scope | Studies mentioning |".format(label), "|:---|:---|---:|"]
+    for row in rows:
+        name = "[{}]({})".format(row["name"], row["url"]) if row.get("url") else row["name"]
+        lines.append("| {} | {} | {} |".format(name, row["scope"], row["usage"]))
+    return lines
+
+
+def update_readme_resources():
+    readme_path = ROOT / "README.md"
+    resources_path = DATA / "resources.json"
+    if not readme_path.exists() or not resources_path.exists():
+        return
+    resources = json.loads(resources_path.read_text(encoding="utf-8"))
+    blocks = ["<!-- BEGIN GENERATED RESOURCES -->", "",
+              "Usage counts are case-sensitive title/abstract mentions across the curated catalog and are lower bounds; platforms with zero mentions are listed as community resources.", ""]
+    blocks.extend(["### Simulation platforms", ""])
+    blocks.extend(resource_table(resources["simulators"], "Platform"))
+    blocks.extend(["", "### Datasets", ""])
+    blocks.extend(resource_table(resources["datasets"], "Dataset"))
+    blocks.extend(["", "### Model families", ""])
+    blocks.extend(["| Family | Studies |", "|:---|---:|"])
+    for row in resources["model_families"]:
+        blocks.append("| {} | {} |".format(row["name"], row["usage"]))
+    blocks.extend(["", "<!-- END GENERATED RESOURCES -->"])
+    content = readme_path.read_text(encoding="utf-8")
+    updated = re.sub(r"<!-- BEGIN GENERATED RESOURCES -->.*?<!-- END GENERATED RESOURCES -->", "\n".join(blocks), content, flags=re.S)
+    readme_path.write_text(updated, encoding="utf-8")
+
+
 def main():
     paper_document, assignment_document = load()
     papers = paper_document["papers"]
@@ -347,6 +379,7 @@ def main():
     sync_public_assets()
     update_readme(papers, summary)
     update_readme_catalog(paper_document, assignments, summary)
+    update_readme_resources()
     print("Built exports for {} studies and {} assignments.".format(summary["studies"], summary["assignments"]))
 
 

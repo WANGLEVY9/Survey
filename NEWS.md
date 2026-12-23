@@ -1,5 +1,13 @@
 # Update log
 
+## 2026-12-23 — Parity & excellence upgrade vs. FM-AD-Survey
+
+- Added corpus-grounded resource tables and figures: simulation platforms, datasets, and model families, with lower-bound usage counts.
+- Added a Hardware column to the full paper catalog and a model-family distribution figure.
+- Added search-methodology keywords, an atlas citation block, and community badges to the README.
+- Added a model-family filter and a platforms/datasets panel to the interactive explorer.
+
+
 ## 2026-12-23 — Illustrated figures and detailed paper metadata
 
 - Replaced the flat conceptual diagrams with illustrated, isometric survey figures inspired by FM-AD-Survey and the manuscript’s existing figures.
