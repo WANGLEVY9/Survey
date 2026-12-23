@@ -177,6 +177,7 @@
       if (!data || !Array.isArray(data.papers) || !Array.isArray(data.assignments)) throw new Error('The catalog response has an invalid structure.');
       initializeData(data);
       renderAll();
+      setupReveal();
     } catch (error) {
       console.error(error);
       const offline = navigator.onLine === false;
@@ -227,6 +228,17 @@
     renderFigures();
     renderPapers();
     loadResources();
+  }
+
+  function setupReveal() {
+    const targets = document.querySelectorAll('.panel, .metric-primary, .metric-secondary, .rq-row, .figure-list figure, .download-item');
+    if (!('IntersectionObserver' in window)) { targets.forEach(node => node.classList.add('in')); return; }
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) { entry.target.classList.add('in'); observer.unobserve(entry.target); }
+      });
+    }, { threshold: 0.12 });
+    targets.forEach(node => { node.classList.add('reveal'); observer.observe(node); });
   }
 
   function renderFigures() {
