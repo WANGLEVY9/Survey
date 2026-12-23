@@ -4,6 +4,18 @@
   const PAGE_SIZE = 12;
   const DOMAIN_COLORS = { ADS: '#0072B2', UAV: '#E69F00', Robotics: '#009E73', 'Cross-domain': '#CC79A7' };
   const DOMAIN_EMOJI = { ADS: '🚗', UAV: '🛸', Robotics: '🤖', 'Cross-domain': '🔀' };
+  const FIGURES = [
+    { name: 'survey-overview', title: 'Survey overview', desc: 'Three domains, four testing activities, five technique families, and a shared reliability layer.', preview: 'png', formats: ['svg', 'png'] },
+    { name: 'publication-timeline', title: 'Publication timeline', desc: 'Year × primary domain with cumulative growth.', preview: 'svg', formats: ['svg', 'png', 'pdf'] },
+    { name: 'research-landscape', title: 'Research landscape', desc: 'Distinct study and assignment counts per activity and technique.', preview: 'svg', formats: ['svg', 'png', 'pdf'] },
+    { name: 'domain-rq-matrices', title: 'Domain × RQ matrices', desc: 'Multi-label coverage heatmaps.', preview: 'svg', formats: ['svg', 'png', 'pdf'] },
+    { name: 'citation-landscape', title: 'Citation landscape', desc: 'Top-cited studies (Semantic Scholar snapshot).', preview: 'svg', formats: ['svg', 'png', 'pdf'] },
+    { name: 'model-families', title: 'Model families', desc: 'LLM · VLM · MLLM · diffusion · world-model distribution.', preview: 'svg', formats: ['svg', 'png', 'pdf'] },
+    { name: 'simulator-usage', title: 'Simulator usage', desc: 'Platforms mentioned by the curated corpus.', preview: 'svg', formats: ['svg', 'png', 'pdf'] },
+    { name: 'dataset-usage', title: 'Dataset usage', desc: 'Datasets mentioned by the curated corpus.', preview: 'svg', formats: ['svg', 'png', 'pdf'] },
+    { name: 'taxonomy', title: 'Three-lens taxonomy', desc: 'RQ1 · RQ2 · RQ3 with per-family counts.', preview: 'png', formats: ['svg', 'png'] },
+    { name: 'research-agenda', title: 'Research agenda', desc: 'Challenge → direction → measurement.', preview: 'svg', formats: ['svg', 'png'] },
+  ];
   const RQ_COPY = {
     RQ1: { title: 'Testing workflow', text: 'Scenario generation, execution, fault localization and diagnosis, and repair across the testing lifecycle.' },
     RQ2: { title: 'Model techniques', text: 'Prompting, fine-tuning, retrieval, multi-agent collaboration, and other ways to adapt or support large models.' },
@@ -41,6 +53,7 @@
       'domain-filter', 'rq-filter', 'family-filter', 'model-family-filter', 'year-filter', 'sort-filter', 'reset-filters',
       'results-count', 'active-filter-note', 'paper-list', 'empty-state', 'empty-reset', 'pagination',
       'saved-views', 'selection-bar', 'selection-count', 'export-selected', 'clear-selection', 'select-all', 'save-view',
+      'figure-list', 'figure-dialog', 'figure-title', 'figure-desc', 'figure-preview', 'fig-dl-svg', 'fig-dl-png', 'fig-dl-pdf', 'fig-copy', 'figure-close',
       'export-filtered', 'provenance-snapshot', 'provenance-commit', 'paper-dialog', 'dialog-close',
       'dialog-content', 'dialog-id', 'toast',
     ];
@@ -126,6 +139,13 @@
       syncUrl();
       document.getElementById('results-count').scrollIntoView({ block: 'start', behavior: reducedMotion() ? 'auto' : 'smooth' });
     });
+    el['figure-list'].addEventListener('click', event => {
+      const button = event.target.closest('[data-figure]');
+      if (button) openFigure(button.dataset.figure, button);
+    });
+    el['figure-close'].addEventListener('click', () => el['figure-dialog'].close());
+    el['figure-dialog'].addEventListener('click', event => { if (event.target === el['figure-dialog']) el['figure-dialog'].close(); });
+    el['fig-copy'].addEventListener('click', copyFigureSvg);
     el['dialog-close'].addEventListener('click', () => el['paper-dialog'].close());
     el['paper-dialog'].addEventListener('click', event => {
       if (event.target === el['paper-dialog']) el['paper-dialog'].close();
@@ -134,6 +154,9 @@
     });
     el['paper-dialog'].addEventListener('close', () => {
       if (state.lastDialogTrigger) state.lastDialogTrigger.focus();
+    });
+    el['figure-dialog'].addEventListener('close', () => {
+      if (state.lastFigureTrigger) state.lastFigureTrigger.focus();
     });
     if ('IntersectionObserver' in window) observeSections();
     if (!/Mac|iPhone|iPad/.test(navigator.platform)) el['search-shortcut'].textContent = 'Ctrl K';
@@ -201,8 +224,48 @@
     renderSparkline();
     renderDomainBars();
     renderRqList();
+    renderFigures();
     renderPapers();
     loadResources();
+  }
+
+  function renderFigures() {
+    el['figure-list'].innerHTML = FIGURES.map((figure, index) => `
+      <figure class="${index === 0 ? 'feature-figure' : ''}">
+        <button class="figure-open" data-figure="${figure.name}" aria-label="Expand ${escapeAttr(figure.title)} at full scale">
+          <img src="assets/figures/${figure.name}.${figure.preview}" alt="${escapeAttr(figure.desc)}" loading="lazy">
+        </button>
+        <figcaption><div><strong>${escapeHtml(figure.title)}</strong><span>${escapeHtml(figure.desc)}</span></div><span class="figure-formats">${figure.formats.join(' · ').toUpperCase()}</span></figcaption>
+      </figure>`).join('');
+  }
+
+  function openFigure(name, trigger) {
+    const figure = FIGURES.find(item => item.name === name);
+    if (!figure) return;
+    state.currentFigure = figure;
+    state.lastFigureTrigger = trigger;
+    el['figure-title'].textContent = figure.title;
+    el['figure-desc'].textContent = figure.desc;
+    el['figure-preview'].src = `assets/figures/${figure.name}.svg`;
+    el['figure-preview'].alt = figure.desc;
+    el['fig-dl-svg'].href = `assets/figures/${figure.name}.svg`;
+    el['fig-dl-png'].href = `assets/figures/${figure.name}.png`;
+    el['fig-dl-pdf'].href = `assets/figures/${figure.name}.pdf`;
+    el['fig-dl-pdf'].hidden = !figure.formats.includes('pdf');
+    el['figure-dialog'].showModal();
+    el['figure-close'].focus();
+  }
+
+  async function copyFigureSvg() {
+    if (!state.currentFigure) return;
+    try {
+      const response = await fetch(`assets/figures/${state.currentFigure.name}.svg`, { cache: 'no-store' });
+      const text = await response.text();
+      await navigator.clipboard.writeText(text);
+      showToast('SVG markup copied');
+    } catch (_) {
+      showToast('Copy unavailable; use Download SVG');
+    }
   }
 
   async function loadResources() {

@@ -115,8 +115,14 @@ def run():
 
         page.locator("#figures").scroll_into_view_if_needed()
         page.wait_for_timeout(300)
-        broken_images = page.locator("img").evaluate_all("images => images.filter(image => !image.complete || image.naturalWidth === 0).map(image => image.src)")
+        broken_images = page.locator("img").evaluate_all("images => images.filter(image => image.src && (!image.complete || image.naturalWidth === 0)).map(image => image.src)")
         assert not broken_images, broken_images
+        page.locator(".figure-open").first.click()
+        assert page.locator("#figure-dialog").evaluate("dialog => dialog.open")
+        assert page.locator("#fig-dl-svg").get_attribute("href").endswith(".svg")
+        assert page.locator("#figure-preview").get_attribute("src").endswith(".svg")
+        page.locator("#figure-close").click()
+        assert not page.locator("#figure-dialog").evaluate("dialog => dialog.open")
         page.locator("#figures").screenshot(path=str(OUT / "survey-figures-section.png"))
         report["desktop"] = {"title": page.title(), "papers": 135, "assignments": 444, "broken_images": len(broken_images)}
 
