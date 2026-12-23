@@ -61,14 +61,28 @@ def main():
     glow = glow.filter(ImageFilter.GaussianBlur(180))
     base = Image.alpha_composite(base, glow)
 
+    dots = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    dd = ImageDraw.Draw(dots)
+    for gx in range(20, W, 46):
+        for gy in range(20, H, 46):
+            dd.ellipse((gx, gy, gx + 2, gy + 2), fill=(255, 255, 255, 14))
+    base = Image.alpha_composite(base, dots)
+
+    card = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    cd = ImageDraw.Draw(card)
+    cd.rounded_rectangle((1298, 168, 2362, 882), radius=26, fill=(6, 20, 26, 120))
+    card = card.filter(ImageFilter.GaussianBlur(18))
+    base = Image.alpha_composite(base, card)
+    framed = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    fd = ImageDraw.Draw(framed)
+    fd.rounded_rectangle((1310, 160, 2350, 870), radius=24, fill=(250, 252, 251, 255), outline=(255, 255, 255, 90), width=3)
+    base = Image.alpha_composite(base, framed)
+
     art = Image.open(ART / "testing-core.png").convert("RGBA")
-    art.thumbnail((1040, 700), Image.LANCZOS)
-    shadow = Image.new("RGBA", art.size, (0, 0, 0, 0))
-    sh = ImageDraw.Draw(shadow)
-    sh.ellipse((60, art.height - 200, art.width - 60, art.height - 60), fill=(0, 0, 0, 90))
-    shadow = shadow.filter(ImageFilter.GaussianBlur(40))
-    base.alpha_composite(shadow, (1330, 200 + art.height - 160))
-    base.alpha_composite(art, (1330, 200))
+    art.thumbnail((1000, 640), Image.LANCZOS)
+    base.alpha_composite(art, (1330, 190))
+    cap = ImageDraw.Draw(base)
+    cap.text((1330, 838), "Closed-loop testing: generate → execute → diagnose → repair", font=ImageFont.truetype("/System/Library/Fonts/Supplemental/Arial.ttf", 26), fill=(90, 110, 105))
 
     draw = ImageDraw.Draw(base)
     georgia = "/System/Library/Fonts/Supplemental/Georgia Bold.ttf"
