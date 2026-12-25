@@ -10,7 +10,7 @@ PUBLIC_FIGURES = ROOT / "docs" / "assets" / "figures"
 
 class GeneratedFigureTests(unittest.TestCase):
     def test_all_three_formats_are_nonempty_and_have_valid_signatures(self):
-        for stem in ("publication-timeline", "research-landscape", "domain-rq-matrices", "citation-landscape", "simulator-usage", "dataset-usage", "model-families"):
+        for stem in ("publication-timeline", "research-landscape", "domain-rq-matrices", "citation-landscape", "simulator-usage", "dataset-usage", "model-families", "rq3-reliability"):
             png = FIGURES / f"{stem}.png"
             pdf = FIGURES / f"{stem}.pdf"
             svg = FIGURES / f"{stem}.svg"

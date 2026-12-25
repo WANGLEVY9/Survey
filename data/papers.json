@@ -290,12 +290,12 @@
       "inferred_model_families": [
         "LLM"
       ],
-      "project_url": "https://caixxuan.github.io/Text2Scenario.GitHub.io.",
+      "project_url": "https://caixxuan.github.io/Text2Scenario.GitHub.io",
       "reference_match": true,
       "model_families": [
         "LLM"
       ],
-      "hardware": "-"
+      "hardware": ""
     },
     {
       "id": "P014",
@@ -452,9 +452,15 @@
       "citation_checked_at": "2026-12-23",
       "models": [],
       "models_reviewed": false,
-      "inferred_model_families": [],
+      "inferred_model_families": [
+        "LLM",
+        "VLM"
+      ],
       "reference_match": false,
-      "model_families": []
+      "model_families": [
+        "LLM",
+        "VLM"
+      ]
     },
     {
       "id": "P018",
@@ -614,11 +620,17 @@
       "s2_venue": "arXiv.org",
       "models": [],
       "models_reviewed": false,
-      "inferred_model_families": [],
-      "project_url": "https://robotwin-platform.github.io/,",
-      "code_url": "https://github.com/robotwin-Platform/robotwin/.",
+      "inferred_model_families": [
+        "MLLM",
+        "VLM"
+      ],
+      "project_url": "https://robotwin-platform.github.io/",
+      "code_url": "https://github.com/robotwin-Platform/robotwin/",
       "reference_match": false,
-      "model_families": []
+      "model_families": [
+        "MLLM",
+        "VLM"
+      ]
     },
     {
       "id": "P020",
@@ -749,7 +761,7 @@
       "inferred_model_families": [
         "LLM"
       ],
-      "project_url": "https://recover-ontothor.github.io.",
+      "project_url": "https://recover-ontothor.github.io",
       "reference_match": false,
       "model_families": [
         "LLM"
@@ -806,9 +818,13 @@
       "citation_checked_at": "2026-12-23",
       "models": [],
       "models_reviewed": false,
-      "inferred_model_families": [],
+      "inferred_model_families": [
+        "LLM"
+      ],
       "reference_match": false,
-      "model_families": [],
+      "model_families": [
+        "LLM"
+      ],
       "project_url": "https://www.mdpi.com/2079-9292/14/16/3177"
     },
     {
@@ -961,8 +977,8 @@
       ],
       "models_reviewed": false,
       "inferred_model_families": [
-        "VLM",
-        "LLM"
+        "LLM",
+        "VLM"
       ],
       "reference_match": false,
       "model_families": [
@@ -1112,12 +1128,14 @@
       "citation_checked_at": "2026-12-23",
       "models": [],
       "models_reviewed": false,
-      "inferred_model_families": [],
+      "inferred_model_families": [
+        "LLM"
+      ],
       "reference_match": true,
       "model_families": [
         "LLM"
       ],
-      "hardware": "-"
+      "hardware": ""
     },
     {
       "id": "P029",
@@ -1262,7 +1280,7 @@
       "model_families": [
         "LLM"
       ],
-      "hardware": "-"
+      "hardware": ""
     },
     {
       "id": "P032",
@@ -1497,7 +1515,9 @@
       "citation_checked_at": "2026-12-23",
       "models": [],
       "models_reviewed": false,
-      "inferred_model_families": [],
+      "inferred_model_families": [
+        "LLM"
+      ],
       "reference_match": true,
       "model_families": [
         "LLM"
@@ -1565,7 +1585,7 @@
       "inferred_model_families": [
         "LLM"
       ],
-      "code_url": "https://github.com/TUM-AVS/From-Words-to-Collisions.",
+      "code_url": "https://github.com/TUM-AVS/From-Words-to-Collisions",
       "reference_match": true,
       "model_families": [
         "LLM"
@@ -1635,9 +1655,13 @@
       "citation_checked_at": "2026-12-23",
       "models": [],
       "models_reviewed": false,
-      "inferred_model_families": [],
+      "inferred_model_families": [
+        "LLM"
+      ],
       "reference_match": false,
-      "model_families": [],
+      "model_families": [
+        "LLM"
+      ],
       "project_url": "https://ssrn.com/abstract=6537456"
     },
     {
@@ -1768,8 +1792,8 @@
       "models": [],
       "models_reviewed": false,
       "inferred_model_families": [
-        "VLM",
-        "LLM"
+        "LLM",
+        "VLM"
       ],
       "reference_match": false,
       "model_families": [
@@ -2077,9 +2101,13 @@
       "citation_checked_at": "2026-12-23",
       "models": [],
       "models_reviewed": false,
-      "inferred_model_families": [],
+      "inferred_model_families": [
+        "LLM"
+      ],
       "reference_match": false,
-      "model_families": []
+      "model_families": [
+        "LLM"
+      ]
     },
     {
       "id": "P053",
@@ -2150,9 +2178,15 @@
       "s2_venue": "Conference on Robot Learning",
       "models": [],
       "models_reviewed": false,
-      "inferred_model_families": [],
+      "inferred_model_families": [
+        "LLM",
+        "MLLM"
+      ],
       "reference_match": false,
-      "model_families": [],
+      "model_families": [
+        "LLM",
+        "MLLM"
+      ],
       "project_url": "https://proceedings.mlr.press/v270/hua25a.html"
     },
     {
@@ -2216,8 +2250,8 @@
       "models": [],
       "models_reviewed": false,
       "inferred_model_families": [
-        "MLLM",
-        "LLM"
+        "LLM",
+        "MLLM"
       ],
       "reference_match": false,
       "model_families": [
@@ -2280,8 +2314,8 @@
       "models": [],
       "models_reviewed": false,
       "inferred_model_families": [
-        "MLLM",
-        "LLM"
+        "LLM",
+        "MLLM"
       ],
       "reference_match": true,
       "model_families": [
@@ -2289,7 +2323,7 @@
         "MLLM"
       ],
       "code_url": "https://github.com/s95huang/DriveSOTIF",
-      "hardware": "-"
+      "hardware": ""
     },
     {
       "id": "P057",
@@ -2498,7 +2532,7 @@
       "model_families": [
         "LLM"
       ],
-      "hardware": "-"
+      "hardware": ""
     },
     {
       "id": "P061",
@@ -2566,15 +2600,15 @@
       "models": [],
       "models_reviewed": false,
       "inferred_model_families": [
-        "LLM",
-        "Diffusion Model"
+        "Diffusion Model",
+        "LLM"
       ],
       "reference_match": true,
       "model_families": [
         "Diffusion Model",
         "LLM"
       ],
-      "hardware": "-"
+      "hardware": ""
     },
     {
       "id": "P062",
@@ -2646,15 +2680,15 @@
       "models": [],
       "models_reviewed": false,
       "inferred_model_families": [
-        "LLM",
-        "Diffusion Model"
+        "Diffusion Model",
+        "LLM"
       ],
       "reference_match": true,
       "model_families": [
         "Diffusion Model",
         "LLM"
       ],
-      "hardware": "-"
+      "hardware": ""
     },
     {
       "id": "P066",
@@ -2696,11 +2730,26 @@
       "citation_count": null,
       "citation_source": "",
       "citation_checked_at": "2026-12-23",
-      "models": [],
+      "models": [
+        {
+          "name": "Claude 3.5",
+          "source": "title/abstract",
+          "evidence": "Llm-based autonomous automotive testing simulation with claude 3.5 sonnet"
+        },
+        {
+          "name": "Claude 3",
+          "source": "title/abstract",
+          "evidence": "Llm-based autonomous automotive testing simulation with claude 3."
+        }
+      ],
       "models_reviewed": false,
-      "inferred_model_families": [],
+      "inferred_model_families": [
+        "LLM"
+      ],
       "reference_match": false,
-      "model_families": []
+      "model_families": [
+        "LLM"
+      ]
     },
     {
       "id": "P067",
@@ -3311,9 +3360,13 @@
       "citation_checked_at": "2026-12-23",
       "models": [],
       "models_reviewed": false,
-      "inferred_model_families": [],
+      "inferred_model_families": [
+        "VLM"
+      ],
       "reference_match": false,
-      "model_families": []
+      "model_families": [
+        "VLM"
+      ]
     },
     {
       "id": "P081",
@@ -3509,7 +3562,7 @@
         "Diffusion Model",
         "LLM"
       ],
-      "hardware": "-"
+      "hardware": ""
     },
     {
       "id": "P084",
@@ -3570,8 +3623,8 @@
       "models": [],
       "models_reviewed": false,
       "inferred_model_families": [
-        "MLLM",
-        "LLM"
+        "LLM",
+        "MLLM"
       ],
       "reference_match": true,
       "model_families": [
@@ -3644,15 +3697,15 @@
       "models": [],
       "models_reviewed": false,
       "inferred_model_families": [
-        "MLLM",
-        "LLM"
+        "LLM",
+        "MLLM"
       ],
       "reference_match": true,
       "model_families": [
         "LLM",
         "MLLM"
       ],
-      "hardware": "-"
+      "hardware": ""
     },
     {
       "id": "P086",
@@ -3975,7 +4028,9 @@
       "citation_checked_at": "2026-12-23",
       "models": [],
       "models_reviewed": false,
-      "inferred_model_families": [],
+      "inferred_model_families": [
+        "LLM"
+      ],
       "reference_match": true,
       "model_families": [
         "LLM"
@@ -4034,7 +4089,9 @@
       "citation_checked_at": "2026-12-23",
       "models": [],
       "models_reviewed": false,
-      "inferred_model_families": [],
+      "inferred_model_families": [
+        "LLM"
+      ],
       "reference_match": true,
       "model_families": [
         "LLM"
@@ -4096,9 +4153,13 @@
       "citation_checked_at": "2026-12-23",
       "models": [],
       "models_reviewed": false,
-      "inferred_model_families": [],
+      "inferred_model_families": [
+        "LLM"
+      ],
       "reference_match": false,
-      "model_families": []
+      "model_families": [
+        "LLM"
+      ]
     },
     {
       "id": "P094",
@@ -4491,9 +4552,13 @@
       "citation_checked_at": "2026-12-23",
       "models": [],
       "models_reviewed": false,
-      "inferred_model_families": [],
+      "inferred_model_families": [
+        "LLM"
+      ],
       "reference_match": false,
-      "model_families": []
+      "model_families": [
+        "LLM"
+      ]
     },
     {
       "id": "P106",
@@ -4741,7 +4806,7 @@
       "inferred_model_families": [
         "LLM"
       ],
-      "code_url": "https://github.com/anjaliParashar/crash2scenario.",
+      "code_url": "https://github.com/anjaliParashar/crash2scenario",
       "reference_match": true,
       "model_families": [
         "LLM"
@@ -4804,8 +4869,8 @@
       "models": [],
       "models_reviewed": false,
       "inferred_model_families": [
-        "LLM",
-        "Diffusion Model"
+        "Diffusion Model",
+        "LLM"
       ],
       "reference_match": true,
       "model_families": [
@@ -4864,9 +4929,13 @@
       "citation_checked_at": "2026-12-23",
       "models": [],
       "models_reviewed": false,
-      "inferred_model_families": [],
+      "inferred_model_families": [
+        "World Model"
+      ],
       "reference_match": false,
-      "model_families": []
+      "model_families": [
+        "World Model"
+      ]
     },
     {
       "id": "P118",
@@ -5206,9 +5275,13 @@
       "citation_checked_at": "2026-12-23",
       "models": [],
       "models_reviewed": false,
-      "inferred_model_families": [],
+      "inferred_model_families": [
+        "VLM"
+      ],
       "reference_match": false,
-      "model_families": []
+      "model_families": [
+        "VLM"
+      ]
     },
     {
       "id": "P125",
@@ -5328,13 +5401,17 @@
       "citation_checked_at": "2026-12-23",
       "models": [],
       "models_reviewed": false,
-      "inferred_model_families": [],
+      "inferred_model_families": [
+        "LLM",
+        "MLLM"
+      ],
       "reference_match": true,
       "model_families": [
+        "LLM",
         "MLLM"
       ],
       "project_url": "https://zihaosheng.github.io/Talk2Traffic/",
-      "hardware": "-"
+      "hardware": ""
     },
     {
       "id": "P128",
@@ -5411,7 +5488,7 @@
       "model_families": [
         "LLM"
       ],
-      "hardware": "-"
+      "hardware": ""
     },
     {
       "id": "P129",
@@ -5530,7 +5607,7 @@
       "inferred_model_families": [
         "LLM"
       ],
-      "project_url": "https://sites.google.com/view/aesop-llm.",
+      "project_url": "https://sites.google.com/view/aesop-llm",
       "reference_match": false,
       "model_families": [
         "LLM"
@@ -5769,7 +5846,7 @@
       "models": [],
       "models_reviewed": false,
       "inferred_model_families": [],
-      "project_url": "https://ariostgx.github.io/ProSim.",
+      "project_url": "https://ariostgx.github.io/ProSim",
       "reference_match": true,
       "model_families": [
         "LLM"
@@ -5835,7 +5912,7 @@
       "inferred_model_families": [
         "LLM"
       ],
-      "project_url": "https://ariostgx.github.io/lctgen.",
+      "project_url": "https://ariostgx.github.io/lctgen",
       "reference_match": true,
       "model_families": [
         "LLM"
@@ -6100,9 +6177,13 @@
       "citation_checked_at": "2026-12-23",
       "models": [],
       "models_reviewed": false,
-      "inferred_model_families": [],
+      "inferred_model_families": [
+        "LLM"
+      ],
       "reference_match": false,
-      "model_families": []
+      "model_families": [
+        "LLM"
+      ]
     },
     {
       "id": "P145",
@@ -6358,7 +6439,7 @@
         "LLM"
       ],
       "code_url": "https://github.com/TrafficComposer/TrafficAlign",
-      "hardware": "-"
+      "hardware": ""
     },
     {
       "id": "P149",
@@ -6707,9 +6788,13 @@
       "citation_checked_at": "2026-12-23",
       "models": [],
       "models_reviewed": false,
-      "inferred_model_families": [],
+      "inferred_model_families": [
+        "LLM"
+      ],
       "reference_match": false,
-      "model_families": []
+      "model_families": [
+        "LLM"
+      ]
     },
     {
       "id": "P155",
@@ -6842,7 +6927,7 @@
         "LLM"
       ],
       "code_url": "https://github.com/echoleaeperw/LRF",
-      "hardware": "-"
+      "hardware": ""
     },
     {
       "id": "P158",
@@ -6981,7 +7066,7 @@
       "inferred_model_families": [
         "LLM"
       ],
-      "project_url": "https://vfishc.github.io/chatdyn.",
+      "project_url": "https://vfishc.github.io/chatdyn",
       "reference_match": false,
       "model_families": [
         "LLM"
@@ -7234,12 +7319,14 @@
       "citation_checked_at": "2026-12-23",
       "models": [],
       "models_reviewed": false,
-      "inferred_model_families": [],
+      "inferred_model_families": [
+        "VLM"
+      ],
       "reference_match": true,
       "model_families": [
         "VLM"
       ],
-      "hardware": "-"
+      "hardware": ""
     },
     {
       "id": "P165",
@@ -7288,9 +7375,12 @@
       "citation_checked_at": "2026-12-23",
       "models": [],
       "models_reviewed": false,
-      "inferred_model_families": [],
+      "inferred_model_families": [
+        "LLM"
+      ],
       "reference_match": true,
       "model_families": [
+        "LLM",
         "VLM"
       ],
       "hardware": "API"
@@ -7482,7 +7572,9 @@
       "citation_checked_at": "2026-12-23",
       "models": [],
       "models_reviewed": false,
-      "inferred_model_families": [],
+      "inferred_model_families": [
+        "LLM"
+      ],
       "reference_match": true,
       "model_families": [
         "LLM"
@@ -7592,12 +7684,14 @@
       "citation_checked_at": "2026-12-23",
       "models": [],
       "models_reviewed": false,
-      "inferred_model_families": [],
+      "inferred_model_families": [
+        "VLM"
+      ],
       "reference_match": true,
       "model_families": [
         "VLM"
       ],
-      "hardware": "-"
+      "hardware": ""
     },
     {
       "id": "P172",
@@ -7812,7 +7906,7 @@
       "abstract": "The pursuit of general-purpose robotics has yielded impressive foundation models, yet simulation-based benchmarking remains a bottleneck due to rapid performance saturation and a lack of true generalization testing. Existing benchmarks often exhibit significant domain overlap between training and evaluation, trivializing success rates and obscuring insights into robustness. We introduce RoboLab, a simulation benchmarking framework designed to address these challenges. Concretely, our framework is designed to answer two questions: (1) to what extent can we understand the performance of a real-world policy by analyzing its behavior in simulation, and (2) which factor most strongly affect policy behavior. First, RoboLab enables human-authored and LLM-enabled generation of scenes and tasks in a robot- and policy-agnostic manner within a high-fidelity simulation environment. We introduce an accompanying RoboLab-120 benchmark, consisting of 120 tasks categorized into three competency axes: visual, procedural, relational, across three difficulty levels. Second, we introduce a systematic analysis of real-world policies that quantify both their performance and the sensitivity of their behavior to controlled perturbations, exposing significant performance gap in current state-of-the-art models. By providing granular metrics and a scalable toolset, RoboLab offers a scalable framework for evaluating the true generalization capabilities of task-generalist robotic policies. Project website: https://research.nvidia.com/labs/srl/projects/robolab/.",
       "abstract_source": "Semantic Scholar",
       "s2_venue": "Robotics",
-      "project_url": "https://research.nvidia.com/labs/srl/projects/robolab/."
+      "project_url": "https://research.nvidia.com/labs/srl/projects/robolab/"
     },
     {
       "id": "P175",
@@ -8138,7 +8232,9 @@
       "citation_checked_at": "2026-12-23",
       "models": [],
       "models_reviewed": false,
-      "inferred_model_families": [],
+      "inferred_model_families": [
+        "LLM"
+      ],
       "reference_match": true,
       "model_families": [
         "LLM"
@@ -8225,7 +8321,7 @@
         "LLM"
       ],
       "project_url": "https://zhenhaooo.github.io/PCASim.github.io/",
-      "hardware": "-"
+      "hardware": ""
     },
     {
       "id": "P188",
@@ -8360,7 +8456,7 @@
       "model_families": [
         "Diffusion Model"
       ],
-      "hardware": "-"
+      "hardware": ""
     },
     {
       "id": "P192",
@@ -8605,9 +8701,13 @@
       "citation_checked_at": "2026-12-23",
       "models": [],
       "models_reviewed": false,
-      "inferred_model_families": [],
+      "inferred_model_families": [
+        "VLM"
+      ],
       "reference_match": false,
-      "model_families": []
+      "model_families": [
+        "VLM"
+      ]
     },
     {
       "id": "P197",
@@ -8666,7 +8766,7 @@
         "LLM"
       ],
       "code_url": "https://github.com/ftgTUGraz/Chat2Scenario",
-      "hardware": "-",
+      "hardware": "",
       "s2_paper_id": "1863a77dc2715773aeb7578cd2a9174df67a0b48",
       "s2_title": "Chat2Scenario: Scenario Extraction From Dataset Through Utilization of Large Language Model",
       "publication_date": "2024-04-24",
@@ -8721,9 +8821,13 @@
       "citation_checked_at": "2026-12-23",
       "models": [],
       "models_reviewed": false,
-      "inferred_model_families": [],
+      "inferred_model_families": [
+        "LLM"
+      ],
       "reference_match": false,
-      "model_families": [],
+      "model_families": [
+        "LLM"
+      ],
       "s2_paper_id": "ac3b792b04c2be35965b09d43d6ac94ae3ea1c99",
       "s2_title": "Testing Learning-Enabled Cyber-Physical Systems with Large-Language Models: A Formal Approach",
       "publication_date": "2023-11-13",
@@ -8784,8 +8888,8 @@
       "models": [],
       "models_reviewed": false,
       "inferred_model_families": [
-        "LLM",
-        "Diffusion Model"
+        "Diffusion Model",
+        "LLM"
       ],
       "reference_match": true,
       "model_families": [

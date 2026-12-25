@@ -2,20 +2,23 @@
   'use strict';
 
   const PAGE_SIZE = 12;
-  const DOMAIN_COLORS = { ADS: '#0072B2', UAV: '#E69F00', Robotics: '#009E73', 'Cross-domain': '#CC79A7' };
+  const DOMAIN_COLORS = { ADS: '#0B6E99', UAV: '#D97706', Robotics: '#0D8A72', 'Cross-domain': '#9A4C80' };
   const DOMAIN_EMOJI = { ADS: '🚗', UAV: '🛸', Robotics: '🤖', 'Cross-domain': '🔀' };
   const FIGURES = [
-    { name: 'survey-overview', title: 'Survey overview', desc: 'Nested architecture: inputs → model families → testing evidence, on shared datasets & simulators.', preview: 'png', formats: ['svg', 'png'] },
-    { name: 'fm-timeline', title: 'FM development timeline', desc: 'Foundation-model milestones 2017–2025 by family.', preview: 'png', formats: ['svg', 'png'] },
-    { name: 'publication-timeline', title: 'Publication timeline', desc: 'Year × primary domain with cumulative growth.', preview: 'svg', formats: ['svg', 'png', 'pdf'] },
-    { name: 'research-landscape', title: 'Research landscape', desc: 'Distinct study and assignment counts per activity and technique.', preview: 'svg', formats: ['svg', 'png', 'pdf'] },
-    { name: 'domain-rq-matrices', title: 'Domain × RQ matrices', desc: 'Multi-label coverage heatmaps.', preview: 'svg', formats: ['svg', 'png', 'pdf'] },
-    { name: 'citation-landscape', title: 'Citation landscape', desc: 'Top-cited studies (Semantic Scholar snapshot).', preview: 'svg', formats: ['svg', 'png', 'pdf'] },
-    { name: 'model-families', title: 'Model families', desc: 'LLM · VLM · MLLM · diffusion · world-model distribution.', preview: 'svg', formats: ['svg', 'png', 'pdf'] },
-    { name: 'simulator-usage', title: 'Simulator usage', desc: 'Platforms mentioned by the curated corpus.', preview: 'svg', formats: ['svg', 'png', 'pdf'] },
-    { name: 'dataset-usage', title: 'Dataset usage', desc: 'Datasets mentioned by the curated corpus.', preview: 'svg', formats: ['svg', 'png', 'pdf'] },
-    { name: 'taxonomy', title: 'Three-lens taxonomy', desc: 'RQ1 · RQ2 · RQ3 with per-family counts.', preview: 'png', formats: ['svg', 'png'] },
-    { name: 'research-agenda', title: 'Research agenda', desc: 'Challenge → direction → measurement.', preview: 'svg', formats: ['svg', 'png'] },
+    { name: 'concept-panorama', title: 'Tri-domain closed-loop panorama', desc: 'Multimodal testing inputs → 5 foundation-model families & closed-loop workflow → ADS, UAV & Robotics assurance outputs.', preview: 'png', formats: ['svg', 'png', 'pdf'] },
+    { name: 'survey-overview', title: 'Nested model & ecosystem architecture', desc: 'Modality nesting (MLLM ⊃ VLM ⊃ LLM), Diffusion denoising, World rollouts, brand tiles & RQ3 guardrails.', preview: 'png', formats: ['svg', 'png', 'pdf'] },
+    { name: 'taxonomy', title: 'Three-lens research taxonomy', desc: 'RQ1 workflow · RQ2 model techniques · RQ3 capabilities, granularity & guardrails with subcategory counts.', preview: 'png', formats: ['svg', 'png', 'pdf'] },
+    { name: 'fm-timeline', title: 'FM & UAS testing timeline (2017–2026)', desc: 'Segmented 6-lane co-evolution across 5 foundation-model families and surveyed UAS testing milestones.', preview: 'png', formats: ['svg', 'png', 'pdf'] },
+    { name: 'publication-timeline', title: 'Publication velocity & modality shift', desc: 'Annual output by domain + cumulative trajectory + expansion beyond text-only LLMs.', preview: 'png', formats: ['svg', 'png', 'pdf'] },
+    { name: 'rq3-reliability', title: 'RQ3 capabilities & testing granularity', desc: 'Manuscript §6.1–6.2 synthesis across 5 fundamental capabilities (n=161) and 3 SUT test levels (n=75).', preview: 'png', formats: ['svg', 'png', 'pdf'] },
+    { name: 'research-landscape', title: 'RQ1 & RQ2 research landscape', desc: 'Domain-stacked distinct study counts vs. total multi-label category assignments.', preview: 'png', formats: ['svg', 'png', 'pdf'] },
+    { name: 'domain-rq-matrices', title: 'Domain × RQ coverage matrices', desc: 'Cross-tabulated heatmaps with within-domain penetration percentages.', preview: 'png', formats: ['svg', 'png', 'pdf'] },
+    { name: 'model-families', title: 'Foundation model families', desc: 'LLM · VLM · MLLM · Diffusion · World Model distribution stacked by unmanned domain.', preview: 'png', formats: ['svg', 'png', 'pdf'] },
+    { name: 'simulator-usage', title: 'Simulation & autopilot stacks', desc: '21 driving simulators, UAV autopilot/SITL stacks & robotics testbeds mentioned across the corpus.', preview: 'png', formats: ['svg', 'png', 'pdf'] },
+    { name: 'dataset-usage', title: 'Datasets & failure benchmarks', desc: '8 crash archives, driving perception logs & robotic failure suites mentioned across the corpus.', preview: 'png', formats: ['svg', 'png', 'pdf'] },
+    { name: 'citation-landscape', title: 'Bibliometric citation landscape', desc: 'Top-15 cited studies annotated with normalized venues (Semantic Scholar snapshot).', preview: 'png', formats: ['svg', 'png', 'pdf'] },
+    { name: 'research-agenda', title: 'Open challenges & research agenda', desc: '3-column matrix pairing observed evidence gaps with technical pipelines and falsifiable metrics.', preview: 'png', formats: ['svg', 'png', 'pdf'] },
+    { name: 'repo-hero', title: 'Repository hero showcase', desc: 'Dark-editorial flagship banner with corpus metrics and closed-loop testing core.', preview: 'png', formats: ['svg', 'png', 'pdf'] },
   ];
   const RQ_COPY = {
     RQ1: { title: 'Testing workflow', text: 'Scenario generation, execution, fault localization and diagnosis, and repair across the testing lifecycle.' },
@@ -127,6 +130,13 @@
     el['menu-button'].addEventListener('click', () => setSidebar(!el.sidebar.classList.contains('open')));
     el['sidebar-scrim'].addEventListener('click', () => setSidebar(false));
     document.querySelectorAll('.nav-item, .brand').forEach(link => link.addEventListener('click', () => setSidebar(false)));
+    document.querySelectorAll('[data-showcase-src]').forEach(tab => tab.addEventListener('click', () => {
+      const img = document.getElementById('showcase-img');
+      if (!img) return;
+      img.src = tab.dataset.showcaseSrc;
+      img.alt = tab.dataset.showcaseAlt || '';
+      document.querySelectorAll('.showcase-tab').forEach(btn => btn.classList.toggle('active', btn === tab));
+    }));
     el['suggest-button'].addEventListener('click', () => window.open('https://github.com/WANGLEVY9/Survey/issues/new?template=new-paper.yml', '_blank', 'noopener,noreferrer'));
     el['paper-list'].addEventListener('click', event => {
       const button = event.target.closest('[data-paper-id]');

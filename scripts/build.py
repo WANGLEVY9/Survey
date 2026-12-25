@@ -22,10 +22,18 @@ RQ2_TITLES = ["Prompt Engineering", "Fine-Tuning", "Retrieval-Augmented Generati
 RQ3_TITLES = ["Hallucination Handling"]
 
 VENUE_PATTERNS = [
-    (r"Computer Vision and Pattern Recognition|\bCVPR\b", "CVPR"),
+    (r"^arXiv(?:\.org|\s+preprint.*)?$", "arXiv"),
+    (r"Computer Vision and Pattern Recognition|\bCVPR\b|\bCVPRW\b", "CVPR"),
     (r"International Conference on Automated Software Engineering|\bASE\b", "ASE"),
+    (r"AI Foundation Models and Software Engineering|\bFORGE\b", "FORGE"),
     (r"International Conference on Software Engineering|\bICSE\b", "ICSE"),
     (r"Software Testing and Analysis|\bISSTA\b", "ISSTA"),
+    (r"Software Analysis,?\s*Evolution and Reengineering|\bSANER\b", "IEEE SANER"),
+    (r"Software Reliability Engineering|\bISSRE\b", "IEEE ISSRE"),
+    (r"Asia-Pacific Software Engineering Conference|\bAPSEC\b", "APSEC"),
+    (r"Association for Computational Linguistics|\bACL\b", "ACL"),
+    (r"Empirical Methods in Natural Language Processing|\bEMNLP\b", "EMNLP"),
+    (r"Robotics:\s*Science and Systems|\bRSS\b", "RSS"),
     (r"Conference on Robotics and Automation|\bICRA\b", "ICRA"),
     (r"Intelligent Robots and Systems|\bIROS\b", "IROS"),
     (r"Conference on Learning Representations|\bICLR\b", "ICLR"),
@@ -33,11 +41,27 @@ VENUE_PATTERNS = [
     (r"AAAI Conference on Artificial Intelligence|\bAAAI\b", "AAAI"),
     (r"Intelligent Vehicles Symposium|\bIV\b", "IEEE IV"),
     (r"Intelligent Transportation Systems|\bITSC\b", "IEEE ITSC"),
-    (r"Robotics and Automation Letters", "IEEE RA-L"),
-    (r"Transactions on Software Engineering", "IEEE TSE"),
+    (r"Robotics and Automation Letters|Robotics Autom\.\s*Lett\.", "IEEE RA-L"),
+    (r"Transactions on Software Engineering|Trans\.\s*Software Eng\.", "IEEE TSE"),
+    (r"Transactions on Systems,? Man,? and Cybernetics", "IEEE T-SMC"),
+    (r"Transactions on Cognitive Communications", "IEEE TCCN"),
+    (r"Vehicular Technology Magazine", "IEEE VTM"),
+    (r"Military Communications Conference|\bMILCOM\b", "IEEE MILCOM"),
+    (r"Integrated Communications, Navigation and Surveillance|\bICNS\b", "IEEE ICNS"),
+    (r"Smart Transportation and City Engineering|\bSTCE\b", "STCE"),
+    (r"Mechatronics Technology and Intelligent Manufacturing|\bICMTIM\b", "ICMTIM"),
+    (r"Communication and Signal Processing|\bICCSP\b", "ICCSP"),
+    (r"Advanced Algorithms and Control Engineering|\bICAACE\b", "ICAACE"),
+    (r"Web Information Systems and Applications|\bWISA\b", "WISA"),
+    (r"^Automated Software Engineering$", "Autom. Softw. Eng."),
+    (r"Communications in Transportation Research", "Commun. Transp. Res."),
+    (r"Transportation Research Part E", "Transp. Res. Part E"),
+    (r"Transportmetrica A", "Transportmetrica A"),
+    (r"Eastern-European Journal of Enterprise Technologies", "EEJET"),
+    (r"Journal of Engineering Design", "J. Eng. Des."),
     (r"Transactions on Intelligent Vehicles", "IEEE T-IV"),
     (r"Transactions on Intelligent Transportation Systems", "IEEE T-ITS"),
-    (r"Transactions on Network Science and Engineering", "IEEE TNSE"),
+    (r"Transactions on Network Science and Engineering|\bTNSE\b", "IEEE TNSE"),
     (r"International Conference on Human-Robot Interaction|\bHRI\b", "HRI"),
     (r"International Conference on Acoustics, Speech|\bICASSP\b", "ICASSP"),
     (r"European Conference on Computer Vision|\bECCV\b", "ECCV"),
@@ -50,16 +74,22 @@ VENUE_PATTERNS = [
 
 
 def short_venue(paper):
-    venue = paper["venue"] or paper.get("s2_venue", "")
+    venue = (paper["venue"] or paper.get("s2_venue", "") or "").strip()
     if not venue or venue == "CoRR":
-        return "arXiv" if paper["arxiv"] or venue == "CoRR" else "Venue not recorded"
+        if paper.get("arxiv") or venue == "CoRR":
+            return "arXiv"
+        if "ssrn.com" in (paper.get("url") or "").lower():
+            return "SSRN"
+        return "Preprint"
     for pattern, label in VENUE_PATTERNS:
         if re.search(pattern, venue, re.I):
+            if label == "arXiv":
+                return "arXiv"
             match = re.search(r"\b(20\d{2})\b", venue)
             return label + (" " + match.group(1) if match else "")
-    if len(venue) <= 48:
+    if len(venue) <= 36:
         return venue
-    return venue[:47].rstrip() + "…"
+    return venue[:35].rstrip() + "…"
 
 
 def load():
@@ -210,8 +240,9 @@ def code_display(paper):
         links.append("[🔗 Code]({})".format(paper["code_url"]))
     if paper.get("project_url"):
         links.append("[🌐 Project]({})".format(paper["project_url"]))
-    if paper.get("hardware"):
-        links.append("💻 {}".format(paper["hardware"]))
+    hw = (paper.get("hardware") or "").strip()
+    if hw and hw not in ("-", "—", "–", "N/A", "n/a"):
+        links.append("💻 {}".format(hw))
     return " · ".join(links) if links else "—"
 
 
@@ -286,7 +317,7 @@ def sync_public_assets():
     public_figures = ROOT / "docs" / "assets" / "figures"
     public_figures.mkdir(parents=True, exist_ok=True)
     for source in (ROOT / "assets" / "figures").glob("*"):
-        if source.suffix.lower() in (".svg", ".png"):
+        if source.suffix.lower() in (".svg", ".png", ".pdf"):
             shutil.copy2(source, public_figures / source.name)
     for filename in ("papers.json", "papers.csv", "assignments.csv", "papers.bib", "summary.json", "resources.json"):
         if (DATA / filename).exists():

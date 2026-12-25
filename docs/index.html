@@ -68,18 +68,24 @@
           <section class="page-section overview-section" id="overview" aria-labelledby="overview-title">
             <div class="hero-heading">
               <div>
-                <p class="kicker">Living survey · large models × autonomous-system testing</p>
-                <h1 id="overview-title">The testing landscape,<br><em>mapped with evidence.</em></h1>
+                <p class="kicker">ACM TOSEM Survey Companion · Living Research Atlas</p>
+                <h1 id="overview-title">Large-Model Testing Across<br>Unmanned Autonomous Systems</h1>
               </div>
-              <p class="hero-summary">Explore how large models generate, execute, diagnose, and repair tests across autonomous driving, UAV, and robotic systems. Every number links back to named papers and curated classification paths.</p>
+              <p class="hero-summary">Trace how language, vision-language, multimodal, diffusion, and world models generate scenarios, execute test oracles, diagnose root causes, and repair driving, aerial, and robotic systems — backed by 135 curated studies and 444 classification links.</p>
             </div>
 
             <div class="showcase" id="showcase">
-              <img id="showcase-img" src="assets/figures/survey-overview.png" alt="Nested architecture: inputs feed multimodal, vision-language, language, diffusion and world model families that drive the testing workflow and produce testing evidence.">
-              <div class="showcase-chips">
-                <a class="showcase-chip chip-primary" href="#papers">Explore 135 papers <span aria-hidden="true">→</span></a>
-                <a class="showcase-chip chip-secondary" href="#figures">View 11 figures <span aria-hidden="true">→</span></a>
+              <div class="showcase-toolbar" role="tablist" aria-label="Featured architectural diagrams">
+                <button type="button" class="showcase-tab active" data-showcase-src="assets/figures/concept-panorama.png" data-showcase-alt="Tri-domain closed-loop testing panorama across multimodal inputs, 5 foundation-model families, and ADS, UAV, and Robotics deliverables.">Closed-Loop Panorama</button>
+                <button type="button" class="showcase-tab" data-showcase-src="assets/figures/survey-overview.png" data-showcase-alt="Nested architecture: inputs feed multimodal, vision-language, language, diffusion and world model families on shared simulators and datasets.">Model &amp; Ecosystem Architecture</button>
+                <button type="button" class="showcase-tab" data-showcase-src="assets/figures/taxonomy.png" data-showcase-alt="Three-lens taxonomy mapping RQ1 workflow, RQ2 techniques, and RQ3 capabilities, granularity, and guardrails.">Three-Lens Taxonomy</button>
+                <button type="button" class="showcase-tab" data-showcase-src="assets/figures/fm-timeline.png" data-showcase-alt="Co-evolution timeline of foundation models and UAS testing milestones from 2017 to 2026.">2017–2026 Co-Evolution</button>
+                <div class="showcase-chips">
+                  <a class="showcase-chip chip-primary" href="#papers">Browse 135 studies</a>
+                  <a class="showcase-chip chip-secondary" href="#figures">Inspect 14 figures</a>
+                </div>
               </div>
+              <img id="showcase-img" src="assets/figures/concept-panorama.png" alt="Tri-domain closed-loop testing panorama across multimodal inputs, 5 foundation-model families, and ADS, UAV, and Robotics deliverables.">
             </div>
 
             <div class="metric-strip" aria-label="Catalog summary">

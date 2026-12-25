@@ -66,7 +66,7 @@ class StaticSiteTests(unittest.TestCase):
             self.assertTrue((DOCS / path).exists(), reference)
 
     def test_concept_svgs_have_accessible_titles_and_descriptions(self):
-        for name in ("survey-overview.svg", "taxonomy.svg", "research-agenda.svg"):
+        for name in ("repo-hero.svg", "concept-panorama.svg", "survey-overview.svg", "fm-timeline.svg", "taxonomy.svg", "research-agenda.svg"):
             root = ET.parse(ROOT / "assets" / "figures" / name).getroot()
             namespace = {"svg": "http://www.w3.org/2000/svg"}
             self.assertIsNotNone(root.find("svg:title", namespace), name)

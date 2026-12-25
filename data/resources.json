@@ -6,6 +6,14 @@
       "scope": "driving",
       "url": "https://carla.org/",
       "usage": 12,
+      "by_domain": {
+        "ADS": 12
+      },
+      "by_model_family": {
+        "LLM": 11,
+        "MLLM": 1,
+        "Unspecified": 1
+      },
       "examples": [
         "P004",
         "P009",
@@ -26,6 +34,13 @@
       "scope": "driving",
       "url": "https://apollo.auto/",
       "usage": 5,
+      "by_domain": {
+        "ADS": 5
+      },
+      "by_model_family": {
+        "LLM": 4,
+        "MLLM": 1
+      },
       "examples": [
         "P020",
         "P042",
@@ -35,10 +50,69 @@
       ]
     },
     {
+      "name": "ArduPilot",
+      "scope": "uav",
+      "url": "https://ardupilot.org/",
+      "usage": 4,
+      "by_domain": {
+        "UAV": 4
+      },
+      "by_model_family": {
+        "LLM": 4
+      },
+      "examples": [
+        "P027",
+        "P045",
+        "P078",
+        "P203"
+      ]
+    },
+    {
+      "name": "Autoware",
+      "scope": "driving",
+      "url": "https://autoware.org/",
+      "usage": 3,
+      "by_domain": {
+        "ADS": 3
+      },
+      "by_model_family": {
+        "LLM": 3
+      },
+      "examples": [
+        "P059",
+        "P121",
+        "P155"
+      ]
+    },
+    {
+      "name": "PX4",
+      "scope": "uav",
+      "url": "https://px4.io/",
+      "usage": 3,
+      "by_domain": {
+        "UAV": 3
+      },
+      "by_model_family": {
+        "LLM": 2,
+        "Unspecified": 1
+      },
+      "examples": [
+        "P027",
+        "P075",
+        "P203"
+      ]
+    },
+    {
       "name": "Scenic",
       "scope": "driving",
       "url": "https://scenic-lang.org/",
       "usage": 3,
+      "by_domain": {
+        "ADS": 3
+      },
+      "by_model_family": {
+        "LLM": 3
+      },
       "examples": [
         "P009",
         "P029",
@@ -50,9 +124,33 @@
       "scope": "driving",
       "url": "https://beamng.tech/",
       "usage": 2,
+      "by_domain": {
+        "ADS": 2
+      },
+      "by_model_family": {
+        "LLM": 2,
+        "VLM": 1
+      },
       "examples": [
         "P087",
         "P133"
+      ]
+    },
+    {
+      "name": "MAVLink",
+      "scope": "uav",
+      "url": "https://mavlink.io/",
+      "usage": 2,
+      "by_domain": {
+        "UAV": 2
+      },
+      "by_model_family": {
+        "LLM": 1,
+        "Unspecified": 1
+      },
+      "examples": [
+        "P075",
+        "P162"
       ]
     },
     {
@@ -60,9 +158,61 @@
       "scope": "driving",
       "url": "https://metadriverse.github.io/metadrive/",
       "usage": 2,
+      "by_domain": {
+        "ADS": 2
+      },
+      "by_model_family": {
+        "LLM": 2,
+        "VLM": 1
+      },
       "examples": [
         "P087",
         "P104"
+      ]
+    },
+    {
+      "name": "AI2-THOR",
+      "scope": "robotics",
+      "url": "https://ai2thor.allenai.org/",
+      "usage": 1,
+      "by_domain": {
+        "Robotics": 1
+      },
+      "by_model_family": {
+        "LLM": 1
+      },
+      "examples": [
+        "P107"
+      ]
+    },
+    {
+      "name": "CarMaker",
+      "scope": "driving",
+      "url": "https://www.ipg-automotive.com/en/products-solutions/software/carmaker/",
+      "usage": 1,
+      "by_domain": {
+        "ADS": 1
+      },
+      "by_model_family": {
+        "LLM": 1
+      },
+      "examples": [
+        "P197"
+      ]
+    },
+    {
+      "name": "GenSim",
+      "scope": "robotics",
+      "url": "https://liruiw.github.io/gensim/",
+      "usage": 1,
+      "by_domain": {
+        "Robotics": 1
+      },
+      "by_model_family": {
+        "LLM": 1
+      },
+      "examples": [
+        "P152"
       ]
     },
     {
@@ -70,8 +220,90 @@
       "scope": "driving",
       "url": "https://www.lgsvlsimulator.com/",
       "usage": 1,
+      "by_domain": {
+        "ADS": 1
+      },
+      "by_model_family": {
+        "LLM": 1
+      },
       "examples": [
         "P081"
+      ]
+    },
+    {
+      "name": "OpenSCENARIO",
+      "scope": "driving",
+      "url": "https://www.asam.net/standards/detail/openscenario/",
+      "usage": 1,
+      "by_domain": {
+        "ADS": 1
+      },
+      "by_model_family": {
+        "LLM": 1
+      },
+      "examples": [
+        "P059"
+      ]
+    },
+    {
+      "name": "RCareWorld",
+      "scope": "robotics",
+      "url": "https://emprise.cs.cornell.edu/rcareworld/",
+      "usage": 1,
+      "by_domain": {
+        "Robotics": 1
+      },
+      "by_model_family": {
+        "LLM": 1
+      },
+      "examples": [
+        "P018"
+      ]
+    },
+    {
+      "name": "RoboLab",
+      "scope": "robotics",
+      "url": "https://research.nvidia.com/labs/srl/projects/robolab/",
+      "usage": 1,
+      "by_domain": {
+        "Robotics": 1
+      },
+      "by_model_family": {
+        "LLM": 1
+      },
+      "examples": [
+        "P174"
+      ]
+    },
+    {
+      "name": "RoboPlayground",
+      "scope": "robotics",
+      "url": "https://roboplayground.github.io/",
+      "usage": 1,
+      "by_domain": {
+        "Robotics": 1
+      },
+      "by_model_family": {
+        "Unspecified": 1
+      },
+      "examples": [
+        "P158"
+      ]
+    },
+    {
+      "name": "RoboTwin",
+      "scope": "robotics",
+      "url": "https://robotwin-platform.github.io/",
+      "usage": 1,
+      "by_domain": {
+        "Robotics": 1
+      },
+      "by_model_family": {
+        "VLM": 1,
+        "MLLM": 1
+      },
+      "examples": [
+        "P019"
       ]
     },
     {
@@ -79,6 +311,12 @@
       "scope": "driving",
       "url": "https://smarts.readthedocs.io/",
       "usage": 1,
+      "by_domain": {
+        "ADS": 1
+      },
+      "by_model_family": {
+        "LLM": 1
+      },
       "examples": [
         "P157"
       ]
@@ -88,8 +326,30 @@
       "scope": "driving",
       "url": "https://www.eclipse.org/sumo/",
       "usage": 1,
+      "by_domain": {
+        "ADS": 1
+      },
+      "by_model_family": {
+        "LLM": 1,
+        "MLLM": 1
+      },
       "examples": [
         "P084"
+      ]
+    },
+    {
+      "name": "WorldGym",
+      "scope": "robotics",
+      "url": "https://arxiv.org/abs/2506.00613",
+      "usage": 1,
+      "by_domain": {
+        "Robotics": 1
+      },
+      "by_model_family": {
+        "World Model": 1
+      },
+      "examples": [
+        "P116"
       ]
     },
     {
@@ -97,6 +357,8 @@
       "scope": "driving",
       "url": "https://autowarefoundation.github.io/AWSIM-Labs/",
       "usage": 0,
+      "by_domain": {},
+      "by_model_family": {},
       "examples": []
     },
     {
@@ -104,6 +366,8 @@
       "scope": "uav",
       "url": "https://microsoft.github.io/AirSim/",
       "usage": 0,
+      "by_domain": {},
+      "by_model_family": {},
       "examples": []
     },
     {
@@ -111,6 +375,8 @@
       "scope": "robotics",
       "url": "https://gazebosim.org/",
       "usage": 0,
+      "by_domain": {},
+      "by_model_family": {},
       "examples": []
     },
     {
@@ -118,6 +384,8 @@
       "scope": "robotics",
       "url": "https://aihabitat.org/",
       "usage": 0,
+      "by_domain": {},
+      "by_model_family": {},
       "examples": []
     },
     {
@@ -125,6 +393,8 @@
       "scope": "robotics",
       "url": "https://developer.nvidia.com/isaac/sim",
       "usage": 0,
+      "by_domain": {},
+      "by_model_family": {},
       "examples": []
     },
     {
@@ -132,6 +402,8 @@
       "scope": "robotics",
       "url": "https://mujoco.org/",
       "usage": 0,
+      "by_domain": {},
+      "by_model_family": {},
       "examples": []
     },
     {
@@ -139,6 +411,8 @@
       "scope": "robotics",
       "url": "https://pybullet.org/",
       "usage": 0,
+      "by_domain": {},
+      "by_model_family": {},
       "examples": []
     },
     {
@@ -146,6 +420,8 @@
       "scope": "driving",
       "url": "https://vista.csail.mit.edu/",
       "usage": 0,
+      "by_domain": {},
+      "by_model_family": {},
       "examples": []
     },
     {
@@ -153,6 +429,8 @@
       "scope": "driving",
       "url": "https://github.com/waymo-research/waymax",
       "usage": 0,
+      "by_domain": {},
+      "by_model_family": {},
       "examples": []
     },
     {
@@ -160,6 +438,8 @@
       "scope": "robotics",
       "url": "https://cyberbotics.com/",
       "usage": 0,
+      "by_domain": {},
+      "by_model_family": {},
       "examples": []
     },
     {
@@ -167,6 +447,8 @@
       "scope": "driving",
       "url": "https://github.com/esmini/esmini",
       "usage": 0,
+      "by_domain": {},
+      "by_model_family": {},
       "examples": []
     },
     {
@@ -174,6 +456,8 @@
       "scope": "driving",
       "url": "https://github.com/eleurent/highway-env",
       "usage": 0,
+      "by_domain": {},
+      "by_model_family": {},
       "examples": []
     },
     {
@@ -181,15 +465,43 @@
       "scope": "driving",
       "url": "https://www.nuplan.org/",
       "usage": 0,
+      "by_domain": {},
+      "by_model_family": {},
       "examples": []
     }
   ],
   "datasets": [
     {
+      "name": "NHTSA Crash DB",
+      "scope": "driving",
+      "url": "https://www.nhtsa.gov/research-data",
+      "usage": 5,
+      "by_domain": {
+        "ADS": 5
+      },
+      "by_model_family": {
+        "LLM": 5
+      },
+      "examples": [
+        "P042",
+        "P111",
+        "P121",
+        "P123",
+        "P129"
+      ]
+    },
+    {
       "name": "Waymo Open",
       "scope": "driving",
       "url": "https://waymo.com/open/",
       "usage": 3,
+      "by_domain": {
+        "ADS": 3
+      },
+      "by_model_family": {
+        "LLM": 3,
+        "Diffusion Model": 1
+      },
       "examples": [
         "P061",
         "P136",
@@ -201,9 +513,77 @@
       "scope": "driving",
       "url": "https://www.nuscenes.org/",
       "usage": 2,
+      "by_domain": {
+        "ADS": 2
+      },
+      "by_model_family": {
+        "LLM": 2,
+        "Diffusion Model": 1
+      },
       "examples": [
         "P112",
         "P141"
+      ]
+    },
+    {
+      "name": "AHA Failure Benchmark",
+      "scope": "robotics",
+      "url": "https://openreview.net/forum?id=JVkdSi7Ekg",
+      "usage": 1,
+      "by_domain": {
+        "Robotics": 1
+      },
+      "by_model_family": {
+        "LLM": 1,
+        "VLM": 1
+      },
+      "examples": [
+        "P026"
+      ]
+    },
+    {
+      "name": "AgentDrive",
+      "scope": "driving",
+      "url": "https://github.com/maferrag/AgentDrive",
+      "usage": 1,
+      "by_domain": {
+        "ADS": 1
+      },
+      "by_model_family": {
+        "LLM": 1
+      },
+      "examples": [
+        "P031"
+      ]
+    },
+    {
+      "name": "CIREN",
+      "scope": "driving",
+      "url": "https://www.nhtsa.gov/crash-data-systems/crash-injury-research-and-engineering-network",
+      "usage": 1,
+      "by_domain": {
+        "ADS": 1
+      },
+      "by_model_family": {
+        "LLM": 1
+      },
+      "examples": [
+        "P121"
+      ]
+    },
+    {
+      "name": "RoboFail",
+      "scope": "robotics",
+      "url": "https://aclanthology.org/2026.acl-long.602/",
+      "usage": 1,
+      "by_domain": {
+        "Robotics": 1
+      },
+      "by_model_family": {
+        "VLM": 1
+      },
+      "examples": [
+        "P181"
       ]
     },
     {
@@ -211,6 +591,13 @@
       "scope": "driving",
       "url": "https://levelxdata.com/highd-dataset/",
       "usage": 1,
+      "by_domain": {
+        "ADS": 1
+      },
+      "by_model_family": {
+        "LLM": 1,
+        "Diffusion Model": 1
+      },
       "examples": [
         "P062"
       ]
@@ -220,6 +607,8 @@
       "scope": "driving",
       "url": "https://www.a2d2.audi/",
       "usage": 0,
+      "by_domain": {},
+      "by_model_family": {},
       "examples": []
     },
     {
@@ -227,6 +616,8 @@
       "scope": "driving",
       "url": "http://apolloscape.auto/",
       "usage": 0,
+      "by_domain": {},
+      "by_model_family": {},
       "examples": []
     },
     {
@@ -234,6 +625,8 @@
       "scope": "driving",
       "url": "https://www.argoverse.org/",
       "usage": 0,
+      "by_domain": {},
+      "by_model_family": {},
       "examples": []
     },
     {
@@ -241,6 +634,8 @@
       "scope": "driving",
       "url": "https://bdd-data.berkeley.edu/",
       "usage": 0,
+      "by_domain": {},
+      "by_model_family": {},
       "examples": []
     },
     {
@@ -248,6 +643,8 @@
       "scope": "robotics",
       "url": "https://github.com/mees/calvin",
       "usage": 0,
+      "by_domain": {},
+      "by_model_family": {},
       "examples": []
     },
     {
@@ -255,6 +652,8 @@
       "scope": "driving",
       "url": "https://www.cityscapes-dataset.com/",
       "usage": 0,
+      "by_domain": {},
+      "by_model_family": {},
       "examples": []
     },
     {
@@ -262,6 +661,8 @@
       "scope": "driving",
       "url": "https://interaction-dataset.com/",
       "usage": 0,
+      "by_domain": {},
+      "by_model_family": {},
       "examples": []
     },
     {
@@ -269,6 +670,8 @@
       "scope": "driving",
       "url": "https://www.cvlibs.net/datasets/kitti/",
       "usage": 0,
+      "by_domain": {},
+      "by_model_family": {},
       "examples": []
     },
     {
@@ -276,6 +679,8 @@
       "scope": "robotics",
       "url": "https://github.com/Farama-Foundation/Metaworld",
       "usage": 0,
+      "by_domain": {},
+      "by_model_family": {},
       "examples": []
     },
     {
@@ -283,6 +688,8 @@
       "scope": "driving",
       "url": "https://once-for-auto-driving.com/",
       "usage": 0,
+      "by_domain": {},
+      "by_model_family": {},
       "examples": []
     },
     {
@@ -290,6 +697,8 @@
       "scope": "driving",
       "url": "https://scale.com/open-datasets/pandaset",
       "usage": 0,
+      "by_domain": {},
+      "by_model_family": {},
       "examples": []
     },
     {
@@ -297,6 +706,8 @@
       "scope": "robotics",
       "url": "https://github.com/stepjam/RLBench",
       "usage": 0,
+      "by_domain": {},
+      "by_model_family": {},
       "examples": []
     },
     {
@@ -304,6 +715,8 @@
       "scope": "driving",
       "url": "https://zod.zenseact.com/",
       "usage": 0,
+      "by_domain": {},
+      "by_model_family": {},
       "examples": []
     },
     {
@@ -311,29 +724,52 @@
       "scope": "driving",
       "url": "https://github.com/commaai/comma2k19",
       "usage": 0,
+      "by_domain": {},
+      "by_model_family": {},
       "examples": []
     }
   ],
   "model_families": [
     {
       "name": "LLM",
-      "usage": 95
+      "usage": 108,
+      "by_domain": {
+        "ADS": 76,
+        "UAV": 13,
+        "Robotics": 18,
+        "Cross-domain": 1
+      }
     },
     {
       "name": "VLM",
-      "usage": 9
+      "usage": 14,
+      "by_domain": {
+        "ADS": 6,
+        "Robotics": 8
+      }
     },
     {
       "name": "MLLM",
-      "usage": 7
+      "usage": 9,
+      "by_domain": {
+        "ADS": 6,
+        "Robotics": 3
+      }
     },
     {
       "name": "Diffusion Model",
-      "usage": 6
+      "usage": 6,
+      "by_domain": {
+        "ADS": 6
+      }
     },
     {
       "name": "World Model",
-      "usage": 1
+      "usage": 2,
+      "by_domain": {
+        "ADS": 1,
+        "Robotics": 1
+      }
     }
   ]
 }

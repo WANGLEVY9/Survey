@@ -25,8 +25,8 @@ MODEL_PATTERNS = [
     ("GPT-3.5", r"\bGPT[-\s]?3\.5\b"),
     ("GPT-5", r"\bGPT[-\s]?5\b"),
     ("ChatGPT", r"\bChatGPT\b"),
-    ("Claude 3", r"\bClaude[-\s]?3\b"),
     ("Claude 3.5", r"\bClaude[-\s]?3\.5\b"),
+    ("Claude 3", r"\bClaude[-\s]?3\b"),
     ("Claude 4", r"\bClaude[-\s]?4\b"),
     ("Gemini 1.5", r"\bGemini[-\s]?1\.5\b"),
     ("Gemini 2.5", r"\bGemini[-\s]?2\.5\b"),
@@ -165,21 +165,30 @@ def extract_models(title, abstract):
 def extract_model_families(title, abstract):
     text = ((title or "") + " " + (abstract or "")).lower()
     families = []
-    if re.search(r"\bmllm\b|multimodal large language model", text):
+    if re.search(r"\bmllms?\b|multimodal large language models?|multi-modal and reasoning llms?", text):
         families.append("MLLM")
-    if re.search(r"\bvlm\b|vision[-\s]language model", text):
+    if re.search(r"\bvlms?\b|\bvlas?\b|vision[-\s]language(?:[-\s]action)? models?", text):
         families.append("VLM")
-    if re.search(r"\bllm\b|large language model", text):
+    if re.search(r"\bllms?\b|large[-\s]language models?|\bgpt-[345]|\bchatgpt\b|\bclaude\b|\bllama\b", text):
         families.append("LLM")
-    if re.search(r"diffusion model", text):
+    if re.search(r"\bdiffusion models?\b|\bdiffusion regeneration\b|\bscene-level diffusion\b|\bllm-guided diffusion\b", text):
         families.append("Diffusion Model")
-    if re.search(r"world model", text):
+    if re.search(r"\bworld models?\b|\bworldgym\b|\bdrivedreamer\b", text):
         families.append("World Model")
     return families
 
 
+def clean_url(url):
+    return (url or "").strip().rstrip(".,;:)")
+
+
+def clean_hardware(value):
+    cleaned = (value or "").strip()
+    return "" if cleaned in ("-", "—", "–", "N/A", "n/a", "None", "none") else cleaned
+
+
 def extract_urls(text):
-    return re.findall(r"https?://[^\s\)\]\"<>]+", text or "")
+    return [clean_url(u) for u in re.findall(r"https?://[^\s\)\]\"<>]+", text or "") if clean_url(u)]
 
 
 def classify_url(url):
@@ -229,12 +238,12 @@ def parse_reference_readme(path):
                     project_url = link
             record = {
                 "title": title.strip(),
-                "url": url.strip(),
+                "url": clean_url(url),
                 "date": date.strip(),
                 "venue": venue.strip(),
-                "code_url": code_url,
-                "project_url": project_url,
-                "hardware": hardware.strip(),
+                "code_url": clean_url(code_url),
+                "project_url": clean_url(project_url),
+                "hardware": clean_hardware(hardware),
                 "model_family": family,
                 "reference_citation_count": citation.strip(),
             }
