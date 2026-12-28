@@ -1,5 +1,3050 @@
 {
   "schema_version": 1,
   "description": "Newly discovered works awaiting human scope and classification review. Automation must never mark a candidate accepted.",
-  "candidates": []
+  "discovery": {
+    "since": "2026-11-23",
+    "run_date": "2026-12-28",
+    "queries": [
+      "ADS",
+      "Cross-domain",
+      "Robotics",
+      "UAV"
+    ],
+    "new_records_retrieved": 133,
+    "pending_candidates": 127,
+    "reported_cost_usd": 0.004,
+    "warnings": [
+      "Robotics: truncated to the first 100 results; narrow the date window for complete coverage"
+    ]
+  },
+  "candidates": [
+    {
+      "openalex_id": "https://openalex.org/W7242009998",
+      "title": "Intelligent Tutoring System at Unibotics Web Framework for Teaching Robotics Engineering",
+      "year": 2027,
+      "publication_date": "2027-02-02",
+      "authors": [
+        "David Roldán Álvarez",
+        "Lía García Pérez",
+        "Diego Martín",
+        "José María Plaza"
+      ],
+      "doi": "10.1007/978-3-032-33868-6_23",
+      "arxiv": "",
+      "url": "https://doi.org/10.1007/978-3-032-33868-6_23",
+      "venue": "Lecture Notes in Networks and Systems",
+      "work_type": "conference-paper",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7131078049",
+      "title": "El Agente Gráfico: a semantic execution runtime for scientific agents",
+      "year": 2027,
+      "publication_date": "2027-01-01",
+      "authors": [
+        "Jiaru Bai",
+        "Abdulrahman Aldossary",
+        "Thomas Swanick",
+        "Marcel Müller",
+        "Yeonghun Kang",
+        "Changhyeok Choi",
+        "Naruki Yoshikawa",
+        "Zijian Zhang",
+        "Jin Won Lee",
+        "Tsz Wai Ko",
+        "Aiwei Yin",
+        "Mohammad Ghazi Vakili",
+        "Chris Crebolder",
+        "Varinia Bernales",
+        "Alán Aspuru‐Guzik"
+      ],
+      "doi": "10.1039/d6sc06851k",
+      "arxiv": "",
+      "url": "https://doi.org/10.1039/d6sc06851k",
+      "venue": "Chemical Science",
+      "work_type": "article",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254429050",
+      "title": "Robots on a Rope: Building, Training, Testing and Securing AI Agents, from Transformers to Teams",
+      "year": 2026,
+      "publication_date": "2026-12-25",
+      "authors": [
+        "Nagur Shareef Shaik",
+        "Teja Krishna Cherukuri"
+      ],
+      "doi": "10.5281/zenodo.25634630",
+      "arxiv": "",
+      "url": "https://doi.org/10.5281/zenodo.25634630",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "work_type": "book",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254599810",
+      "title": "WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models",
+      "year": 2026,
+      "publication_date": "2026-12-24",
+      "authors": [
+        "Hankyeol Kim",
+        "Jinwoo Park",
+        "Woojun Lee",
+        "Jaeik Park",
+        "Pilsung Kang"
+      ],
+      "doi": "10.48550/arxiv.2612.41035",
+      "arxiv": "2612.41035",
+      "url": "https://arxiv.org/abs/2612.41035",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254514824",
+      "title": "ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies",
+      "year": 2026,
+      "publication_date": "2026-12-24",
+      "authors": [
+        "Sooyoung Kim",
+        "Nicolas Dickenmann",
+        "Sai Haneesh Allu",
+        "Daniel Wu",
+        "Jack Xu",
+        "Ankit Goyal"
+      ],
+      "doi": "10.48550/arxiv.2612.41434",
+      "arxiv": "2612.41434",
+      "url": "https://arxiv.org/abs/2612.41434",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254707739",
+      "title": "One-shot contact-rich manipulation via keypoint-anchored retargeting",
+      "year": 2026,
+      "publication_date": "2026-12-24",
+      "authors": [
+        "Xinjian Deng",
+        "Jianhua Liu",
+        "Haozhe Wang",
+        "Huishi Huang",
+        "Hao Gong",
+        "Marcelo H. Ang"
+      ],
+      "doi": "10.48550/arxiv.2612.41192",
+      "arxiv": "2612.41192",
+      "url": "https://arxiv.org/abs/2612.41192",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254243634",
+      "title": "Dual-Process Knowledge Evolution for large language model-driven task planning in multiple Unmanned Aerial Vehicle systems",
+      "year": 2026,
+      "publication_date": "2026-12-24",
+      "authors": [
+        "Hongbo Yu",
+        "Bo Wang",
+        "Yifeng Niu",
+        "Kunzhong Miao",
+        "Mengyun Wang",
+        "Chang Wang"
+      ],
+      "doi": "10.1016/j.engappai.2026.117004",
+      "arxiv": "",
+      "url": "https://doi.org/10.1016/j.engappai.2026.117004",
+      "venue": "Engineering Applications of Artificial Intelligence",
+      "work_type": "article",
+      "discovered_by": [
+        "UAV"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254203427",
+      "title": "Vision-Based Language-Conditioned Pick-and-Place with State-Grounded Verification and Bounded Recovery in ROS 2",
+      "year": 2026,
+      "publication_date": "2026-12-23",
+      "authors": [
+        "John Abidemi Babalola",
+        "Caleb Olugbenga Oladepo"
+      ],
+      "doi": "10.21203/rs.3.rs-12017521/v1",
+      "arxiv": "",
+      "url": "https://doi.org/10.21203/rs.3.rs-12017521/v1",
+      "venue": "Research Square",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W4414684022",
+      "title": "Surgery-R1: Advancing surgical-VQLA with Reasoning Multimodal Large Language Model via reinforcement learning",
+      "year": 2026,
+      "publication_date": "2026-12-22",
+      "authors": [
+        "Pengfei Hao",
+        "Shuaibo Li",
+        "Hongqiu Wang",
+        "Zhizhuo Kou",
+        "Junhang Zhang",
+        "Guang Yang",
+        "Lei Zhu"
+      ],
+      "doi": "10.1016/j.media.2026.104432",
+      "arxiv": "",
+      "url": "https://doi.org/10.1016/j.media.2026.104432",
+      "venue": "Medical Image Analysis",
+      "work_type": "article",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253991045",
+      "title": "Reliable Quantitative Reasoning with Large Language Models and Scientific Machine Learning: Literature Map, Evidence Workbook, Verification Framework, and Bibliometric Data",
+      "year": 2026,
+      "publication_date": "2026-12-22",
+      "authors": [
+        "Mohammadreza Narimani",
+        "Parastoo Farajpoor"
+      ],
+      "doi": "10.5281/zenodo.25539534",
+      "arxiv": "",
+      "url": "https://doi.org/10.5281/zenodo.25539534",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "work_type": "dataset",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254206866",
+      "title": "Human-Inspired Perception Memory for Service Robots: Learning Places and Exit Views from a Single Guided Tour",
+      "year": 2026,
+      "publication_date": "2026-12-22",
+      "authors": [
+        "Praveen Kumar",
+        "K. R. Guruprasad",
+        "Tushar Sandhan"
+      ],
+      "doi": "10.48550/arxiv.2612.37427",
+      "arxiv": "2612.37427",
+      "url": "https://arxiv.org/abs/2612.37427",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254015314",
+      "title": "HingeTrace: Learning Transferable 3D Motion Guidance for Articulated Object Manipulation",
+      "year": 2026,
+      "publication_date": "2026-12-22",
+      "authors": [
+        "Yihang Zhang",
+        "Shuai Yang",
+        "Boyun Zhang",
+        "Wenxu Jia",
+        "Tao Jin"
+      ],
+      "doi": "10.48550/arxiv.2612.36514",
+      "arxiv": "2612.36514",
+      "url": "https://arxiv.org/abs/2612.36514",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253955416",
+      "title": "End-to-end human-robot collaborative 3D concrete printing framework via multimodal large language models for safety and autonomy enhancement",
+      "year": 2026,
+      "publication_date": "2026-12-22",
+      "authors": [
+        "Song Du",
+        "Wei Tong",
+        "Dong Zhang",
+        "Yiwei Weng"
+      ],
+      "doi": "10.1016/j.autcon.2026.107416",
+      "arxiv": "",
+      "url": "https://doi.org/10.1016/j.autcon.2026.107416",
+      "venue": "Automation in Construction",
+      "work_type": "article",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254196048",
+      "title": "Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning",
+      "year": 2026,
+      "publication_date": "2026-12-22",
+      "authors": [
+        "Bowen Li",
+        "Ziyong Ma",
+        "Yifan Lin",
+        "Jonathan Li",
+        "Zihan Wang",
+        "Carlton Cort",
+        "Mohammad Shaheer",
+        "Samuel J Chew",
+        "Xinyao Li",
+        "Mayank Mishra",
+        "Alexis Yihong Hao",
+        "Shibo Zhao",
+        "Yuheng Qiu",
+        "Wenshan Wang",
+        "Deva Ramanan",
+        "Shaswot Shresthamali",
+        "Narishige Abe",
+        "Guanya Shi",
+        "Sebastian Scherer"
+      ],
+      "doi": "10.48550/arxiv.2612.37604",
+      "arxiv": "2612.37604",
+      "url": "https://arxiv.org/abs/2612.37604",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253993223",
+      "title": "Vision-Language Judges Prevent Reward Hacking in Robot Manipulation RL",
+      "year": 2026,
+      "publication_date": "2026-12-21",
+      "authors": [
+        "Niclas Dern",
+        "Shengrui Lyu",
+        "Kamal Ndousse"
+      ],
+      "doi": "10.48550/arxiv.2612.33811",
+      "arxiv": "2612.33811",
+      "url": "https://arxiv.org/abs/2612.33811",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253972959",
+      "title": "LiveRUA: Towards Real-Time, Physically Interactive Robot-Use Agents",
+      "year": 2026,
+      "publication_date": "2026-12-21",
+      "authors": [
+        "Yixiang Zhu",
+        "Chenxi Xu",
+        "Jiangtao Xu",
+        "Yusong Hu",
+        "Xinyu Chen"
+      ],
+      "doi": "10.48550/arxiv.2612.34811",
+      "arxiv": "2612.34811",
+      "url": "https://arxiv.org/abs/2612.34811",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253971061",
+      "title": "Is This a Simulation or Real Life? A Blank-Slate Agent's Brain Tells the Real World From a Fake Copy",
+      "year": 2026,
+      "publication_date": "2026-12-21",
+      "authors": [
+        "Ben Kennedy"
+      ],
+      "doi": "10.5281/zenodo.25504138",
+      "arxiv": "",
+      "url": "https://doi.org/10.5281/zenodo.25504138",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253936210",
+      "title": "The Role of Artificial Intelligence in Auditing Processes and Its Effectiveness in Fraud Detection",
+      "year": 2026,
+      "publication_date": "2026-12-20",
+      "authors": [
+        "Aysun Atagan Çetin"
+      ],
+      "doi": "",
+      "arxiv": "",
+      "url": "https://as-proceeding.com/index.php/ijanser/article/view/3383",
+      "venue": "International Journal of Advanced Natural Sciences and Engineering Researches",
+      "work_type": "article",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253598711",
+      "title": "Implementing a Deterministic Validator Framework to Quantify Reliability Gaps in AI-Generated UAV Pathfinding Logic",
+      "year": 2026,
+      "publication_date": "2026-12-20",
+      "authors": [
+        "Niyati Nirmal"
+      ],
+      "doi": "10.54878/1nf2y436",
+      "arxiv": "",
+      "url": "https://doi.org/10.54878/1nf2y436",
+      "venue": "International Journal of Automation and Digital Transformation",
+      "work_type": "article",
+      "discovered_by": [
+        "UAV"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253564787",
+      "title": "Guide robot interaction for red tourism using a large language model and user behavior analysis",
+      "year": 2026,
+      "publication_date": "2026-12-20",
+      "authors": [
+        "Liting Xiong"
+      ],
+      "doi": "10.1117/12.3142995",
+      "arxiv": "",
+      "url": "https://doi.org/10.1117/12.3142995",
+      "venue": "",
+      "work_type": "conference-abstract",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253988665",
+      "title": "Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation",
+      "year": 2026,
+      "publication_date": "2026-12-20",
+      "authors": [
+        "Shuai Yang",
+        "Tianyu Wang",
+        "Jiuxiang Gu",
+        "Shaoteng Liu",
+        "Hanwen Jiang",
+        "Haodong Li",
+        "Xiangyan Liu",
+        "Tong Wu",
+        "Chongjian Ge"
+      ],
+      "doi": "10.48550/arxiv.2612.33569",
+      "arxiv": "2612.33569",
+      "url": "https://arxiv.org/abs/2612.33569",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254000982",
+      "title": "Embodied Hygiene Inspection: Zero-Shot Mobile Swabbing in Poultry Processing Facilities with Vision-Language Foundation Models",
+      "year": 2026,
+      "publication_date": "2026-12-20",
+      "authors": [
+        "Chaitanya Kumar Reddy Pallerla",
+        "Shiva Paudel",
+        "Dongyi Wang"
+      ],
+      "doi": "10.48550/arxiv.2612.33665",
+      "arxiv": "2612.33665",
+      "url": "https://arxiv.org/abs/2612.33665",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253012408",
+      "title": "Reinforcement Learning from Classical Algorithms to Deep Reinforcement Learning and Real-World Deployment",
+      "year": 2026,
+      "publication_date": "2026-12-19",
+      "authors": [
+        "Manjeet Kaur",
+        "Sanjiv Kumar",
+        "Nikki Bhardwaj"
+      ],
+      "doi": "10.56557/jobari/2026/v32i611561",
+      "arxiv": "",
+      "url": "https://doi.org/10.56557/jobari/2026/v32i611561",
+      "venue": "Journal of basic and applied research international",
+      "work_type": "article",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7253787854",
+      "title": "Vision-Language Reward Models Confuse Near-Misses with Successes in Robot Manipulation",
+      "year": 2026,
+      "publication_date": "2026-12-18",
+      "authors": [
+        "Kevin Yang",
+        "Kanpat Vesessook",
+        "Aaron Zhang"
+      ],
+      "doi": "10.48550/arxiv.2612.30279",
+      "arxiv": "2612.30279",
+      "url": "https://arxiv.org/abs/2612.30279",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7252909463",
+      "title": "Touch to Trust: Checking Vision-Language Claims by Touch Before Acting in Glovebox Waste Sorting",
+      "year": 2026,
+      "publication_date": "2026-12-17",
+      "authors": [
+        "Prathap Selvakumar"
+      ],
+      "doi": "10.48550/arxiv.2612.27750",
+      "arxiv": "2612.27750",
+      "url": "https://arxiv.org/abs/2612.27750",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7252706469",
+      "title": "The Imagining Machine and Spinoza: Letting a JEPA World Model Act Only as Far as It Understands",
+      "year": 2026,
+      "publication_date": "2026-12-17",
+      "authors": [
+        "謙治 佐籐"
+      ],
+      "doi": "10.5281/zenodo.25314993",
+      "arxiv": "",
+      "url": "https://doi.org/10.5281/zenodo.25314993",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7252615945",
+      "title": "Organizational Energetics, Enterprise Size Tiers, Corporate Governance Bottlenecks, and Socio-Technical AI Containment",
+      "year": 2026,
+      "publication_date": "2026-12-17",
+      "authors": [
+        "Peter Robert Allen"
+      ],
+      "doi": "10.5281/zenodo.25309027",
+      "arxiv": "",
+      "url": "https://doi.org/10.5281/zenodo.25309027",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "work_type": "article",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7250738458",
+      "title": "On Scalable Learning for Robotic Perception",
+      "year": 2026,
+      "publication_date": "2026-12-17",
+      "authors": [
+        "Adam Lilja"
+      ],
+      "doi": "10.63959/chalmers.dt/5990",
+      "arxiv": "",
+      "url": "https://doi.org/10.63959/chalmers.dt/5990",
+      "venue": "Chalmers Research (Chalmers University of Technology)",
+      "work_type": "dissertation",
+      "discovered_by": [
+        "ADS",
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7252705906",
+      "title": "LASeC: Drone log abstraction via semantic clustering to support forensic analysis",
+      "year": 2026,
+      "publication_date": "2026-12-17",
+      "authors": [
+        "Swardiantara Silalahi",
+        "Tohari Ahmad",
+        "Hudan Studiawan",
+        "Frank Breitinger"
+      ],
+      "doi": "10.1016/j.fsidi.2026.302256",
+      "arxiv": "",
+      "url": "https://doi.org/10.1016/j.fsidi.2026.302256",
+      "venue": "Forensic Science International: Digital Investigation",
+      "work_type": "article",
+      "discovered_by": [
+        "UAV"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7252941830",
+      "title": "AutoGGO: LLM-Driven Auto Discovery of Guidance Graph for Lifelong Multi-Agent Path Finding",
+      "year": 2026,
+      "publication_date": "2026-12-17",
+      "authors": [
+        "Yulun Zhang",
+        "Yimin Tang",
+        "Erdem Bıyık",
+        "Sven Koenig",
+        "Jiaoyang Li"
+      ],
+      "doi": "10.48550/arxiv.2612.27881",
+      "arxiv": "2612.27881",
+      "url": "https://arxiv.org/abs/2612.27881",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7161123874",
+      "title": "How Multi-Modal LLMs Reshape Visual Deep Learning Testing: A Comprehensive Study through the Lens of Image Mutation",
+      "year": 2026,
+      "publication_date": "2026-12-16",
+      "authors": [
+        "Wang Liwen",
+        "Yuanyuan Yuan",
+        "Ao Sun",
+        "Zongjie Li",
+        "Pingchuan Ma",
+        "Daoyuan Wu",
+        "Shuai Wang"
+      ],
+      "doi": "10.1145/3815578",
+      "arxiv": "",
+      "url": "https://doi.org/10.1145/3815578",
+      "venue": "ACM Transactions on Software Engineering and Methodology",
+      "work_type": "article",
+      "discovered_by": [
+        "ADS"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7252733118",
+      "title": "Fast Monitor, Slow Agent: Learning Phase-Aware Monitors for Robot Code Policies via Dynamically Stratified GRPO",
+      "year": 2026,
+      "publication_date": "2026-12-16",
+      "authors": [
+        "Chen Chen",
+        "Jiawei An",
+        "Jun Ma",
+        "Jinming Ma",
+        "Haiyi Liu",
+        "Shiyi Chen",
+        "Haiyan Mao",
+        "Chun Zhang",
+        "Minglei Li"
+      ],
+      "doi": "10.48550/arxiv.2612.26338",
+      "arxiv": "2612.26338",
+      "url": "https://arxiv.org/abs/2612.26338",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7252495877",
+      "title": "Knowing How Far Is Not Knowing Which Way: Robotics Progress Ranking Model for Test-Time Steering",
+      "year": 2026,
+      "publication_date": "2026-12-15",
+      "authors": [
+        "WenQi WANG",
+        "Runze Li",
+        "Sergio Arnaud",
+        "Yuwen Tan",
+        "Yunhan Zhao",
+        "Yilin Wang",
+        "Franziska Meier",
+        "Yuchi Liu",
+        "Kate Saenko",
+        "Boqing Gong"
+      ],
+      "doi": "10.48550/arxiv.2612.23627",
+      "arxiv": "2612.23627",
+      "url": "https://arxiv.org/abs/2612.23627",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7252413310",
+      "title": "From Language to Checkable Milestones: A Neuro-Symbolic Framework for Long-Horizon Robotic Manipulation",
+      "year": 2026,
+      "publication_date": "2026-12-15",
+      "authors": [
+        "Zubairi, Amaan, A"
+      ],
+      "doi": "10.25781/kaust-9hu51",
+      "arxiv": "",
+      "url": "https://doi.org/10.25781/KAUST-9HU51",
+      "venue": "King Abdullah University of Science and Technology Repository (King Abdullah University of Science and Technology)",
+      "work_type": "dissertation",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7252456845",
+      "title": "From Detection to Measurement: Checking Robot Cell Geometry from Fixed Cameras with Calibrated Error Bounds",
+      "year": 2026,
+      "publication_date": "2026-12-15",
+      "authors": [
+        "Saurabh Ahire"
+      ],
+      "doi": "10.5281/zenodo.25220996",
+      "arxiv": "",
+      "url": "https://doi.org/10.5281/zenodo.25220996",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7252496586",
+      "title": "What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models",
+      "year": 2026,
+      "publication_date": "2026-12-14",
+      "authors": [
+        "Shuai Liu",
+        "Jiawei Gu",
+        "Li Siyao",
+        "Lingdong Kong",
+        "Jingkang Yang",
+        "Ziwei Liu"
+      ],
+      "doi": "10.48550/arxiv.2612.23105",
+      "arxiv": "2612.23105",
+      "url": "https://arxiv.org/abs/2612.23105",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7252443729",
+      "title": "Think Faster, Act Better: Scaling Down Tool-Free Robot-Use Agents",
+      "year": 2026,
+      "publication_date": "2026-12-14",
+      "authors": [
+        "Dengming Zhang",
+        "Jun-Tao Tang",
+        "Kengyi Wang",
+        "Xiru Hu",
+        "Chenyu Wang",
+        "Minghao Liu",
+        "Enrong Xie",
+        "Yilin Yang",
+        "Mingda Chen"
+      ],
+      "doi": "10.48550/arxiv.2612.21840",
+      "arxiv": "2612.21840",
+      "url": "https://arxiv.org/abs/2612.21840",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7251967382",
+      "title": "The Peak Attracts Hypocritical Allegiance, While Dusk Witnesses Devout Believers",
+      "year": 2026,
+      "publication_date": "2026-12-14",
+      "authors": [
+        "Ruotong Wang"
+      ],
+      "doi": "10.5281/zenodo.25214328",
+      "arxiv": "",
+      "url": "https://doi.org/10.5281/zenodo.25214328",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7251847023",
+      "title": "ORBIT ROS: Safety-Gated Humanoid Robotics in Webots",
+      "year": 2026,
+      "publication_date": "2026-12-14",
+      "authors": [
+        "Md Akib Rasel"
+      ],
+      "doi": "10.5281/zenodo.25189549",
+      "arxiv": "",
+      "url": "https://doi.org/10.5281/zenodo.25189549",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "work_type": "software",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7251890713",
+      "title": "Meta Data Systematic Literature Review About Generative AI in Improving Business Process Efficiency through Workflow Automation in Enterprise Operations",
+      "year": 2026,
+      "publication_date": "2026-12-14",
+      "authors": [
+        "Arian Jegathesan",
+        "Darrell Dean Donelly",
+        "Haudy Al Al Ibnu Aroby",
+        "Robertus Nugroho Perwiro Atmojo"
+      ],
+      "doi": "10.5281/zenodo.25200943",
+      "arxiv": "",
+      "url": "https://doi.org/10.5281/zenodo.25200943",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "work_type": "review",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7252409834",
+      "title": "Learning Robust Visual Grounding from Noisy Referring Expressions and Bounding Boxes",
+      "year": 2026,
+      "publication_date": "2026-12-14",
+      "authors": [
+        "Haoran Zhu",
+        "Wen Yang",
+        "Chang Xu",
+        "Ruixiang Zhang",
+        "Chengfeng Liu",
+        "Fang Xu",
+        "Gui-Song Xia"
+      ],
+      "doi": "10.48550/arxiv.2612.21293",
+      "arxiv": "2612.21293",
+      "url": "https://arxiv.org/abs/2612.21293",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "ADS"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7251593496",
+      "title": "Expected jobs of 15-year-olds before and after the release of ChatGPT: Language models, robots and family background in PISA 2018, 2022 and 2025",
+      "year": 2026,
+      "publication_date": "2026-12-14",
+      "authors": [
+        "Jason Hung"
+      ],
+      "doi": "10.31235/osf.io/n7j59_v1",
+      "arxiv": "",
+      "url": "https://doi.org/10.31235/osf.io/n7j59_v1",
+      "venue": "SocArXiv (OSF Preprints)",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7252414934",
+      "title": "Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs",
+      "year": 2026,
+      "publication_date": "2026-12-14",
+      "authors": [
+        "Wenxuan Hu",
+        "Zhiguo Zeng"
+      ],
+      "doi": "10.48550/arxiv.2612.22954",
+      "arxiv": "2612.22954",
+      "url": "https://arxiv.org/abs/2612.22954",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7252485564",
+      "title": "AstraForge: Continual Learning Capability Evolution by Efficient Weight Space Programming",
+      "year": 2026,
+      "publication_date": "2026-12-14",
+      "authors": [
+        "Ningning Jiang",
+        "Runliang Niu",
+        "Jifeng Hu",
+        "Yi Chang",
+        "Hechang Chen"
+      ],
+      "doi": "10.48550/arxiv.2612.21586",
+      "arxiv": "2612.21586",
+      "url": "https://arxiv.org/abs/2612.21586",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7250744001",
+      "title": "Real or Not: Detecting Pedestrians in Street Scenes",
+      "year": 2026,
+      "publication_date": "2026-12-13",
+      "authors": [
+        "John Caporale",
+        "Vatsa S. Patel",
+        "Tam Nguyen"
+      ],
+      "doi": "10.1145/3862739.3863386",
+      "arxiv": "",
+      "url": "https://doi.org/10.1145/3862739.3863386",
+      "venue": "ACM International Conference on Multimedia in Asia (MMAsia)",
+      "work_type": "conference-paper",
+      "discovered_by": [
+        "ADS",
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7250893335",
+      "title": "AI Cybersecurity: Defending Against AI Agent Hijacking and Cyberattacks at the Execution Boundary — OWASP ASI01 and ASI02",
+      "year": 2026,
+      "publication_date": "2026-12-13",
+      "authors": [
+        "Sangam Das"
+      ],
+      "doi": "10.5281/zenodo.25146269",
+      "arxiv": "",
+      "url": "https://doi.org/10.5281/zenodo.25146269",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "work_type": "article",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7252421658",
+      "title": "AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control",
+      "year": 2026,
+      "publication_date": "2026-12-13",
+      "authors": [
+        "Zixuan Liu",
+        "Mingkai Jia",
+        "Ziyue Zhu",
+        "Lizhi Bi",
+        "Wang Rui",
+        "Jinlin Wang",
+        "Qixin Zeng",
+        "Lin Shao"
+      ],
+      "doi": "10.48550/arxiv.2612.20951",
+      "arxiv": "2612.20951",
+      "url": "https://arxiv.org/abs/2612.20951",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7252397177",
+      "title": "\"Subtask Is All You Need\" (and some more): A Subtask-Conditioned Control DiT for Robot Manipulation on VLABench",
+      "year": 2026,
+      "publication_date": "2026-12-13",
+      "authors": [
+        "Amrit Lal Singh",
+        "Smarak Kanjilal"
+      ],
+      "doi": "10.48550/arxiv.2612.20742",
+      "arxiv": "2612.20742",
+      "url": "https://arxiv.org/abs/2612.20742",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7252441045",
+      "title": "EgoShift: Bounding the Action-Only Shortcut in Egocentric Spatial Updating for Vision-Language Models",
+      "year": 2026,
+      "publication_date": "2026-12-12",
+      "authors": [
+        "Faisal Ahmed",
+        "John P. Quarles",
+        "Kevin Desai"
+      ],
+      "doi": "10.48550/arxiv.2612.20218",
+      "arxiv": "2612.20218",
+      "url": "https://arxiv.org/abs/2612.20218",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7252307524",
+      "title": "Are We Testing the Target or the Stub? A Study of LLM-Generated Fuzz Harnesses for Autonomous Driving Software Stack",
+      "year": 2026,
+      "publication_date": "2026-12-12",
+      "authors": [
+        "Md. Wasiul Haque",
+        "Sagar Dasgupta",
+        "Mizanur Rahman",
+        "Md Rayhanur Rahman"
+      ],
+      "doi": "10.48550/arxiv.2612.19864",
+      "arxiv": "2612.19864",
+      "url": "https://arxiv.org/abs/2612.19864",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "ADS"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7252308146",
+      "title": "Weight-Space Programming for Autonomous Driving: From Benchmarks to a Real Car",
+      "year": 2026,
+      "publication_date": "2026-12-11",
+      "authors": [
+        "Bhanuteja Vadlamudi",
+        "Aron Distelzweig",
+        "Faris Janjoš",
+        "Andreas Look"
+      ],
+      "doi": "10.48550/arxiv.2612.19363",
+      "arxiv": "2612.19363",
+      "url": "https://arxiv.org/abs/2612.19363",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "ADS"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7250274789",
+      "title": "Volume 10 — Evaluation and Benchmarks: The RichKeyRick 1,000 Scientific Dissertations on AI Program (English Edition)",
+      "year": 2026,
+      "publication_date": "2026-12-11",
+      "authors": [
+        "T. Ricky Husny"
+      ],
+      "doi": "10.5281/zenodo.25074629",
+      "arxiv": "",
+      "url": "https://doi.org/10.5281/zenodo.25074629",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7251743225",
+      "title": "Config2Weights: Generating LLM Initializations from Architecture Configurations",
+      "year": 2026,
+      "publication_date": "2026-12-11",
+      "authors": [
+        "Bedionita Soro",
+        "A. Zhang",
+        "Bruno Andreis",
+        "Boris Knyazev",
+        "Song Chong",
+        "Sung Ju Hwang"
+      ],
+      "doi": "10.48550/arxiv.2612.18451",
+      "arxiv": "2612.18451",
+      "url": "https://arxiv.org/abs/2612.18451",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7250374828",
+      "title": "The Vase Test: When Honest Work Fails the Check in Robot-Use Agents",
+      "year": 2026,
+      "publication_date": "2026-12-10",
+      "authors": [
+        "Fred Defokue",
+        "Clément Hongler"
+      ],
+      "doi": "10.48550/arxiv.2612.17223",
+      "arxiv": "2612.17223",
+      "url": "https://arxiv.org/abs/2612.17223",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7250238434",
+      "title": "Integration toward End-to-End Autonomous Development of 2D Devices",
+      "year": 2026,
+      "publication_date": "2026-12-10",
+      "authors": [
+        "Yong Jun Xie",
+        "Yabin Wang",
+        "Yanan Laura Wang",
+        "Andrés Castellanos-Gómez"
+      ],
+      "doi": "10.1021/acs.nanolett.6c03964",
+      "arxiv": "",
+      "url": "https://doi.org/10.1021/acs.nanolett.6c03964",
+      "venue": "Nano Letters",
+      "work_type": "article",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7250277673",
+      "title": "DriveSurgeon: LLM Agents Repair Autonomous Driving Policies by Weight Space Editing",
+      "year": 2026,
+      "publication_date": "2026-12-10",
+      "authors": [
+        "Zirui Li",
+        "Zhiqi Mao",
+        "Dongming Wu",
+        "Qihang Huang",
+        "Zhan Chen",
+        "Zhidong Wang",
+        "Zitong Shan",
+        "Ziwei Liu",
+        "Chen Lv"
+      ],
+      "doi": "10.48550/arxiv.2612.16385",
+      "arxiv": "2612.16385",
+      "url": "https://arxiv.org/abs/2612.16385",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "ADS"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7249838094",
+      "title": "Unsupervised Rice Panicle Segmentation in UAV Imagery via Vision–Language Feature Fusion and Direction-Aware Enhancement",
+      "year": 2026,
+      "publication_date": "2026-12-09",
+      "authors": [
+        "Deli Zhu",
+        "Shuxin Pei"
+      ],
+      "doi": "10.3390/agronomy16242493",
+      "arxiv": "",
+      "url": "https://doi.org/10.3390/agronomy16242493",
+      "venue": "Agronomy",
+      "work_type": "article",
+      "discovered_by": [
+        "UAV"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7250251201",
+      "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
+      "year": 2026,
+      "publication_date": "2026-12-09",
+      "authors": [
+        "Jiaji Deng",
+        "Hao 浩 Chen 陈",
+        "Yue Wu",
+        "Zhaoyang Liu",
+        "Bolin Ding"
+      ],
+      "doi": "10.48550/arxiv.2612.15352",
+      "arxiv": "2612.15352",
+      "url": "https://arxiv.org/abs/2612.15352",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7250004757",
+      "title": "PrototypeBench: Real-World Robot Evaluation with Reproducible Scenes, Automated Scene Switching, and Process Understanding",
+      "year": 2026,
+      "publication_date": "2026-12-08",
+      "authors": [
+        "Guoyang Xia",
+        "Kun Peng",
+        "Zeyu Liao",
+        "Chenbo Lü",
+        "Haofu Yu",
+        "Shuwen Zhang",
+        "Yueyan Li",
+        "Haibo Wang",
+        "Dapeng Li",
+        "Zundi Ke",
+        "Mengke Cui",
+        "Guanlin Li",
+        "Hongjin Ji",
+        "Luoyang Sun",
+        "Fengfa Li",
+        "Lei Ren",
+        "Xiaojie Wang",
+        "Caixia Yuan",
+        "Fangxiang Feng"
+      ],
+      "doi": "10.48550/arxiv.2612.13404",
+      "arxiv": "2612.13404",
+      "url": "https://arxiv.org/abs/2612.13404",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7119755306",
+      "title": "Natural-language to Nav2: LLM-driven costmaps for industrial AMRs",
+      "year": 2026,
+      "publication_date": "2026-12-08",
+      "authors": [
+        "Jiyeong Chae",
+        "Hyunkyo Seo",
+        "Heonjae Lee",
+        "Sanghoon Lee",
+        "Steve Liu",
+        "Kyung‐Joon Park"
+      ],
+      "doi": "10.1016/j.robot.2026.105868",
+      "arxiv": "",
+      "url": "https://doi.org/10.1016/j.robot.2026.105868",
+      "venue": "Robotics and Autonomous Systems",
+      "work_type": "article",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7248864666",
+      "title": "Arousal, Selfhood, and Stake: A Survey of Consciousness Research on Large Language Models and Agents",
+      "year": 2026,
+      "publication_date": "2026-12-08",
+      "authors": [
+        "Bowen Duan",
+        "Yutao Yue"
+      ],
+      "doi": "10.20944/preprints202612.0809.v1",
+      "arxiv": "",
+      "url": "https://doi.org/10.20944/preprints202612.0809.v1",
+      "venue": "Preprints.org",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7248768954",
+      "title": "TutelaBench: Evaluating the Safety of LLM Planners for Care Robots Among Simulated Humans",
+      "year": 2026,
+      "publication_date": "2026-12-07",
+      "authors": [
+        "Marlon May",
+        "Lisa Dargasz",
+        "Jessica Hassibi",
+        "Kevin L. Baum",
+        "Patrick Schramowski",
+        "Dominik Hintersdorf",
+        "Kristian Kersting"
+      ],
+      "doi": "10.48550/arxiv.2612.10698",
+      "arxiv": "2612.10698",
+      "url": "https://arxiv.org/abs/2612.10698",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7248879474",
+      "title": "SPECTRE: Skeleton Priority Estimation Conditioned on TAMP Refinement Evidence",
+      "year": 2026,
+      "publication_date": "2026-12-07",
+      "authors": [
+        "Jiacheng Xu",
+        "Yixuan Huang",
+        "Tom Silver"
+      ],
+      "doi": "10.48550/arxiv.2612.12126",
+      "arxiv": "2612.12126",
+      "url": "https://arxiv.org/abs/2612.12126",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7248879093",
+      "title": "Rehearse, Then Act: Safe, Constrained Long-Horizon Manipulation with a Digital Twin",
+      "year": 2026,
+      "publication_date": "2026-12-07",
+      "authors": [
+        "Jaeyoun Choi",
+        "H M Sabbir Ahmad",
+        "Mingxin Yu",
+        "Ruixiao Yang",
+        "Anjali Parashar",
+        "Chuchu Fan"
+      ],
+      "doi": "10.48550/arxiv.2612.12095",
+      "arxiv": "2612.12095",
+      "url": "https://arxiv.org/abs/2612.12095",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7248774667",
+      "title": "Patch, Don't Retrain: Can LLM Agents Program the Weights of a Complex Robot Policy?",
+      "year": 2026,
+      "publication_date": "2026-12-07",
+      "authors": [
+        "Denis Koterov",
+        "Anukriti Singh",
+        "Kasra Torshizi",
+        "Pratap Tokekar"
+      ],
+      "doi": "10.48550/arxiv.2612.10458",
+      "arxiv": "2612.10458",
+      "url": "https://arxiv.org/abs/2612.10458",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7225432276",
+      "title": "Machine learning–based prediction of urinary continence recovery after robot-assisted radical prostatectomy: a systematic review and meta-analysis of model performance, calibration, and clinical utility",
+      "year": 2026,
+      "publication_date": "2026-12-07",
+      "authors": [
+        "Muhammad Omar Jarrah",
+        "Mahmoud Ajineh",
+        "Mohamad Hamzeh",
+        "Hussein Dogha",
+        "Youssef Mourad",
+        "Tarek Firas Al Mais",
+        "Raed Adnan Abdo",
+        "Ibrahim Shuaibu"
+      ],
+      "doi": "10.1007/s11701-026-04303-7",
+      "arxiv": "",
+      "url": "https://doi.org/10.1007/s11701-026-04303-7",
+      "venue": "Journal of Robotic Surgery",
+      "work_type": "review",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7247695772",
+      "title": "Failure-driven diagnosis and targeted adaptation of vision–language models for safety-critical scene understanding in end-to-end autonomous driving",
+      "year": 2026,
+      "publication_date": "2026-12-07",
+      "authors": [
+        "Yujia Zhao",
+        "Jie Wang",
+        "S. Wang",
+        "闫正航",
+        "Haotian Shi",
+        "Jie Sun",
+        "Jian Sun",
+        "Ying Sheng Ni"
+      ],
+      "doi": "10.1016/j.aap.2026.108906",
+      "arxiv": "",
+      "url": "https://doi.org/10.1016/j.aap.2026.108906",
+      "venue": "Accident Analysis & Prevention",
+      "work_type": "article",
+      "discovered_by": [
+        "ADS"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7247697854",
+      "title": "Assessing the Living Transmission of Cultural Landscape Genes in Peitian, China: Building-Level Evidence in a Heritage Digital Twin",
+      "year": 2026,
+      "publication_date": "2026-12-07",
+      "authors": [
+        "江霞",
+        "Jue Wang",
+        "Shunhe Chen"
+      ],
+      "doi": "10.3390/buildings16234895",
+      "arxiv": "",
+      "url": "https://doi.org/10.3390/buildings16234895",
+      "venue": "Buildings",
+      "work_type": "article",
+      "discovered_by": [
+        "UAV"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7248812026",
+      "title": "Aperture: A Zero-Streaming Edge-Cloud System for Open-World Video Queries",
+      "year": 2026,
+      "publication_date": "2026-12-07",
+      "authors": [
+        "Miao Zhang",
+        "Ruixiao Zhang",
+        "Yifei Zhu",
+        "Guanzhen Wu",
+        "Linfeng Shen",
+        "Jiangchuan Liu"
+      ],
+      "doi": "10.48550/arxiv.2612.10795",
+      "arxiv": "2612.10795",
+      "url": "https://arxiv.org/abs/2612.10795",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7248754418",
+      "title": "Battle Robots: Evaluating Agents through Robot Design and Simulated Combat",
+      "year": 2026,
+      "publication_date": "2026-12-06",
+      "authors": [
+        "Xinnan Dai",
+        "Haozheng Luo",
+        "Ziwei Dong",
+        "Juanhui Li",
+        "Sisong Bei",
+        "Kaitao Song",
+        "Cheng Luo",
+        "Kai Guo",
+        "Fengze Liu",
+        "Aoran Wang",
+        "Ching-Yuen Huang",
+        "Yiyue Qian",
+        "Caihua Shan"
+      ],
+      "doi": "10.48550/arxiv.2612.09300",
+      "arxiv": "2612.09300",
+      "url": "https://arxiv.org/abs/2612.09300",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7243652162",
+      "title": "Next-Generation Conceptual Design for NVIDIA GPU Architecture for AI Factories: An Independent Engineering Proposal for Protected Computational Admission, Selective Execution and Energy-Efficient AI Inference Across CUDA, Tensor Cores and NVLink",
+      "year": 2026,
+      "publication_date": "2026-12-05",
+      "authors": [
+        "Sangam Das"
+      ],
+      "doi": "10.5281/zenodo.24858014",
+      "arxiv": "",
+      "url": "https://doi.org/10.5281/zenodo.24858014",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "work_type": "article",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7242591889",
+      "title": "VioAgent: LLM-Powered Logical Bug Detection in Autonomous Driving System",
+      "year": 2026,
+      "publication_date": "2026-12-04",
+      "authors": [
+        "Zongan Huang",
+        "Zhiyi Yin",
+        "Jiarun Dai",
+        "Jiayi Zhao",
+        "Zhile Chen",
+        "Jingren Huang",
+        "Yuan Zhang",
+        "Min Yang"
+      ],
+      "doi": "10.1145/3872273",
+      "arxiv": "",
+      "url": "https://doi.org/10.1145/3872273",
+      "venue": "ACM Transactions on Software Engineering and Methodology",
+      "work_type": "article",
+      "discovered_by": [
+        "ADS"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7242577284",
+      "title": "Reasoning in the Wild: A Survey on Adaptive LLM-Based Robotic Planning through Grounded Reasoning",
+      "year": 2026,
+      "publication_date": "2026-12-04",
+      "authors": [
+        "Afonso Certo",
+        "Zita Marinho",
+        "Bruno Martins",
+        "Pedro U. Lima"
+      ],
+      "doi": "10.5281/zenodo.24842482",
+      "arxiv": "",
+      "url": "https://doi.org/10.5281/zenodo.24842482",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7242646840",
+      "title": "Intelligent Medical Device Labeling Automation Using AI and Computer Vision",
+      "year": 2026,
+      "publication_date": "2026-12-04",
+      "authors": [
+        "Dhruv Dekhane",
+        "Khushal Karde",
+        "Divyansh Purey",
+        "Aaryan Singh Panwar",
+        "Pawan Kumar Gupta"
+      ],
+      "doi": "10.5281/zenodo.24820207",
+      "arxiv": "",
+      "url": "https://doi.org/10.5281/zenodo.24820207",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "work_type": "article",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7242568835",
+      "title": "When Does a Small VLA Pay Off? A Controlled Study of SmolVLA, Diffusion Policy and ACT on PushT and ALOHA",
+      "year": 2026,
+      "publication_date": "2026-12-03",
+      "authors": [
+        "Aniello Raffaele Patrone"
+      ],
+      "doi": "10.48550/arxiv.2612.05650",
+      "arxiv": "2612.05650",
+      "url": "https://arxiv.org/abs/2612.05650",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7242542820",
+      "title": "OccReason-KITTI: A Benchmark for 3D Occlusion Reasoning",
+      "year": 2026,
+      "publication_date": "2026-12-03",
+      "authors": [
+        "Zhenyu Li"
+      ],
+      "doi": "10.48550/arxiv.2612.05038",
+      "arxiv": "2612.05038",
+      "url": "https://arxiv.org/abs/2612.05038",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "ADS"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7242532200",
+      "title": "How Does a Functional Subject Form? Representational Write-back and Subject Boundaries in the CMCE Loop",
+      "year": 2026,
+      "publication_date": "2026-12-03",
+      "authors": [
+        "Bolin Zhang"
+      ],
+      "doi": "10.5281/zenodo.24782423",
+      "arxiv": "",
+      "url": "https://doi.org/10.5281/zenodo.24782423",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "work_type": "preprint",
+      "discovered_by": [
+        "ADS"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7242543001",
+      "title": "Coarse-to-Refine: Trajectory Self-Refinement in Single Autoregressive Pass for Driving VLA",
+      "year": 2026,
+      "publication_date": "2026-12-03",
+      "authors": [
+        "Canyu Chen",
+        "Yuguang Yang",
+        "Jianing Pang",
+        "Zhewen Tan",
+        "Cheng Chi",
+        "Chunyang Liu",
+        "Kehua Sheng",
+        "Linlin Yang",
+        "Xiaoyan Luo",
+        "Bo Zhang",
+        "Yan Wang",
+        "Baochang Zhang"
+      ],
+      "doi": "10.48550/arxiv.2612.04922",
+      "arxiv": "2612.04922",
+      "url": "https://arxiv.org/abs/2612.04922",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "ADS"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7242633024",
+      "title": "Agentic Policies: A Tutorial",
+      "year": 2026,
+      "publication_date": "2026-12-03",
+      "authors": [
+        "Benjamin A. Christie",
+        "Simon Stepputtis",
+        "Dylan P. Losey"
+      ],
+      "doi": "10.48550/arxiv.2612.06301",
+      "arxiv": "2612.06301",
+      "url": "https://arxiv.org/abs/2612.06301",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7242134978",
+      "title": "Risk-Aware Validation of LLM-Based Software Testing: Selective Test Acceptance, Metamorphic Relation Validation, and Intelligent Failure Reporting",
+      "year": 2026,
+      "publication_date": "2026-12-02",
+      "authors": [
+        "Kiran Paul Kanikaram"
+      ],
+      "doi": "10.5281/zenodo.24756355",
+      "arxiv": "",
+      "url": "https://doi.org/10.5281/zenodo.24756355",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "work_type": "article",
+      "discovered_by": [
+        "ADS"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7242346456",
+      "title": "On-Policy Distillation for Compact VLM Planners in Physical Harnesses",
+      "year": 2026,
+      "publication_date": "2026-12-02",
+      "authors": [
+        "Junhong Li",
+        "Yifan Niu",
+        "Han Xiao",
+        "Dongyi Liu",
+        "Chen Zhang",
+        "Yan Zhou",
+        "Jia Li"
+      ],
+      "doi": "10.48550/arxiv.2612.03077",
+      "arxiv": "2612.03077",
+      "url": "https://arxiv.org/abs/2612.03077",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7242314735",
+      "title": "Modeling and optimization methods for a large language model-based question answering system in power grid infrastructure projects for engineering scenarios",
+      "year": 2026,
+      "publication_date": "2026-12-02",
+      "authors": [
+        "Chenyu Zhang"
+      ],
+      "doi": "10.1117/12.3135802",
+      "arxiv": "",
+      "url": "https://doi.org/10.1117/12.3135802",
+      "venue": "International Conference on Communication, Information, and Digital Technologies (CIDT)",
+      "work_type": "conference-abstract",
+      "discovered_by": [
+        "UAV"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7242440634",
+      "title": "MetricBridge: Metric State Readout from a Frozen Embodied Model for Multi-Embodiment Manipulation",
+      "year": 2026,
+      "publication_date": "2026-12-02",
+      "authors": [
+        "Xiwen Chen",
+        "Zelin Li",
+        "Zhiruo Zhou",
+        "Yalun Wang",
+        "Xiaojun Zhu",
+        "Houde Liu"
+      ],
+      "doi": "10.48550/arxiv.2612.03290",
+      "arxiv": "2612.03290",
+      "url": "https://arxiv.org/abs/2612.03290",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7242500997",
+      "title": "Beyond Text Coordinates: A Dorsal Pathway for Vision-Language-Action Models",
+      "year": 2026,
+      "publication_date": "2026-12-02",
+      "authors": [
+        "Xiwen Chen",
+        "Zelin Li",
+        "Zhiruo Zhou",
+        "Chenwei Wang",
+        "Huiming Chen",
+        "Xiaojun Zhu",
+        "Houde Liu"
+      ],
+      "doi": "10.48550/arxiv.2612.03325",
+      "arxiv": "2612.03325",
+      "url": "https://arxiv.org/abs/2612.03325",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7242085919",
+      "title": "Artificial Endocrine Systems for Language Models: A Survey and Research Agenda",
+      "year": 2026,
+      "publication_date": "2026-12-02",
+      "authors": [
+        "Kılınçer, Berk, Berk"
+      ],
+      "doi": "10.5281/zenodo.24750230",
+      "arxiv": "",
+      "url": "https://doi.org/10.5281/zenodo.24750230",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7241958722",
+      "title": "Web3D-Benchmark: Replication Package and Evaluation Harness for Autonomous LLM Agents in Interactive Web-3D Software Evolution and Procedural 3D Asset Generation",
+      "year": 2026,
+      "publication_date": "2026-12-01",
+      "authors": [
+        "Muhamad Keenan Ario"
+      ],
+      "doi": "10.5281/zenodo.24705661",
+      "arxiv": "",
+      "url": "https://doi.org/10.5281/zenodo.24705661",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "work_type": "software",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7242109702",
+      "title": "UnloadBench: A Closed-Loop, Ground-Truth-Free Benchmark for Robotic Truck Unloading and Depalletizing",
+      "year": 2026,
+      "publication_date": "2026-12-01",
+      "authors": [
+        "Haohua Que",
+        "Yishan Wang",
+        "Haojia Gao",
+        "Mingkai Liu",
+        "Qian Zhang",
+        "Aolin You",
+        "Rong Zhao",
+        "Qi Wei",
+        "Hua Li",
+        "Fei Qiao"
+      ],
+      "doi": "10.48550/arxiv.2612.02100",
+      "arxiv": "2612.02100",
+      "url": "https://arxiv.org/abs/2612.02100",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7242108895",
+      "title": "KARD: A Systematic Design of Robot-Use Agents for Complex Bimanual Manipulation Tasks",
+      "year": 2026,
+      "publication_date": "2026-12-01",
+      "authors": [
+        "Chunyang Zhang",
+        "Chenxu Wang",
+        "Yehang Zhang",
+        "Haojian Huang",
+        "Wenqian Li",
+        "Dan Qiao",
+        "周振球",
+        "Ruize Gao",
+        "Binghui Xie",
+        "Peiran Dong",
+        "Yingjie Xu",
+        "Leyi Wu",
+        "Bohan Zhou",
+        "Shiyuan Deng",
+        "Haozhi Wang",
+        "Han Yang",
+        "Chunchun Yang",
+        "Yangkai Wei",
+        "Tianyi Zhang",
+        "Kaiwen Zhou",
+        "Zexi Li",
+        "Yinchuan Li"
+      ],
+      "doi": "10.48550/arxiv.2612.01893",
+      "arxiv": "2612.01893",
+      "url": "https://arxiv.org/abs/2612.01893",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7242023655",
+      "title": "Integration and Implementation of Screenless Smart Voice Devices",
+      "year": 2026,
+      "publication_date": "2026-12-01",
+      "authors": [
+        "Cheng Ma"
+      ],
+      "doi": "10.62051/ijcsit.v8n8.04",
+      "arxiv": "",
+      "url": "https://doi.org/10.62051/ijcsit.v8n8.04",
+      "venue": "International Journal of Computer Science and Information Technology",
+      "work_type": "article",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7242007624",
+      "title": "Hierarchical Neural-Scope Detector for Silent Fault Detection in Vision-Language-Action-Based Autonomous Driving",
+      "year": 2026,
+      "publication_date": "2026-12-01",
+      "authors": [
+        "Yunpeng Xin",
+        "Zhijing Wang",
+        "Qiyuan Song",
+        "Binghan Li",
+        "Jianing Cao",
+        "Qinghong Yu",
+        "Xiaokang Li",
+        "Qixiu Cheng"
+      ],
+      "doi": "10.26599/commtr.2026.9640078",
+      "arxiv": "",
+      "url": "https://doi.org/10.26599/commtr.2026.9640078",
+      "venue": "Communications in Transportation Research",
+      "work_type": "article",
+      "discovered_by": [
+        "ADS"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7125150856",
+      "title": "Cross-Role Task Planning for Autonomous Construction Robots: A Comparative Study of Lightweight Multi-AI Agent Systems",
+      "year": 2026,
+      "publication_date": "2026-12-01",
+      "authors": [
+        "Hossein Naderi",
+        "Alireza Shojaei",
+        "Lifu Huang",
+        "Philip R. Agee",
+        "Kereshmeh Afsari",
+        "Abiola Abosede Akanmu"
+      ],
+      "doi": "10.1016/j.jobe.2026.117919",
+      "arxiv": "",
+      "url": "https://doi.org/10.1016/j.jobe.2026.117919",
+      "venue": "Journal of Building Engineering",
+      "work_type": "article",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7138217428",
+      "title": "AeroGen: Structured Prompting for Low-Code Drone-as-a-Service Mission Composition",
+      "year": 2026,
+      "publication_date": "2026-12-01",
+      "authors": [
+        "Kautuk Astu",
+        "Yogesh L. Simmhan"
+      ],
+      "doi": "10.1007/978-981-92-8609-6_21",
+      "arxiv": "",
+      "url": "https://doi.org/10.1007/978-981-92-8609-6_21",
+      "venue": "Lecture Notes in Computer Science",
+      "work_type": "conference-paper",
+      "discovered_by": [
+        "Robotics",
+        "UAV"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7254289549",
+      "title": "A new robot control technology for shop floor workers: Evaluation and integration",
+      "year": 2026,
+      "publication_date": "2026-12-01",
+      "authors": [
+        "Muhammad Umar Farooq",
+        "Young Jae Jang"
+      ],
+      "doi": "10.1016/j.robot.2026.105897",
+      "arxiv": "",
+      "url": "https://doi.org/10.1016/j.robot.2026.105897",
+      "venue": "Robotics and Autonomous Systems",
+      "work_type": "article",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7247665228",
+      "title": "A Safety-Constrained LLM Decision Architecture for UAV Ground Control Systems",
+      "year": 2026,
+      "publication_date": "2026-12-01",
+      "authors": [
+        "Jiayu Zhang",
+        "Zhiwen Yan",
+        "Haichen Li",
+        "Lei Liu",
+        "Haoran Yue"
+      ],
+      "doi": "10.1088/1742-6596/3353/2/022020",
+      "arxiv": "",
+      "url": "https://doi.org/10.1088/1742-6596/3353/2/022020",
+      "venue": "Journal of Physics: Conference Series",
+      "work_type": "conference-paper",
+      "discovered_by": [
+        "UAV"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7242007722",
+      "title": "VRBench: Offline Evaluation of Robotic Manipulation Ability of VLMs",
+      "year": 2026,
+      "publication_date": "2026-11-30",
+      "authors": [
+        "Yuxuan Chen",
+        "Yihao Shen",
+        "Xuantong Liu",
+        "Weijian Luo",
+        "Tianyang Hu",
+        "Yuan Yao"
+      ],
+      "doi": "10.48550/arxiv.2611.41460",
+      "arxiv": "2611.41460",
+      "url": "https://arxiv.org/abs/2611.41460",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7250741667",
+      "title": "Intelligent Service Orchestration of Mobile Connected Objects across the Compute Continuum: A Systematic Literature Review of Intent, Joint Optimization, Disconnection, WebAssembly and Safe Learning",
+      "year": 2026,
+      "publication_date": "2026-11-30",
+      "authors": [
+        "Nabil Mouachi"
+      ],
+      "doi": "10.17605/osf.io/dn8kw",
+      "arxiv": "",
+      "url": "https://doi.org/10.17605/osf.io/dn8kw",
+      "venue": "Open Science Framework",
+      "work_type": "study-registration",
+      "discovered_by": [
+        "UAV"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7242189511",
+      "title": "Digital-Twin-Gated Execution for Zero-Shot Robotic Pick-and-Place",
+      "year": 2026,
+      "publication_date": "2026-11-30",
+      "authors": [
+        "Hassan Shayan Hassan Shayan",
+        "Lakshy Chaudhary Lakshy Chaudhary",
+        "Jonghyeon Ko Jonghyeon Ko",
+        "Han-Gue Jo Han-Gue Jo"
+      ],
+      "doi": "10.30693/smj.2026.15.11.109",
+      "arxiv": "",
+      "url": "https://doi.org/10.30693/smj.2026.15.11.109",
+      "venue": "Korean Institute of Smart Media",
+      "work_type": "article",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7241607071",
+      "title": "An Agile LLM‐Driven Human–Robot Collaboration Framework for Industrial Disassembly Enhanced by Agentic Reasoning–Guided RAG",
+      "year": 2026,
+      "publication_date": "2026-11-30",
+      "authors": [
+        "Chang Liu",
+        "Tianyi Zhang",
+        "Guanhe Qiu",
+        "Yulin Chen",
+        "Qi Zhou",
+        "Youyi Bi"
+      ],
+      "doi": "10.1002/jcis.70006",
+      "arxiv": "",
+      "url": "https://doi.org/10.1002/jcis.70006",
+      "venue": "Journal of Computing and Information Science in Engineering",
+      "work_type": "article",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7247777752",
+      "title": "ADOPSI TEKNOLOGI DIGITAL DALAM AUDIT DI NEGARA BERKEMBANG: SYSTEMATIC LITERATURE REVIEW",
+      "year": 2026,
+      "publication_date": "2026-11-30",
+      "authors": [
+        "Nurul Maulidya",
+        "Siti Nurfadhilah Rahman",
+        "Andi Faisal",
+        "Azwar Anwar",
+        "Anwar Ramli"
+      ],
+      "doi": "10.23969/jp.v11i04.74530",
+      "arxiv": "",
+      "url": "https://journal.unpas.ac.id/index.php/pendas/article/view/74530",
+      "venue": "Pendas: Jurnal Ilmiah Pendidikan Dasar",
+      "work_type": "review",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7242015906",
+      "title": "Unlocking Hidden Skills of Generalist Robot Policies by Steering Them in the Right Direction",
+      "year": 2026,
+      "publication_date": "2026-11-29",
+      "authors": [
+        "Ahmet Berke Gokmen",
+        "Atakan Topçu",
+        "Fiona Ryan",
+        "Yutong Bai",
+        "Sergey Levine",
+        "Trevor Darrell"
+      ],
+      "doi": "10.48550/arxiv.2611.39249",
+      "arxiv": "2611.39249",
+      "url": "https://arxiv.org/abs/2611.39249",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7240944977",
+      "title": "Patient-oriented information on robotic total knee arthroplasty: comparison of advanced ChatGPT and DeepSeek configurations",
+      "year": 2026,
+      "publication_date": "2026-11-29",
+      "authors": [
+        "Semih Ak",
+        "Onur Gültekin",
+        "Mehmet Fatih Aksay",
+        "Murat Kezer",
+        "Kayhan Turan"
+      ],
+      "doi": "10.1038/s41598-026-82191-5",
+      "arxiv": "",
+      "url": "https://doi.org/10.1038/s41598-026-82191-5",
+      "venue": "Scientific Reports",
+      "work_type": "article",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7241957278",
+      "title": "GUIDER 2.0: Switch-Aware Human Intent Inference for Mobile Manipulation",
+      "year": 2026,
+      "publication_date": "2026-11-29",
+      "authors": [
+        "Cesar Alan Contreras",
+        "Manolis Chiou",
+        "Alireza Rastegarpanah",
+        "Michal Szulik",
+        "Rustam Stolkin"
+      ],
+      "doi": "10.48550/arxiv.2611.39597",
+      "arxiv": "2611.39597",
+      "url": "https://arxiv.org/abs/2611.39597",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7241632354",
+      "title": "Buri-Buri-Zaemon (Pig's Hoof Version): An Embodied AI Agent",
+      "year": 2026,
+      "publication_date": "2026-11-29",
+      "authors": [
+        "Shizhuo Zhang"
+      ],
+      "doi": "10.5281/zenodo.24679204",
+      "arxiv": "",
+      "url": "https://doi.org/10.5281/zenodo.24679204",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7242017560",
+      "title": "Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models",
+      "year": 2026,
+      "publication_date": "2026-11-28",
+      "authors": [
+        "Geewook Kim"
+      ],
+      "doi": "10.48550/arxiv.2611.38866",
+      "arxiv": "2611.38866",
+      "url": "https://arxiv.org/abs/2611.38866",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics",
+        "UAV"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7240926675",
+      "title": "Semantic Mission Invariance Testing for LLM-Based Drone Agents",
+      "year": 2026,
+      "publication_date": "2026-11-28",
+      "authors": [
+        "Michel Nass"
+      ],
+      "doi": "10.1007/978-3-032-45954-1_59",
+      "arxiv": "",
+      "url": "https://doi.org/10.1007/978-3-032-45954-1_59",
+      "venue": "Lecture Notes in Computer Science",
+      "work_type": "conference-paper",
+      "discovered_by": [
+        "UAV"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7242019442",
+      "title": "SafeCasa: A Benchmark Dataset for Physical Safety in Household Robotic Manipulation",
+      "year": 2026,
+      "publication_date": "2026-11-28",
+      "authors": [
+        "Yunsu Kim",
+        "Harim Lee",
+        "Sehoon Park",
+        "Doyoung Kim",
+        "Alexander W Olson",
+        "Tanmana Sadhu",
+        "Ali Pesaranghader"
+      ],
+      "doi": "10.48550/arxiv.2611.38430",
+      "arxiv": "2611.38430",
+      "url": "https://arxiv.org/abs/2611.38430",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7241944118",
+      "title": "Pre-trained Image Generators for Adaptive Robot Simulation",
+      "year": 2026,
+      "publication_date": "2026-11-28",
+      "authors": [
+        "Jiong Lin",
+        "Yihong Liu",
+        "Judah Goldfeder",
+        "Hod Lipson"
+      ],
+      "doi": "10.48550/arxiv.2611.38420",
+      "arxiv": "2611.38420",
+      "url": "https://arxiv.org/abs/2611.38420",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7241570488",
+      "title": "On the Design, Control, and Experimental Evaluation of a Soft, VLM-Driven Reconfigurable Shock-Absorbing Exoskeleton for UAVs",
+      "year": 2026,
+      "publication_date": "2026-11-27",
+      "authors": [
+        "Άννα Στρίκου",
+        "Mario A. V. Saucedo",
+        "Jakub Haluška",
+        "George Nikolakopoulos"
+      ],
+      "doi": "10.48550/arxiv.2611.37358",
+      "arxiv": "2611.37358",
+      "url": "https://arxiv.org/abs/2611.37358",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics",
+        "UAV"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7241616513",
+      "title": "How Much Has Embodied AI Progressed? A Meta-Analysis on Robot Manipulation Benchmarks vs. VLA, WAM, and LLM Agents",
+      "year": 2026,
+      "publication_date": "2026-11-27",
+      "authors": [
+        "Gang Yang",
+        "Nigel Jian Wei Goh",
+        "Shuo Sun",
+        "Christina Dao Wen Lee",
+        "Xinru Wang",
+        "Alok Prakash",
+        "Chee Leong Ching",
+        "Marcelo H. Ang",
+        "Thomas W. Malone"
+      ],
+      "doi": "10.48550/arxiv.2611.37509",
+      "arxiv": "2611.37509",
+      "url": "https://arxiv.org/abs/2611.37509",
+      "venue": "arXiv",
+      "work_type": "review",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7225781736",
+      "title": "AeroTea-VLM: a UAV-assisted multimodal visual language model for intelligent disease and pest management in terraced tea plantations",
+      "year": 2026,
+      "publication_date": "2026-11-27",
+      "authors": [
+        "Ziyuan Liu",
+        "Xue Li",
+        "Yunling Zeng",
+        "Xingzhi Zou",
+        "Xuanrong Zhang"
+      ],
+      "doi": "10.1088/2631-8695/aec0fd",
+      "arxiv": "",
+      "url": "https://doi.org/10.1088/2631-8695/aec0fd",
+      "venue": "Engineering Research Express",
+      "work_type": "article",
+      "discovered_by": [
+        "UAV"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7240247247",
+      "title": "AGROS: An Integrated Multimodal AI Framework for Autonomous Navigation, Robotic Manipulation, and Intelligent Task Automation",
+      "year": 2026,
+      "publication_date": "2026-11-27",
+      "authors": [
+        "G. Manikanta",
+        "Priyanshu Kumar",
+        "Anubhav Kumar Pandey",
+        "Sujit Kumar",
+        "Madhu Valavala",
+        "Vungarala Mounika",
+        "Phanı Yedlapalli",
+        "Jogendra Kumar",
+        "Ashish Garg"
+      ],
+      "doi": "10.26434/chemrxiv.15012903/v1",
+      "arxiv": "",
+      "url": "https://doi.org/10.26434/chemrxiv.15012903/v1",
+      "venue": "ChemRxiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7240090510",
+      "title": "Research Status and Prospects of RPA Applications in Finance",
+      "year": 2026,
+      "publication_date": "2026-11-26",
+      "authors": [
+        "Yuhan Wang"
+      ],
+      "doi": "10.70267/fer.v3n6.133140",
+      "arxiv": "",
+      "url": "https://doi.org/10.70267/fer.v3n6.133140",
+      "venue": "Financial Economics Research",
+      "work_type": "article",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7240038165",
+      "title": "ORION: A Privacy-Preserving Edge–Cloud Architecture for Embodied Conversational Robots with On-Device Large Language Models",
+      "year": 2026,
+      "publication_date": "2026-11-26",
+      "authors": [
+        "Ajith P",
+        "Reshika S",
+        "Amith H M",
+        "Harshitha S",
+        "Harshitha S",
+        "Shruthi B S"
+      ],
+      "doi": "10.5281/zenodo.24551282",
+      "arxiv": "",
+      "url": "https://doi.org/10.5281/zenodo.24551282",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "work_type": "article",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7239754893",
+      "title": "Harmony on wheels: exploring passenger conflict and cooperative behavior in autonomous vehicles",
+      "year": 2026,
+      "publication_date": "2026-11-26",
+      "authors": [
+        "Ling-Hui Ma",
+        "Yuxuan Huang",
+        "Zhe Chen",
+        "Xin Wu"
+      ],
+      "doi": "10.1108/ijcma-11-2025-0392",
+      "arxiv": "",
+      "url": "https://doi.org/10.1108/ijcma-11-2025-0392",
+      "venue": "International Journal of Conflict Management",
+      "work_type": "article",
+      "discovered_by": [
+        "ADS"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7240231226",
+      "title": "For Robots, Seeing Is Not Reading: Can Vision-Language Models Replace Text Recognition Pipelines?",
+      "year": 2026,
+      "publication_date": "2026-11-26",
+      "authors": [
+        "Bashar Alsamar",
+        "Thomas Sievers",
+        "Nele Rußwinkel"
+      ],
+      "doi": "10.20944/preprints202611.2756.v1",
+      "arxiv": "",
+      "url": "https://doi.org/10.20944/preprints202611.2756.v1",
+      "venue": "Preprints.org",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7248798358",
+      "title": "Ai-driven optimization of UAV-based delivery systems for disaster logistics in Sri Lanka",
+      "year": 2026,
+      "publication_date": "2026-11-26",
+      "authors": [
+        "T.R.M.S.H. Rathnayake",
+        "A. Thibbotuwawa"
+      ],
+      "doi": "10.31705/scale.2026.32",
+      "arxiv": "",
+      "url": "https://doi.org/10.31705/scale.2026.32",
+      "venue": "",
+      "work_type": "conference-paper",
+      "discovered_by": [
+        "UAV"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7240070793",
+      "title": "Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents",
+      "year": 2026,
+      "publication_date": "2026-11-25",
+      "authors": [
+        "Yuxiang Lai",
+        "Jike Zhong",
+        "Yu-Jhe Li",
+        "Lan Wang",
+        "Chengzhi Liu",
+        "Y Tang",
+        "Ming Li",
+        "Xi Xiao",
+        "Wei‐Lun Chao",
+        "Konstantinos Psounis",
+        "Xiaofeng Yang",
+        "Liang Zhao",
+        "Zheda Mai",
+        "Ruixi Fan"
+      ],
+      "doi": "10.48550/arxiv.2611.34778",
+      "arxiv": "2611.34778",
+      "url": "https://arxiv.org/abs/2611.34778",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7239837032",
+      "title": "Keeper of Sadous (build B072209): source code, self-test harness and production record of an LLM-built WebXR heritage application",
+      "year": 2026,
+      "publication_date": "2026-11-25",
+      "authors": [
+        "Riazul Islam",
+        "Sultan Bader Almutery"
+      ],
+      "doi": "10.5281/zenodo.24527543",
+      "arxiv": "",
+      "url": "https://doi.org/10.5281/zenodo.24527543",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "work_type": "software",
+      "discovered_by": [
+        "UAV"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7240073939",
+      "title": "Crucible: Evaluating LLM Agents in Executable Chemistry Research Environments",
+      "year": 2026,
+      "publication_date": "2026-11-25",
+      "authors": [
+        "Yinjun Liu",
+        "Xinye Li",
+        "Ruisen Peng",
+        "Lang Gao",
+        "Zixiang Xu",
+        "Zirui Song",
+        "Xiuying Chen"
+      ],
+      "doi": "10.48550/arxiv.2611.34254",
+      "arxiv": "2611.34254",
+      "url": "https://arxiv.org/abs/2611.34254",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7241948224",
+      "title": "Watch, Don't Glance: A Procedurally Generated Video Benchmark for Temporal Geometric and Physical Reasoning",
+      "year": 2026,
+      "publication_date": "2026-11-24",
+      "authors": [
+        "Hamza Hanif",
+        "Muhammad Bilal Khan",
+        "Inam ur Rehman",
+        "Amgad Muneer",
+        "Bilal Jawaid",
+        "Muhammad Maaz Uddin",
+        "Anas Zafar",
+        "Shahzaib Abbas",
+        "Ahmad Abdullah Qamar",
+        "Aizan Zafar",
+        "Aman R. Chadha",
+        "Hong Yan",
+        "Rizwan Qureshi"
+      ],
+      "doi": "10.48550/arxiv.2611.38033",
+      "arxiv": "2611.38033",
+      "url": "https://arxiv.org/abs/2611.38033",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7238826719",
+      "title": "Shifting confidence, not choices: Moral bias and social influence in human-LLM conversations",
+      "year": 2026,
+      "publication_date": "2026-11-24",
+      "authors": [
+        "Mengyao Li",
+        "Trevor Patten",
+        "Nishthaa Lekhi",
+        "Areen Alsaid"
+      ],
+      "doi": "10.1016/j.chbr.2026.101473",
+      "arxiv": "",
+      "url": "https://doi.org/10.1016/j.chbr.2026.101473",
+      "venue": "Computers in Human Behavior Reports",
+      "work_type": "article",
+      "discovered_by": [
+        "ADS"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7239779042",
+      "title": "Loop-JEPA: Training Large Language Models as Predictive Radar World Models",
+      "year": 2026,
+      "publication_date": "2026-11-24",
+      "authors": [
+        "Yicheng Huang",
+        "Feng Ke",
+        "Linhan Chen",
+        "Ziyi Jiang",
+        "Xiu Yin Zhang"
+      ],
+      "doi": "10.48550/arxiv.2611.32113",
+      "arxiv": "2611.32113",
+      "url": "https://arxiv.org/abs/2611.32113",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "UAV"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7239406109",
+      "title": "Latency-resilient autonomous navigation and control for underactuated robotic fish via vision-language models",
+      "year": 2026,
+      "publication_date": "2026-11-24",
+      "authors": [
+        "Xinqi Wang",
+        "Ming Wang",
+        "Xinyang Liu",
+        "Sida Pan",
+        "Yisheng Lv",
+        "Junzhi Yu"
+      ],
+      "doi": "10.1177/17298806261511720",
+      "arxiv": "",
+      "url": "https://doi.org/10.1177/17298806261511720",
+      "venue": "International Journal of Advanced Robotic Systems",
+      "work_type": "article",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7239851366",
+      "title": "Does Research-Paper Context Improve LLM-Generated Quadruped Navigation? An Exploratory Simulation Study",
+      "year": 2026,
+      "publication_date": "2026-11-24",
+      "authors": [
+        "Barnabás Juhász",
+        "Rolf Pfister"
+      ],
+      "doi": "10.48550/arxiv.2611.32381",
+      "arxiv": "2611.32381",
+      "url": "https://arxiv.org/abs/2611.32381",
+      "venue": "arXiv",
+      "work_type": "preprint",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7239361969",
+      "title": "Code and data for: Testing the perception range, fault sensitivity and safeguards of vision-language models for pedestrian detection in autonomous driving",
+      "year": 2026,
+      "publication_date": "2026-11-24",
+      "authors": [
+        "Rashedul Arefin Ifty",
+        "Ifaz, Nasif Shahriar",
+        "Tarin, Fatema Mostafa",
+        "Tusher, Ekramul Haque",
+        "Suppiah, Yasothei"
+      ],
+      "doi": "10.5281/zenodo.24507275",
+      "arxiv": "",
+      "url": "https://doi.org/10.5281/zenodo.24507275",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "work_type": "software",
+      "discovered_by": [
+        "ADS"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7239375973",
+      "title": "Analyzing Drivers and Barriers to LLM Adoption in the AEC Industry Using a Dual-Measurement Criticality Assessment and Structural Equation Modeling",
+      "year": 2026,
+      "publication_date": "2026-11-24",
+      "authors": [
+        "Andrew B. Park",
+        "Zeyu Wu",
+        "Mohamad Awada",
+        "Rayan H. Assaad"
+      ],
+      "doi": "10.1061/jcemd4.coeng-18558",
+      "arxiv": "",
+      "url": "https://doi.org/10.1061/jcemd4.coeng-18558",
+      "venue": "Journal of Construction Engineering and Management",
+      "work_type": "article",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    },
+    {
+      "openalex_id": "https://openalex.org/W7171361195",
+      "title": "Teachy mini: a knowledge-based generative social robot for responsible tutoring in higher education",
+      "year": 2026,
+      "publication_date": "2026-11-23",
+      "authors": [
+        "Stephan Vonschallen",
+        "Karim Kaufmann",
+        "Dominique Oberle",
+        "Friederike Eyssel",
+        "Theresa Schmiedel"
+      ],
+      "doi": "10.3389/frobt.2026.1968037",
+      "arxiv": "",
+      "url": "https://doi.org/10.3389/frobt.2026.1968037",
+      "venue": "Frontiers in Robotics and AI",
+      "work_type": "article",
+      "discovered_by": [
+        "Robotics"
+      ],
+      "discovered_on": "2026-12-28",
+      "review_status": "pending",
+      "review_note": ""
+    }
+  ]
 }
