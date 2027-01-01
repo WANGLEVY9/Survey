@@ -9,7 +9,7 @@
     "catalog_total": 135,
     "assignment_total": 444,
     "reconciliation_note": "Manuscript §3.2 reports 131 studies; the ten classification tables contain 135 unique studies. The repository follows the table-level data and preserves this discrepancy for editorial reconciliation.",
-    "metadata_enriched_at": "2026-12-23"
+    "metadata_enriched_at": "2027-01-01"
   },
   "papers": [
     {
@@ -7120,9 +7120,9 @@
       "assignment_count": 3,
       "record_status": "classified",
       "s2_match_status": "identifier",
-      "citation_count": 175,
+      "citation_count": 178,
       "citation_source": "Semantic Scholar",
-      "citation_checked_at": "2026-12-23",
+      "citation_checked_at": "2027-01-01",
       "models": [],
       "models_reviewed": false,
       "inferred_model_families": [
@@ -7185,9 +7185,9 @@
       "assignment_count": 3,
       "record_status": "classified",
       "s2_match_status": "identifier",
-      "citation_count": 7,
+      "citation_count": 8,
       "citation_source": "Semantic Scholar",
-      "citation_checked_at": "2026-12-23",
+      "citation_checked_at": "2027-01-01",
       "models": [],
       "models_reviewed": false,
       "inferred_model_families": [
@@ -7249,7 +7249,7 @@
       "s2_match_status": "identifier",
       "citation_count": 2,
       "citation_source": "Semantic Scholar",
-      "citation_checked_at": "2026-12-23",
+      "citation_checked_at": "2027-01-01",
       "models": [],
       "models_reviewed": false,
       "inferred_model_families": [
@@ -7425,7 +7425,7 @@
       "s2_match_status": "identifier",
       "citation_count": 23,
       "citation_source": "Semantic Scholar",
-      "citation_checked_at": "2026-12-23",
+      "citation_checked_at": "2027-01-01",
       "models": [
         {
           "name": "GPT-3.5",
@@ -7507,7 +7507,7 @@
       "s2_match_status": "identifier",
       "citation_count": 31,
       "citation_source": "Semantic Scholar",
-      "citation_checked_at": "2026-12-23",
+      "citation_checked_at": "2027-01-01",
       "models": [],
       "models_reviewed": false,
       "inferred_model_families": [],
@@ -7623,7 +7623,7 @@
       "s2_match_status": "identifier",
       "citation_count": 1,
       "citation_source": "Semantic Scholar",
-      "citation_checked_at": "2026-12-23",
+      "citation_checked_at": "2027-01-01",
       "models": [],
       "models_reviewed": false,
       "inferred_model_families": [
@@ -7749,7 +7749,7 @@
       "s2_match_status": "identifier",
       "citation_count": 0,
       "citation_source": "Semantic Scholar",
-      "citation_checked_at": "2026-12-23",
+      "citation_checked_at": "2027-01-01",
       "models": [],
       "models_reviewed": false,
       "inferred_model_families": [
@@ -7808,9 +7808,9 @@
       "assignment_count": 1,
       "record_status": "classified",
       "s2_match_status": "identifier",
-      "citation_count": 12,
+      "citation_count": 13,
       "citation_source": "Semantic Scholar",
-      "citation_checked_at": "2026-12-23",
+      "citation_checked_at": "2027-01-01",
       "models": [],
       "models_reviewed": false,
       "inferred_model_families": [
@@ -7887,9 +7887,9 @@
       "assignment_count": 7,
       "record_status": "classified",
       "s2_match_status": "identifier",
-      "citation_count": 125,
+      "citation_count": 142,
       "citation_source": "Semantic Scholar",
-      "citation_checked_at": "2026-12-23",
+      "citation_checked_at": "2027-01-01",
       "models": [],
       "models_reviewed": false,
       "inferred_model_families": [
@@ -7902,7 +7902,7 @@
       "s2_paper_id": "4a0e21475dfe488e745aac8776bd1b9e2c1c99af",
       "s2_title": "RoboLab: A High-Fidelity Simulation Benchmark for Analysis of Task Generalist Policies",
       "publication_date": "2026-04-10",
-      "influential_citation_count": 30,
+      "influential_citation_count": 36,
       "abstract": "The pursuit of general-purpose robotics has yielded impressive foundation models, yet simulation-based benchmarking remains a bottleneck due to rapid performance saturation and a lack of true generalization testing. Existing benchmarks often exhibit significant domain overlap between training and evaluation, trivializing success rates and obscuring insights into robustness. We introduce RoboLab, a simulation benchmarking framework designed to address these challenges. Concretely, our framework is designed to answer two questions: (1) to what extent can we understand the performance of a real-world policy by analyzing its behavior in simulation, and (2) which factor most strongly affect policy behavior. First, RoboLab enables human-authored and LLM-enabled generation of scenes and tasks in a robot- and policy-agnostic manner within a high-fidelity simulation environment. We introduce an accompanying RoboLab-120 benchmark, consisting of 120 tasks categorized into three competency axes: visual, procedural, relational, across three difficulty levels. Second, we introduce a systematic analysis of real-world policies that quantify both their performance and the sensitivity of their behavior to controlled perturbations, exposing significant performance gap in current state-of-the-art models. By providing granular metrics and a scalable toolset, RoboLab offers a scalable framework for evaluating the true generalization capabilities of task-generalist robotic policies. Project website: https://research.nvidia.com/labs/srl/projects/robolab/.",
       "abstract_source": "Semantic Scholar",
       "s2_venue": "Robotics",
@@ -7954,7 +7954,7 @@
       "s2_match_status": "identifier",
       "citation_count": 4,
       "citation_source": "Semantic Scholar",
-      "citation_checked_at": "2026-12-23",
+      "citation_checked_at": "2027-01-01",
       "models": [],
       "models_reviewed": false,
       "inferred_model_families": [],
@@ -8031,7 +8031,7 @@
       "s2_match_status": "identifier",
       "citation_count": 12,
       "citation_source": "Semantic Scholar",
-      "citation_checked_at": "2026-12-23",
+      "citation_checked_at": "2027-01-01",
       "models": [],
       "models_reviewed": false,
       "inferred_model_families": [
@@ -8096,9 +8096,9 @@
       "assignment_count": 3,
       "record_status": "classified",
       "s2_match_status": "identifier",
-      "citation_count": 4,
+      "citation_count": 5,
       "citation_source": "Semantic Scholar",
-      "citation_checked_at": "2026-12-23",
+      "citation_checked_at": "2027-01-01",
       "models": [],
       "models_reviewed": false,
       "inferred_model_families": [
@@ -8161,7 +8161,7 @@
       "s2_match_status": "identifier",
       "citation_count": 3,
       "citation_source": "Semantic Scholar",
-      "citation_checked_at": "2026-12-23",
+      "citation_checked_at": "2027-01-01",
       "models": [],
       "models_reviewed": false,
       "inferred_model_families": [
@@ -8380,9 +8380,9 @@
       "assignment_count": 6,
       "record_status": "classified",
       "s2_match_status": "identifier",
-      "citation_count": 223,
+      "citation_count": 229,
       "citation_source": "Semantic Scholar",
-      "citation_checked_at": "2026-12-23",
+      "citation_checked_at": "2027-01-01",
       "models": [],
       "models_reviewed": false,
       "inferred_model_families": [
@@ -8398,7 +8398,7 @@
       "s2_paper_id": "a3326a57275d3f36794ec71bf2722a06904bb785",
       "s2_title": "ChatScene: Knowledge-Enabled Safety-Critical Scenario Generation for Autonomous Vehicles",
       "publication_date": "2024-05-22",
-      "influential_citation_count": 16,
+      "influential_citation_count": 17,
       "abstract": "We present ChatScene, a Large Language Model (LLM)-based agent that leverages the capabilities of LLMs to gener-ate safety-critical scenarios for autonomous vehicles. Given unstructured language instructions, the agent first generates textually described traffic scenarios using LLMs. These scenario descriptions are subsequently broken down into several sub-descriptions for specified details such as behaviors and locations of vehicles. The agent then distinctively transforms the textually described sub-scenarios into domain-specific languages, which then generate actual code for prediction and control in simulators, facilitating the creation of diverse and complex scenarios within the CARLA simulation environment. A key part of our agent is a comprehensive knowledge retrieval component, which efficiently translates specific textual descriptions into corresponding domain-specific code snippets by training a knowledge database containing the scenario description and code pairs. Extensive experimental results underscore the efficacy of ChatScene in improving the safety of autonomous vehicles. For instance, the scenarios generated by ChatScene show a 15% increase in collision rates compared to state-of-the-art baselines when tested against different reinforcement learning-based ego vehicles. Furthermore, we show that by using our generated safety-critical scenarios to fine-tune different RL-based autonomous driving models, they can achieve a 9% reduction in collision rates, surpassing current SOTA methods. ChatScene effectively bridges the gap between textual descriptions of traffic scenarios and practical CARLA simulations, providing a unified way to conveniently generate safety-critical scenarios for safety testing and improvement for AVs. The code is available at https://github.com/javyduck/ChatScene.",
       "abstract_source": "Semantic Scholar",
       "s2_venue": "Computer Vision and Pattern Recognition"
@@ -8502,7 +8502,7 @@
       "s2_match_status": "identifier",
       "citation_count": 4,
       "citation_source": "Semantic Scholar",
-      "citation_checked_at": "2026-12-23",
+      "citation_checked_at": "2027-01-01",
       "models": [],
       "models_reviewed": false,
       "inferred_model_families": [],
@@ -8616,9 +8616,9 @@
       "assignment_count": 2,
       "record_status": "classified",
       "s2_match_status": "identifier",
-      "citation_count": 282,
+      "citation_count": 289,
       "citation_source": "Semantic Scholar",
-      "citation_checked_at": "2026-12-23",
+      "citation_checked_at": "2027-01-01",
       "models": [
         {
           "name": "DriveDreamer",
@@ -8641,7 +8641,7 @@
       "s2_paper_id": "93ec628fec45d1c7d856b7e751f9232f35b1e1a3",
       "s2_title": "DriveDreamer-2: LLM-Enhanced World Models for Diverse Driving Video Generation",
       "publication_date": "2024-03-11",
-      "influential_citation_count": 19,
+      "influential_citation_count": 21,
       "abstract": "World models have demonstrated superiority in autonomous driving, particularly in the generation of multi-view driving videos. However, significant challenges still exist in generating customized driving videos. In this paper, we propose DriveDreamer-2, which builds upon the framework of DriveDreamer and incorporates a Large Language Model (LLM) to generate user-defined driving videos. Specifically, an LLM interface is initially incorporated to convert a user's query into agent trajectories. Subsequently, a HDMap, adhering to traffic regulations, is generated based on the trajectories. Ultimately, we propose the Unified Multi-View Model to enhance temporal and spatial coherence in the generated driving videos. DriveDreamer-2 is the first world model to generate customized driving videos, it can generate uncommon driving videos (e.g., vehicles abruptly cut in) in a user-friendly manner. Besides, experimental results demonstrate that the generated videos enhance the training of driving perception methods (e.g., 3D detection and tracking). Furthermore, video generation quality of DriveDreamer-2 surpasses other state-of-the-art methods, showcasing FID and FVD scores of 11.2 and 55.7, representing relative improvements of 30% and 50%.",
       "abstract_source": "Semantic Scholar",
       "s2_venue": "arXiv.org"
@@ -8755,7 +8755,7 @@
       "s2_match_status": "identifier",
       "citation_count": 31,
       "citation_source": "Semantic Scholar",
-      "citation_checked_at": "2026-12-23",
+      "citation_checked_at": "2027-01-01",
       "models": [],
       "models_reviewed": false,
       "inferred_model_families": [
@@ -8818,7 +8818,7 @@
       "s2_match_status": "identifier",
       "citation_count": 14,
       "citation_source": "Semantic Scholar",
-      "citation_checked_at": "2026-12-23",
+      "citation_checked_at": "2027-01-01",
       "models": [],
       "models_reviewed": false,
       "inferred_model_families": [
@@ -8882,14 +8882,14 @@
       "assignment_count": 2,
       "record_status": "classified",
       "s2_match_status": "identifier",
-      "citation_count": 193,
+      "citation_count": 196,
       "citation_source": "Semantic Scholar",
-      "citation_checked_at": "2026-12-23",
+      "citation_checked_at": "2027-01-01",
       "models": [],
       "models_reviewed": false,
       "inferred_model_families": [
-        "Diffusion Model",
-        "LLM"
+        "LLM",
+        "Diffusion Model"
       ],
       "reference_match": true,
       "model_families": [
@@ -8953,7 +8953,7 @@
       "s2_match_status": "identifier",
       "citation_count": 4,
       "citation_source": "Semantic Scholar",
-      "citation_checked_at": "2026-12-23",
+      "citation_checked_at": "2027-01-01",
       "models": [
         {
           "name": "GPT-3.5",
